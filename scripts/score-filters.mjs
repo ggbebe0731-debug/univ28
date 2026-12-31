@@ -12,7 +12,7 @@ export function scoreGroups(detail) {
     const scope = track.replace(/\([^()]*제외\)/g, '');
     if (medical.test(scope || name)) continue;
     const label = [name, track].filter(Boolean).join(' ');
-    const tabs = req.match(score) ?? [];
+    const tabs = /^1개 영역 [1-9]등급 이내$/.test(req) ? [req] : (req.match(score) ?? []);
     if (!tabs.length) {
       console.warn(detail.fullName, '최저 조건 분류 확인', label, req);
       continue;

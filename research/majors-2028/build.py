@@ -20,6 +20,8 @@ with open('path-rates.csv',encoding='utf-8-sig') as f:
  assert len(rates)==len(records)
 assert {(u,n) for u,n,_,_ in rates} <= {(r[1],r[2]) for r in rows}
 def minimum(u,n,t):
+ if u=='경희대 국제':
+  return '·'.join(x for x in ['지역균형','네오르네상스(서류형)','논술우수자'] if x in t)+' 2합5 · 탐구 상위 1과목 · 한국사 5등급 이내 / 면접형 최저 없음'
  if u=='건국대':
   if not t:return '수시 미선발'
   tests=[x for x in ('KU지역균형','KU논술') if x in t]
@@ -46,7 +48,7 @@ with open('regular.csv',encoding='utf-8-sig') as f:
   assert group in ('가군','나군','다군') and (int(count)>0 or (count=='0' and kind=='수시 이월'))
   regular.setdefault((school,dept),[]).append((group,kind,count))
 assert set(regular)=={(r[1],r[2]) for r in rows if r[4]}
-assert {(u,n,label) for u,n,label,y in rates if label.startswith('정시 ')} <= {
+assert {(u,n,label) for u,n,label,y in rates if label.startswith('정시 ') and not label.endswith('(분리 전)')} <= {
  (u,n,f'정시 {group} {kind}') for (u,n),paths in regular.items() for group,kind,count in paths}
 export=[head+['2028 수능최저 요약','수시 전형별 2028 인원 및 과거 경쟁률','정시 군·전형별 2028 인원 및 과거 경쟁률','경쟁률 출처']]
 
@@ -87,7 +89,10 @@ for row in rows:
    texts.append(f'{year} {ratio}:1')
    rendered.append(f'<a class="rate" data-year="{year}" href="{url}" target="_blank" rel="noopener" title="{tip}" aria-label="{tip} 경쟁률 {ratio}대 1 원문">{ratio}:1 ↗</a>')
   badge=f'<span class="group">{group}</span>' if group else ''
-  line=f'<span class="path">{badge}<span>{label}</span><strong>{count}명</strong>{"".join(rendered)}</span>'
+  display_count='—' if key_label.endswith('(분리 전)') else count+'명'
+  line=f'<span class="path">{badge}<span>{label}</span><strong>{display_count}</strong>{"".join(rendered)}</span>'
+  if display_count=='—':
+   return line, f'{group} {label} ({" / ".join(texts)})'.strip()
   return line,f'{group} {label} {count}명 ({" / ".join(texts)})'.strip()
  early=[]
  for part in (t.split('·') if t else []):
@@ -97,6 +102,13 @@ for row in rows:
  assert sum(int(count) for _,_,count in late)==int(b or 0)
  assert len({(g,k) for g,k,_ in late})==len(late)
  detail=[pathway(html.escape(k),count,f'정시 {group} {k}',group) for group,k,count in late]
+ for prior in sorted({key for school,dept,key,year in rates if school==u and dept==n and key.endswith('(분리 전)')}):
+  if prior.startswith('정시 '):
+   _,group,display=prior.split(' ',2)
+   assert any(gun==group for gun,_,_ in late)
+   detail.append(pathway(display,'',prior,group))
+  else:
+   early.append(pathway(prior,'',prior))
  pathways=''.join(x for x,_ in early) or '<span class="pending">수시 미선발</span>'
  regular_html=''.join(x for x,_ in detail)
  missing='공동 배정' if '정시' in note and '공동' in note.split('정시')[-1] else '인원 미확인'
