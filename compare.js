@@ -37,7 +37,8 @@ const sections = {
   ],
   '자료 출처': [['검증 기록', reviewPanel]]
 };
-let mode = Object.hasOwn(sections, saved.get('tab')) ? saved.get('tab') : '모집인원';
+const tabs = ['전체', ...Object.keys(sections)];
+let mode = tabs.includes(saved.get('tab')) ? saved.get('tab') : '전체';
 $('#intro').textContent = `대학·캠퍼스 ${COLLEGES.length}곳 중 최대 5곳을 선택하세요. ‘수시 일부’는 어디가 2028 수록 전형만 비교합니다.`;
 const searchKey = text => text.toLowerCase().replace(/대학교/g,'대').replace(/한국기술교대|한기대/g,'한국기술교육대').replace(/에리카/g,'erica').replace(/한국산업기술대/g,'한국공학대').replace(/[()\s]/g,'');
 function choices() {
@@ -73,17 +74,22 @@ function render() {
     sheet.innerHTML = '<div class="empty"><h2>왼쪽에서 비교할 대학을 선택하세요</h2><p>선택한 순서대로 대학이 나란히 표시됩니다.</p></div>';
     return;
   }
-  const rows = [...sections[mode]];
+  const rows = mode === '전체'
+    ? Object.entries(sections).filter(([name]) => name !== '자료 출처')
+        .flatMap(([name, items]) => [[name], ...items])
+    : [...sections[mode]];
   if (schools.some(d => d.review.warning)) rows.unshift(['확인 사항', d => '<span class="review-warning">' + safe(d.review.warning) + '</span>']);
   sheet.innerHTML = `<table aria-label="${mode} 비교" style="min-width:${120 + schools.length*200}px">
     <colgroup><col style="width:120px"><col span="${schools.length}"></colgroup>
     <thead><tr><th scope="col">${mode}</th>${schools.map((d,i) =>
       `<th scope="col"><button data-remove="${i}" aria-label="${safe(d.key)} 제외">×</button>${safe(d.key)}
       <small>${safe(d.location)}${d.partial ? ' · 수시 일부' : ''}</small>${reviewBadge(d.review)}</th>`).join('')}</tr></thead>
-    <tbody>${rows.map(([name,format]) => `<tr><th scope="row">${safe(name)}</th>${schools.map(d =>
+    <tbody>${rows.map(([name,format]) => !format
+      ? `<tr class="section-row"><th colspan="${schools.length + 1}"><span>${safe(name)}</span></th></tr>`
+      : `<tr><th scope="row">${safe(name)}</th>${schools.map(d =>
       '<td>' + format(d) + '</td>').join('')}</tr>`).join('')}</tbody></table>`;
 }
-$('#compare-tabs').innerHTML = Object.keys(sections).map(name => '<button>' + name + '</button>').join('');
+$('#compare-tabs').innerHTML = tabs.map(name => '<button>' + name + '</button>').join('');
 $('#compare-tabs').onclick = e => {
   if (e.target.matches('button')) { mode = e.target.textContent; render(); }
 };
