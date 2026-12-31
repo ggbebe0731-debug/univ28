@@ -12,6 +12,10 @@ with open('path-rates.csv',encoding='utf-8-sig') as f:
  assert len(rates)==len(records)
 assert {(u,n) for u,n,_,_ in rates} <= {(r[1],r[2]) for r in rows}
 def minimum(u,n,t):
+ if u=='건국대':
+  if not t:return '수시 미선발'
+  tests=[x for x in ('KU지역균형','KU논술') if x in t]
+  return '·'.join(tests)+' 3합8 (한국사 포함 5개 중 3개)' if tests else '없음'
  if u=='서울시립대':return '지역균형 3합7 · 한국사 4 이내'
  if u=='동덕여대':return '학생부교과우수자·논술우수자 2합7'
  if u=='덕성여대':return '고교추천·논술 2합7'
@@ -30,7 +34,7 @@ def minimum(u,n,t):
 regular={}
 with open('regular.csv',encoding='utf-8-sig') as f:
  for school,dept,group,kind,count in list(csv.reader(f))[1:]:
-  assert group in ('가군','나군','다군') and int(count)>0
+  assert group in ('가군','나군','다군') and (int(count)>0 or (count=='0' and kind=='수시 이월'))
   regular.setdefault((school,dept),[]).append((group,kind,count))
 assert set(regular)=={(r[1],r[2]) for r in rows if r[4]}
 assert {(u,n,label) for u,n,label,y in rates if label.startswith('정시 ')} <= {
@@ -50,6 +54,9 @@ for row in rows:
  if re.search('일어|일본',n):alias='일본어 일본어과 일어 일문'
  elif re.search('국어국문|한국어문|한국언어',n):alias='국문학과 국어국문 한국어'
  elif '경제학' in n:alias='경제학과'
+ if u=='건국대':
+  alias+=' 건국대학교 건대'
+  if n=='경영학과':alias+=' 경영학부'
  if u=='서울시립대':
   alias+=' 서울시립대학교 UOS'
   refs=refs.replace('표 1 ↗','모집표 ↗').replace('표 2 ↗','입학처 ↗')
@@ -74,14 +81,14 @@ for row in rows:
   line=f'<span class="path">{badge}<span>{label}</span><strong>{count}명</strong>{"".join(rendered)}</span>'
   return line,f'{group} {label} {count}명 ({" / ".join(texts)})'.strip()
  early=[]
- for part in t.split('·'):
+ for part in (t.split('·') if t else []):
   label,count,suffix=re.fullmatch(r'(.+?)(\d+)(.*)',part.strip()).groups()
   early.append(pathway(label.strip()+suffix,count,html.unescape(label.strip())))
  late=regular.get((row[1],row[2]),[])
  assert sum(int(count) for _,_,count in late)==int(b or 0)
  assert len({(g,k) for g,k,_ in late})==len(late)
  detail=[pathway(html.escape(k),count,f'정시 {group} {k}',group) for group,k,count in late]
- pathways=''.join(x for x,_ in early)
+ pathways=''.join(x for x,_ in early) or '<span class="pending">수시 미선발</span>'
  regular_html=''.join(x for x,_ in detail)
  missing='공동 배정' if '정시' in note and '공동' in note.split('정시')[-1] else '인원 미확인'
  if not detail:regular_html=f'<span class="pending">{missing}</span>'
