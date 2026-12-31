@@ -12,6 +12,7 @@ with open('path-rates.csv',encoding='utf-8-sig') as f:
  assert len(rates)==len(records)
 assert {(u,n) for u,n,_,_ in rates} <= {(r[1],r[2]) for r in rows}
 def minimum(u,n,t):
+ if u=='서울시립대':return '지역균형 3합7 · 한국사 4 이내'
  if u=='동덕여대':return '학생부교과우수자·논술우수자 2합7'
  if u=='덕성여대':return '고교추천·논술 2합7'
  if u=='아주대':
@@ -44,11 +45,14 @@ for row in rows:
  assert all(x.startswith('https://') or Path(x).is_file() for x in links)
  refs=' '.join(f'<a target="_blank" rel="noopener" href="{x}">표 {j+1} ↗</a>' for j,x in enumerate(links))
  alias=''
- if u in ('덕성여대','동덕여대'):alias='경영학과 경영학부 경영학전공 '+u.replace('여대','여자대학교')
+ if u in ('덕성여대','동덕여대') or (u=='서울시립대' and n=='경영학부'):alias='경영학과 경영학부 경영학전공 '+u.replace('여대','여자대학교')
  if u=='덕성여대':alias+=' 국제통상학전공 심리학전공 국어국문학전공 일어일문학전공 영어영문학전공 중어중문학전공 스페인어전공'
  if re.search('일어|일본',n):alias='일본어 일본어과 일어 일문'
  elif re.search('국어국문|한국어문|한국언어',n):alias='국문학과 국어국문 한국어'
  elif '경제학' in n:alias='경제학과'
+ if u=='서울시립대':
+  alias+=' 서울시립대학교 UOS'
+  refs=refs.replace('표 1 ↗','모집표 ↗').replace('표 2 ↗','입학처 ↗')
  criterion=minimum(u,n,t)
  sources=set()
  def pathway(label,count,key_label,group=''):
