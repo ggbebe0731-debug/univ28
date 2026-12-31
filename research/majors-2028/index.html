@@ -48,21 +48,44 @@ th:first-child{left:0;z-index:2}
 tr:hover td{background:#eff9ff}
 @media(max-width:700px){td:first-child{font-size:13px;padding-inline:5px}}
 
-.school-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:16px 0 8px}
-.school-bar button{margin:0;font-size:14px;font-weight:650}
-#choose{color:#174d99;border-color:#94b8ee;padding:9px 14px}
-#choose[aria-expanded=true]{background:#eff6ff}
-#choose::after{content:" ▾"}
-#choose[aria-expanded=true]::after{content:" ▴"}
-#chips{display:contents}
-#chips button{color:#174d99;background:#eaf3ff;border:0;padding:7px 12px;border-radius:18px}
-#reset{border:none;color:#536881;background:transparent;text-decoration:underline}
-#schools{background:white;border:1px solid #d5e1ee;border-radius:12px;padding:14px 18px;margin-bottom:12px}
-#schools input[type=search]{margin:0 12px 8px 0;font-size:14px;max-width:100%}
-#regions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,385px),1fr));gap:16px}
-#regions h3{font-size:14px;color:#50678a;margin:0 0 4px}
-.options{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:3px}
-.options label{display:flex;align-items:center;gap:7px;border-radius:6px;padding:7px;cursor:pointer;font-size:14px}
+body{display:grid;grid-template-columns:246px minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);height:100dvh;background:#f5f7fb;color:#1e293b}
+.site-header{grid-column:1/-1}
+#schools{background:white;border-right:1px solid #dce3ed;padding:18px 16px;display:flex;flex-direction:column;gap:12px;min-height:0}
+#schoolQuery,#reset{margin:0;font-size:14px;padding:9px;width:100%;box-sizing:border-box;color:inherit}
+#reset:disabled{color:#737f92;cursor:default}
+#schoolList{overflow:auto;min-height:0;flex:1}
+#regions h3{font-size:13px;color:#64748b;margin:10px 6px 5px}
+#hint:empty{display:none}
+#hint{font-size:13px}
+main{min-width:0;min-height:0;max-width:none;margin:0;padding:20px 24px;display:flex;flex-direction:column;gap:12px;overflow:auto}
+h1{font-size:24px;margin:0}
+main>p,details{font-size:14px;color:#526177;margin:0}
+summary{cursor:pointer}
+.tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:14px}
+.tools button,.tools input{margin:0;padding:7px 11px;color:inherit}
+.tools button.active,.tools button:hover{background:#eff6ff;color:#1d4ed8;border-color:#2563eb}
+.tools button.active{box-shadow:inset 0 0 0 1px #2563eb}
+.tools a{margin-left:10px}
+#query{margin-left:6px;width:210px}
+#chips{display:flex;gap:6px;flex-wrap:wrap}
+#chips:empty{display:none}
+#chips button{margin:0;font-size:14px;color:#174d99;background:#e5efff;border:0;padding:5px 12px;border-radius:18px}
+main .table-wrap{margin:0;flex:1;min-height:280px;max-height:none;border:1px solid #dbe3ee;border-radius:12px;background:white}
+table{font-size:15px}
+th{background:#eef3fb}
+td:nth-child(2){width:17%}
+td:nth-child(6){width:25%}
+td.regular{width:28%}
+@media(max-width:760px){
+ body{display:block;height:auto}
+ #schools{padding:12px 16px;gap:8px;border-bottom:1px solid #dce3ed}
+ #schoolList{flex:auto;max-height:180px}
+ .options{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr))}
+ main{padding:16px 12px;overflow:visible}
+ main .table-wrap{flex:auto;max-height:68dvh}
+ #query{margin:0}
+}
+.options label{display:flex;align-items:center;gap:9px;border-radius:7px;padding:7px;cursor:pointer;font-size:15px;line-height:1.35}
 .options input{margin:0;accent-color:#2563eb;width:17px;height:17px}
 .options label:hover,.options label:has(:checked){background:#edf5ff;color:#174db9}
 .options label:has(:checked){font-weight:700}
@@ -77,23 +100,24 @@ tr:hover td{background:#eff9ff}
     <a href="../../research/majors-2028/index.html" aria-current="page">관심학과별 대학비교</a>
   </nav>
   <div class="header-sub">서울특별시교육연구정보원<br>진학지원단</div>
-</header><main>
-<small>2028학년도　/　시행계획 기준　/　단위 명</small><h1>관심학과별 모집인원</h1>
-<p>정원 내 수시와 정시를 기준으로 정리했습니다. 기회균형 등 자격 제한 전형을 포함합니다. 정시 합계는 오른쪽에서 모집군·전형별로 나눠 볼 수 있습니다. —는 미확인 또는 공동 배정입니다.</p>
-<small>수능최저는 주요 전형 요약입니다. 2합6은 두 영역 등급 합 6 이내를 뜻합니다. 인원은 2028학년도 계획이며 경쟁률은 같은 학과·전형의 과거 최종 지원 기준입니다. 경쟁률을 누르면 해당 연도 원문이 열립니다. 2027학년도 정시 경쟁률은 아직 확인되지 않았습니다.</small><br>
-<section aria-label="대학 선택">
-<div class="school-bar">
-<button id="choose" aria-controls="schools" aria-expanded="false">대학 선택 <span id="chosenCount">0 / 6</span></button>
-<span id="chips"></span><button id="reset" hidden>선택 초기화</button>
-</div>
-<div id="schools" hidden>
-<input type="search" id="schoolQuery" placeholder="대학명 또는 지역 검색" aria-label="대학명 또는 지역 검색">
-<small id="hint" aria-live="polite"></small>
-<div id="regions"></div>
-<small id="noSchools" hidden>검색 결과가 없습니다.</small>
-</div>
-</section>
+</header>
+<aside id="schools" aria-label="대학 선택">
+  <strong>선택 대학 <span id="chosenCount" aria-live="polite">0 / 6</span></strong>
+  <input type="search" id="schoolQuery" placeholder="대학명 또는 지역 검색" aria-label="대학명 또는 지역 검색">
+  <div id="schoolList">
+    <div id="regions"></div>
+    <small id="noSchools" hidden>검색 결과가 없습니다.</small>
+  </div>
+  <small id="hint" aria-live="polite"></small>
+  <button id="reset">선택 초기화</button>
+</aside>
+<main>
+<h1>관심학과별 대학비교</h1>
+<p>최대 6개 대학을 선택하세요. 선택하지 않으면 모든 대학이 표시됩니다. 전체 탭에서는 선택한 대학의 모든 등록 학과를 볼 수 있습니다.</p>
+<div id="chips"></div>
+<div class="tools">
 <button class="active">전체</button><button>경영마케팅</button><button>경제통상</button><button>어문계열</button><button>미디어콘텐츠</button><button>심리소비자</button><input type="search" id="query" placeholder="대학 또는 학과 검색" aria-label="대학 또는 학과"><b aria-live="polite"></b>　<a href="comparison.csv" download>CSV 저장</a>　<a href="path-rates.csv" download>전형별 경쟁률 상세</a>
+</div>
 <p id="empty" hidden>조건에 맞는 모집단위가 없습니다. 전체 탭을 선택하거나 검색어와 선택 대학을 확인해 주세요.</p>
 <div class="table-wrap"><table><thead><tr><th>대학</th><th>모집단위 및 유의사항</th><th scope="col"><button type="button" aria-label="수시">수시</button></th><th scope="col"><button type="button" aria-label="정시">정시</button></th><th scope="col"><button type="button" aria-label="합계">합계</button></th><th scope="col"><span class="path-heading"><span>수시 전형별 인원</span><span>경쟁률</span></span><span class="path years"><span>전형</span><span>2028</span><span data-year="2026">2026</span><span data-year="2027">2027</span></span></th><th scope="col">수능최저 · 2028</th><th scope="col" class="regular"><span class="path-heading"><span>정시 군·전형별 인원</span><span>경쟁률</span></span><span class="path years"><span>모집군</span><span>전형</span><span>2028</span><span>2026</span><span>2027</span></span></th></tr></thead><tbody>
 <tr data-school="가천대" data-group="경영마케팅" data-alias=""><td>가천대<br><small>경영마케팅</small></td><td><strong>AI인문대학</strong><br><small>단과대학 통합 선발. 정시 일반1 61 + 일반2 27</small><br><small><a target="_blank" rel="noopener" href="https://admission.gachon.ac.kr/upload/BBS0004/20261019125401RX4UF4.PDF#page=4">표 1 ↗</a> <a target="_blank" rel="noopener" href="https://admission.gachon.ac.kr/upload/BBS0004/20261019125401RX4UF4.PDF#page=23">표 2 ↗</a></small></td><td>122</td><td>88</td><td>210</td><td><span class="path"><span>논술</span><strong>73명</strong><a class="rate" data-year="2026" href="https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10190551.html" target="_blank" rel="noopener" title="2026학년도 AI인문대학 논술 전형 · 모집 71명 · 지원 3,209명" aria-label="2026학년도 AI인문대학 논술 전형 · 모집 71명 · 지원 3,209명 경쟁률 45.20대 1 원문">45.20:1 ↗</a><a class="rate" data-year="2027" href="https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10190711.html" target="_blank" rel="noopener" title="2027학년도 AI인문대학 논술 전형 · 모집 73명 · 지원 3,400명" aria-label="2027학년도 AI인문대학 논술 전형 · 모집 73명 · 지원 3,400명 경쟁률 46.58대 1 원문">46.58:1 ↗</a></span><span class="path"><span>학생부우수자</span><strong>22명</strong><a class="rate" data-year="2026" href="https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10190551.html" target="_blank" rel="noopener" title="2026학년도 AI인문대학 학생부우수자 전형 · 모집 22명 · 지원 321명" aria-label="2026학년도 AI인문대학 학생부우수자 전형 · 모집 22명 · 지원 321명 경쟁률 14.59대 1 원문">14.59:1 ↗</a><a class="rate" data-year="2027" href="https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10190711.html" target="_blank" rel="noopener" title="2027학년도 AI인문대학 학생부우수자 전형 · 모집 22명 · 지원 424명" aria-label="2027학년도 AI인문대학 학생부우수자 전형 · 모집 22명 · 지원 424명 경쟁률 19.27대 1 원문">19.27:1 ↗</a></span><span class="path"><span>가천바람개비</span><strong>22명</strong><a class="rate" data-year="2026" href="https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10190551.html" target="_blank" rel="noopener" title="2026학년도 AI인문대학 가천바람개비 전형 · 모집 25명 · 지원 859명" aria-label="2026학년도 AI인문대학 가천바람개비 전형 · 모집 25명 · 지원 859명 경쟁률 34.36대 1 원문">34.36:1 ↗</a><a class="rate" data-year="2027" href="https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10190711.html" target="_blank" rel="noopener" title="2027학년도 AI인문대학 가천바람개비 전형 · 모집 22명 · 지원 798명" aria-label="2027학년도 AI인문대학 가천바람개비 전형 · 모집 22명 · 지원 798명 경쟁률 36.27대 1 원문">36.27:1 ↗</a></span><span class="path"><span>기회균형</span><strong>5명</strong><a class="rate" data-year="2026" href="https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10190551.html" target="_blank" rel="noopener" title="2026학년도 AI인문대학 기회균형 전형 · 모집 5명 · 지원 125명" aria-label="2026학년도 AI인문대학 기회균형 전형 · 모집 5명 · 지원 125명 경쟁률 25.00대 1 원문">25.00:1 ↗</a><a class="rate" data-year="2027" href="https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10190711.html" target="_blank" rel="noopener" title="2027학년도 AI인문대학 기회균형 전형 · 모집 5명 · 지원 100명" aria-label="2027학년도 AI인문대학 기회균형 전형 · 모집 5명 · 지원 100명 경쟁률 20.00대 1 원문">20.00:1 ↗</a></span></td><td>학생부우수자·논술 2합6</td><td class="regular"><span class="path"><span class="group">나군</span><span>일반전형1</span><strong>61명</strong><span class="rate unknown" data-year="2026" aria-label="2026 미확인">—</span><span class="rate unknown" data-year="2027" aria-label="2027 미확인">—</span></span><span class="path"><span class="group">나군</span><span>일반전형2</span><strong>27명</strong><span class="rate unknown" data-year="2026" aria-label="2026 미확인">—</span><span class="rate unknown" data-year="2027" aria-label="2027 미확인">—</span></span></td></tr>
@@ -219,10 +243,12 @@ tr:hover td{background:#eff9ff}
 <tr data-school="건국대" data-group="경제통상" data-alias=" 건국대학교 건대"><td>건국대<br><small>경제통상</small></td><td><strong>사회과학대학융합전공학부</strong><br><small>경제학과 선택 불가 · 정시 수능 90% + 교과정성 10%</small><br><small><a target="_blank" rel="noopener" href="../../images/enrollment/konkuk15.png">표 1 ↗</a></small></td><td>8</td><td>68</td><td>76</td><td><span class="path"><span>KU논술</span><strong>8명</strong><span class="rate unknown" data-year="2026" aria-label="2026 미확인">—</span><span class="rate unknown" data-year="2027" aria-label="2027 미확인">—</span></span></td><td>KU논술 3합8 (한국사 포함 5개 중 3개)</td><td class="regular"><span class="path"><span class="group">다군</span><span>KU일반</span><strong>68명</strong><span class="rate unknown" data-year="2026" aria-label="2026 미확인">—</span><span class="rate unknown" data-year="2027" aria-label="2027 미확인">—</span></span></td></tr>
 <tr data-school="건국대" data-group="경영마케팅 / 경제통상 / 어문계열 / 미디어콘텐츠" data-alias=" 건국대학교 건대"><td>건국대<br><small>경영마케팅<br>경제통상<br>어문계열<br>미디어콘텐츠</small></td><td><strong>KU자유전공학부</strong><br><small>무전공 통합 선발 · 수의대·예술디자인대·사범대·산업경영융합학부 선택 불가</small><br><small><a target="_blank" rel="noopener" href="../../images/enrollment/konkuk16.png">표 1 ↗</a></small></td><td>248</td><td>60</td><td>308</td><td><span class="path"><span>KU자기추천</span><strong>183명</strong><span class="rate unknown" data-year="2026" aria-label="2026 미확인">—</span><span class="rate unknown" data-year="2027" aria-label="2027 미확인">—</span></span><span class="path"><span>KU논술</span><strong>65명</strong><span class="rate unknown" data-year="2026" aria-label="2026 미확인">—</span><span class="rate unknown" data-year="2027" aria-label="2027 미확인">—</span></span></td><td>KU논술 3합8 (한국사 포함 5개 중 3개)</td><td class="regular"><span class="path"><span class="group">가군</span><span>KU일반</span><strong>60명</strong><span class="rate unknown" data-year="2026" aria-label="2026 미확인">—</span><span class="rate unknown" data-year="2027" aria-label="2027 미확인">—</span></span></td></tr>
 </tbody></table></div>
+<details><summary>2028학년도 정원 내 모집인원 · 비교 기준 및 출처</summary>
+<p>자격 제한 전형을 포함합니다. 수능최저 2합6은 두 영역 등급 합 6 이내입니다. 경쟁률을 누르면 해당 연도 원문이 열립니다. —는 미확인 또는 공동 배정이며 2027학년도 정시 경쟁률은 미확인 상태입니다.</p>
 <p>프로젝트에 보관된 모집표와 가천대 입학처 공개 자료 기준입니다. 최종 모집요강에서 인원과 지원 자격을 확인하세요. 명지대 수시는 개별 배정분만 표시했습니다. 정시 경쟁률은 모집군이 같은 과거 전형 기준입니다. 덕성여대 수능우수Ⅰ은 2026년 수능100%전형과 비교했습니다.</p>
-</main><script>const byId = id => document.getElementById(id);
+</details></main><script>const byId = id => document.getElementById(id);
 const q = byId('query');
-const tabs = document.querySelectorAll('main > button');
+const tabs = document.querySelectorAll('.tools > button');
 const rows = [...document.querySelectorAll('tbody tr')];
 const schools = [...new Set(rows.map(r => r.dataset.school))].sort((a,b)=>a.localeCompare(b,'ko'));
 const limit = 6;
@@ -239,7 +265,7 @@ function region(name) {
   return '서울';
 }
 function filter() {
-  const group = document.querySelector('main > button.active').textContent;
+  const group = document.querySelector('.tools > button.active').textContent;
   const keyword = q.value.toLowerCase().trim();
   let count = 0;
   for (const r of rows) {
@@ -248,7 +274,7 @@ function filter() {
       !(r.textContent+' '+r.dataset.alias).toLowerCase().includes(keyword);
     if (!r.hidden) count++;
   }
-  document.querySelector('main > b').textContent = count+'개 모집단위';
+  document.querySelector('.tools > b').textContent = count+'개 모집단위';
   byId('empty').hidden = count !== 0;
   document.querySelector('.table-wrap').scrollTop = 0;
   tabs.forEach(tab => tab.setAttribute('aria-pressed',tab.classList.contains('active')));
@@ -288,8 +314,8 @@ function searchSchools() {
 function updateSchools() {
   try { localStorage.setItem(storageKey,JSON.stringify([...selected])); } catch {}
   byId('chosenCount').textContent = selected.size+' / '+limit;
-  byId('reset').hidden = !selected.size;
-  byId('hint').textContent = selected.size === limit ? '6개를 선택했습니다. 다른 대학을 추가하려면 하나를 해제하세요.' : '최대 6개까지 선택할 수 있습니다. 선택하지 않으면 모든 대학이 표시됩니다.';
+  byId('reset').disabled = !selected.size;
+  byId('hint').textContent = selected.size === limit ? '다른 대학을 추가하려면 선택한 대학 하나를 해제하세요.' : '';
   for (const box of boxes) {
     box.checked = selected.has(box.value);
     box.disabled = !box.checked && selected.size === limit;
@@ -304,13 +330,6 @@ function updateSchools() {
   }
   filter();
 }
-byId('choose').onclick = () => {
-  const panel = byId('schools');
-  panel.hidden = !panel.hidden;
-  byId('choose').setAttribute('aria-expanded',!panel.hidden);
-  byId('schoolQuery').value = '';
-  searchSchools();
-};
 byId('schoolQuery').oninput = searchSchools;
 byId('reset').onclick = () => {
   selected.clear();
