@@ -5,9 +5,17 @@ p=Path('index.html')
 page=p.read_text()
 with open('majors.csv',encoding='utf-8-sig') as f:
  head,*rows=csv.reader(f)
+# Keep separately allocated restricted tracks out of the comparison and downloads.
+def check_track(label):
+ assert not re.search('특성화고|특성화고교|재직자|농어촌',re.sub(r'\s+', '',label)), label
+for row in rows:
+ check_track(row[6])
+ if row[3]:
+  assert sum(map(int,re.findall(r'\d+',row[6])))==int(row[3]),row[:3]
 assert len({(r[1],r[2]) for r in rows})==len(rows)
 with open('path-rates.csv',encoding='utf-8-sig') as f:
  records=list(csv.reader(f))[1:]
+ for record in records:check_track(record[2]+record[4])
  rates={(u,n,label,year):values for u,n,label,year,*values in records}
  assert len(rates)==len(records)
 assert {(u,n) for u,n,_,_ in rates} <= {(r[1],r[2]) for r in rows}
@@ -34,6 +42,7 @@ def minimum(u,n,t):
 regular={}
 with open('regular.csv',encoding='utf-8-sig') as f:
  for school,dept,group,kind,count in list(csv.reader(f))[1:]:
+  check_track(kind)
   assert group in ('가군','나군','다군') and (int(count)>0 or (count=='0' and kind=='수시 이월'))
   regular.setdefault((school,dept),[]).append((group,kind,count))
 assert set(regular)=={(r[1],r[2]) for r in rows if r[4]}
