@@ -26,7 +26,15 @@ def minimum(u,n,t):
  if u.startswith('경기대'):return '교과성적우수자 2합7 (한국사 6 이내, 영어 1·2등급 동일) / 학교장추천 없음'
  return {'가천대':'학생부우수자·논술 2합6','서울여대':'교과우수자 2합7','명지대 인문':'학교장추천·명지인재서류 2합6','단국대 죽전':'지역균형 2합6','단국대 천안':'교과우수자 2합8'}[u]
 
-export=[head+['2028 수능최저 요약','전형별 2028 인원 및 과거 경쟁률','경쟁률 출처']]
+regular={}
+with open('regular.csv',encoding='utf-8-sig') as f:
+ for school,dept,group,kind,count in list(csv.reader(f))[1:]:
+  assert group in ('가군','나군','다군') and int(count)>0
+  regular.setdefault((school,dept),[]).append((group,kind,count))
+assert set(regular)=={(r[1],r[2]) for r in rows if r[4]}
+assert {(u,n,label) for u,n,label,y in rates if label.startswith('정시 ')} <= {
+ (u,n,f'정시 {group} {kind}') for (u,n),paths in regular.items() for group,kind,count in paths}
+export=[head+['2028 수능최저 요약','수시 전형별 2028 인원 및 과거 경쟁률','정시 군·전형별 2028 인원 및 과거 경쟁률','경쟁률 출처']]
 
 out=[]
 for row in rows:
@@ -42,16 +50,12 @@ for row in rows:
  elif re.search('국어국문|한국어문|한국언어',n):alias='국문학과 국어국문 한국어'
  elif '경제학' in n:alias='경제학과'
  criterion=minimum(u,n,t)
- parts=[]
- summaries=[]
  sources=set()
- for part in t.split('·'):
-  label,count,suffix=re.fullmatch(r'(.+?)(\d+)(.*)',part.strip()).groups()
-  label=label.strip()
+ def pathway(label,count,key_label,group=''):
   rendered=[]
   texts=[]
   for year in ('2026','2027'):
-   key=(u,n,label,year)
+   key=(row[1],row[2],key_label,year)
    if key not in rates:
     rendered.append(f'<span class="rate unknown" data-year="{year}" aria-label="{year} 미확인">—</span>')
     texts.append(f'{year} 미확인')
@@ -62,11 +66,23 @@ for row in rows:
    tip=f'{year}학년도 {dept} {kind} · 모집 {places}명 · 지원 {apps}명'
    texts.append(f'{year} {ratio}:1')
    rendered.append(f'<a class="rate" data-year="{year}" href="{url}" target="_blank" rel="noopener" title="{tip}" aria-label="{tip} 경쟁률 {ratio}대 1 원문">{ratio}:1 ↗</a>')
-  parts.append(f'<span class="path"><span>{label}{suffix}</span><strong>{count}명</strong>{"".join(rendered)}</span>')
-  summaries.append(f'{label} {count}명 ({" / ".join(texts)})')
- pathways=''.join(parts)
- export.append(row+[criterion,' | '.join(summaries),' | '.join(sorted(sources))])
- out.append(f'<tr data-group="{g}" data-alias="{alias}"><td>{u}<br><small>{g.replace(" / ","<br>")}</small></td><td><strong>{n}</strong><br><small>{note}</small><br><small>{refs}</small></td><td>{a or "—"}</td><td>{b or "—"}</td><td>{total or "—"}</td><td>{pathways}</td><td>{criterion}</td></tr>')
+  badge=f'<span class="group">{group}</span>' if group else ''
+  line=f'<span class="path">{badge}<span>{label}</span><strong>{count}명</strong>{"".join(rendered)}</span>'
+  return line,f'{group} {label} {count}명 ({" / ".join(texts)})'.strip()
+ early=[]
+ for part in t.split('·'):
+  label,count,suffix=re.fullmatch(r'(.+?)(\d+)(.*)',part.strip()).groups()
+  early.append(pathway(label.strip()+suffix,count,html.unescape(label.strip())))
+ late=regular.get((row[1],row[2]),[])
+ assert sum(int(count) for _,_,count in late)==int(b or 0)
+ assert len({(g,k) for g,k,_ in late})==len(late)
+ detail=[pathway(html.escape(k),count,f'정시 {group} {k}',group) for group,k,count in late]
+ pathways=''.join(x for x,_ in early)
+ regular_html=''.join(x for x,_ in detail)
+ missing='공동 배정' if '정시' in note and '공동' in note.split('정시')[-1] else '인원 미확인'
+ if not detail:regular_html=f'<span class="pending">{missing}</span>'
+ export.append(row+[criterion,' | '.join(x for _,x in early),' | '.join(x for _,x in detail) or missing,' | '.join(sorted(sources))])
+ out.append(f'<tr data-group="{g}" data-alias="{alias}"><td>{u}<br><small>{g.replace(" / ","<br>")}</small></td><td><strong>{n}</strong><br><small>{note}</small><br><small>{refs}</small></td><td>{a or "—"}</td><td>{b or "—"}</td><td>{total or "—"}</td><td>{pathways}</td><td class="regular">{regular_html}</td><td>{criterion}</td></tr>')
 p.write_text(re.sub('<tbody>.*?</tbody>','<tbody>\n'+'\n'.join(out)+'\n</tbody>',page,flags=re.S))
 
 with open('comparison.csv','w',encoding='utf-8-sig') as f:
