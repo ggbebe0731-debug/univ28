@@ -1,0 +1,105 @@
+{
+  "key": "KAIST",
+  "detail": {
+    "fullName": "KAIST (한국과학기술원)",
+    "location": "대전 유성구",
+    "badges": [
+      "chungcheong",
+      "national"
+    ],
+    "changes": [
+      {
+        "title": "입학전형 자율화",
+        "from": "기존 전형",
+        "to": "학생부·자기소개서·추천서 종합평가"
+      }
+    ],
+    "susi": [
+      {
+        "type": "이공계 특성화",
+        "name": "창의도전",
+        "method": "학생부100",
+        "count": "300명 내외",
+        "minReq": "미확인"
+      },
+      {
+        "type": "이공계 특성화",
+        "name": "학교장추천",
+        "method": "학생부100",
+        "count": "100명 내외",
+        "minReq": "미확인"
+      },
+      {
+        "type": "이공계 특성화",
+        "name": "일반",
+        "method": "학생부40+면접60",
+        "count": "380명 내외",
+        "minReq": "미확인"
+      },
+      {
+        "type": "이공계 특성화",
+        "name": "반도체시스템인재",
+        "method": "학생부40+면접60",
+        "count": "40명 내외",
+        "minReq": "미확인"
+      },
+      {
+        "type": "이공계 특성화",
+        "name": "고른기회",
+        "method": "학생부40+면접60",
+        "count": "60명 내외",
+        "minReq": "미확인"
+      }
+    ],
+    "jeongsi": [],
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "종합",
+          "name": "일반전형",
+          "count": 700,
+          "minReq": "—",
+          "method": "서류100 (3배수) → 1단계+면접+구술"
+        },
+        {
+          "type": "종합",
+          "name": "특기자전형",
+          "count": 50,
+          "minReq": "—",
+          "method": "서류100 (과학·수학 특기)"
+        }
+      ],
+      "minScore": []
+    },
+    "minScore": [],
+    "adiga": {
+      "susi": true,
+      "pages": "465–466"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 465–466쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "card": {
+    "order": 0,
+    "name": "KAIST",
+    "national": true,
+    "tags": [
+      "수시"
+    ],
+    "special": [
+      "첨단학과"
+    ]
+  },
+  "marker": {
+    "order": 15,
+    "name": "KAIST",
+    "x": 428,
+    "y": 458,
+    "color": "#0e7490"
+  }
+}

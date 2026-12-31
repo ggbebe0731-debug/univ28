@@ -1,0 +1,127 @@
+{
+  "key": "성결대학교",
+  "detail": {
+    "fullName": "성결대학교",
+    "location": "경기 안양",
+    "badges": [
+      "gyeonggi"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "성결대(안양) · 교과성적 우수자 · 인문, 자연",
+        "method": "교과100",
+        "count": 311,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "성결대(안양) · 목회자추천자 · 신학",
+        "method": "교과70+면접30",
+        "count": 15,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "성결대(안양) · 기독교 · 기독교 교육상담",
+        "method": "교과100",
+        "count": 10,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "성결대(안양) · SKU창의 · 인문, 자연",
+        "method": "1단계(4배수): 교과100 2단계: 1단계40+면접60",
+        "count": 73,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "성결대(안양) · 미래인재 · 신학",
+        "method": "교과70+면접30",
+        "count": 25,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "성결대(안양) · 영암인재(서류형)",
+        "method": "학생부100",
+        "count": 210,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "성결대(안양) · 영암인재(면접형)",
+        "method": "1단계(4배수): 학생부100 2단계: 1단계40+면접60",
+        "count": 48,
+        "minReq": "—"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "인문",
+        "국": 30,
+        "수": "25",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      },
+      {
+        "track": "자연",
+        "국": 25,
+        "수": "30",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      }
+    ],
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "학생부교과",
+          "count": 300,
+          "minReq": "—",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "성결인재",
+          "count": 200,
+          "minReq": "—",
+          "method": "서류100"
+        }
+      ],
+      "minScore": []
+    },
+    "minScore": [],
+    "adiga": {
+      "susi": true,
+      "pages": "45, 127"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 45, 127쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "card": {
+    "order": 26,
+    "name": "성결대학교",
+    "national": false,
+    "tags": [
+      "수시",
+      "정시"
+    ]
+  },
+  "marker": {
+    "order": 9,
+    "name": "성결대학교",
+    "x": 375,
+    "y": 282,
+    "color": "#374151"
+  }
+}

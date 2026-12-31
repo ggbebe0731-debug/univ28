@@ -1,0 +1,45 @@
+{
+  "key": "서울기독대",
+  "localMarker": {
+    "order": 11,
+    "x": 33,
+    "y": 38,
+    "side": "r",
+    "color": "#16a34a"
+  },
+  "detail": {
+    "fullName": "서울기독대학교",
+    "location": "서울",
+    "badges": [
+      "seoul"
+    ],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "일반 · 복지, 경영",
+        "method": "교과80+출결20",
+        "count": 51,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "일반 · 신학, 상담(야)",
+        "method": "교과80+면접20",
+        "count": 21,
+        "minReq": "—"
+      }
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 42쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    },
+    "adiga": {
+      "susi": true,
+      "pages": "42"
+    },
+    "minScore": []
+  }
+}

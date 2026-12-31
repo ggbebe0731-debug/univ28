@@ -1,0 +1,144 @@
+{
+  "key": "동국대",
+  "detail": {
+    "fullName": "동국대학교",
+    "location": "서울 중구",
+    "badges": [
+      "seoul"
+    ],
+    "changes": [
+      {
+        "title": "Do Dream 전형 면접 단계 도입",
+        "from": "서류100 단일 전형",
+        "to": "서류70+면접30 2단계 전형으로 변경"
+      }
+    ],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "학교장 추천인재 · 인문, 자연",
+        "method": "교과70+서류30",
+        "count": 425,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "Do Dream",
+        "method": "1단계(2.5~3.5배수): 학생부100 2단계: 1단계60+면접40",
+        "count": 820,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "불교추천인재",
+        "method": "1단계(2~3배수): 학생부100 2단계: 1단계60+면접40",
+        "count": 104,
+        "minReq": "—"
+      }
+    ],
+    "minScore": [],
+    "jeongsi": [
+      {
+        "track": "인문",
+        "국": 35,
+        "수": "25(확/미기)",
+        "영": "등급",
+        "탐": 30,
+        "비고": ""
+      },
+      {
+        "track": "자연",
+        "국": 25,
+        "수": "35(확/미기)",
+        "영": "등급",
+        "탐": 30,
+        "비고": ""
+      }
+    ],
+    "jeongsiNote": "영어 등급별 가산점 적용",
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "학교장추천",
+          "count": 300,
+          "minReq": "●",
+          "method": "학생부(교과)60 + 서류40"
+        },
+        {
+          "type": "종합",
+          "name": "Do Dream",
+          "count": 560,
+          "minReq": "—",
+          "method": "서류100 (3배수) → 서류70+면접30"
+        },
+        {
+          "type": "논술",
+          "name": "논술우수자",
+          "count": 280,
+          "minReq": "●",
+          "method": "논술60 + 학생부40"
+        }
+      ],
+      "minScore": [
+        {
+          "name": "학교장추천",
+          "track": "인문/자연",
+          "국": "○",
+          "수": "○",
+          "영": "○",
+          "탐": "1",
+          "req": "3합6",
+          "note": ""
+        },
+        {
+          "name": "논술",
+          "track": "인문",
+          "국": "○",
+          "수": "○",
+          "영": "○",
+          "탐": "1",
+          "req": "3합6",
+          "note": ""
+        }
+      ]
+    },
+    "adiga": {
+      "susi": true,
+      "pages": "41, 122"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 41, 122쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "card": {
+    "order": 11,
+    "name": "동국대학교",
+    "national": false,
+    "tags": [
+      "수시",
+      "정시"
+    ],
+    "special": [
+      "논술"
+    ]
+  },
+  "marker": {
+    "order": 19,
+    "name": "동국대",
+    "x": 404,
+    "y": 242,
+    "color": "#374151"
+  },
+  "localMarker": {
+    "order": 28,
+    "x": 56,
+    "y": 50,
+    "side": "r",
+    "color": "#374151"
+  }
+}

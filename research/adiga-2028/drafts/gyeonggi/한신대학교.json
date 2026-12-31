@@ -1,0 +1,48 @@
+{
+  "key": "한신대학교",
+  "detail": {
+    "fullName": "한신대학교",
+    "location": "경기 오산",
+    "badges": [
+      "gyeonggi"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "48, 206",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "susi": [
+      {
+        "type": "교과",
+        "name": "한신대(오산) · 학교장추천 · 인문, 자연",
+        "method": "교과90+출결10",
+        "count": 100,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "한신대(오산) · 교과우수자 · 인문, 자연",
+        "method": "교과100",
+        "count": 261,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "한신대(오산) · 사회배려자 · 인문, 자연",
+        "method": "교과100",
+        "count": 63,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "한신대(오산) · 참인재 · 인문, 자연",
+        "method": "교과60+면접40",
+        "count": 312,
+        "minReq": "—"
+      }
+    ],
+    "jeongsiNote": "한신대(오산) 수능전형 110명 (인문 77명, 자연 33명)."
+  }
+}

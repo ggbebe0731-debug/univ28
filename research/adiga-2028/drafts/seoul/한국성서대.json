@@ -1,0 +1,48 @@
+{
+  "key": "한국성서대",
+  "detail": {
+    "fullName": "한국성서대학교",
+    "location": "서울 노원구",
+    "badges": [
+      "seoul"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "43, 204",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "minScore": [
+      {
+        "name": "일반학생",
+        "req": "간호: 국,수,영,탐(1) 중 2개 합 7",
+        "track": "인문, 자연"
+      }
+    ],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "일반학생 · 인문, 자연",
+        "method": "교과70+면접30",
+        "count": 146,
+        "minReq": "●"
+      },
+      {
+        "type": "교과",
+        "name": "목회자추천 · 인문, 자연",
+        "method": "교과60+면접40",
+        "count": 68,
+        "minReq": "—"
+      }
+    ],
+    "changes": [
+      {
+        "title": "한국성서대 정시 수능전형 모집인원",
+        "from": "28명",
+        "to": "10명"
+      }
+    ],
+    "jeongsiNote": "한국성서대 수능전형 10명 (자연 10명)."
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "key": "한경국립대",
+  "detail": {
+    "fullName": "한경국립대학교",
+    "location": "경기 안성",
+    "badges": [
+      "gyeonggi",
+      "national"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "한경국립대(안성) · 지역균형선발 · 인문, 자연",
+        "method": "교과90+출결10",
+        "count": 154,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "한경국립대(안성) · 일반(안성) · 인문, 자연",
+        "method": "교과90+출결10",
+        "count": 319,
+        "minReq": "●"
+      },
+      {
+        "type": "교과",
+        "name": "한경국립대(평택) · 지역균형선발 · 인문, 자연",
+        "method": "교과90+출결10",
+        "count": 11,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "한경국립대(평택) · 일반(평택) · 인문, 자연",
+        "method": "교과90+출결10",
+        "count": 33,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "한경국립대(안성) · 잠재력우수자",
+        "method": "학생부100",
+        "count": 323,
+        "minReq": "—"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "인문",
+        "국": 30,
+        "수": "25",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      },
+      {
+        "track": "자연",
+        "국": 25,
+        "수": "30",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      }
+    ],
+    "minScore": [
+      {
+        "name": "일반(안성)",
+        "req": "국,수,영,탐(1) 중 2개 합 8",
+        "track": "한경국립대(안성) · 인문, 자연"
+      }
+    ],
+    "adiga": {
+      "susi": true,
+      "pages": "47, 128"
+    },
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "학생부교과",
+          "count": 480,
+          "minReq": "—",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "학생부종합",
+          "count": 300,
+          "minReq": "—",
+          "method": "❶ 서류100(3배수) ❷ 서류60+면접40"
+        }
+      ],
+      "minScore": []
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 47, 128쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "card": {
+    "order": 13,
+    "name": "한경국립대",
+    "national": true,
+    "tags": [
+      "수시",
+      "정시"
+    ]
+  },
+  "marker": {
+    "order": 28,
+    "name": "한경국립대",
+    "x": 440,
+    "y": 388,
+    "color": "#1d4ed8"
+  }
+}

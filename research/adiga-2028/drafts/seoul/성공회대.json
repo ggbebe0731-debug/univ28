@@ -1,0 +1,48 @@
+{
+  "key": "성공회대",
+  "detail": {
+    "fullName": "성공회대학교",
+    "location": "서울 구로구",
+    "badges": [
+      "seoul"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "42, 123, 204",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "susi": [
+      {
+        "type": "교과",
+        "name": "교과성적 · 인문, 자연",
+        "method": "교과100",
+        "count": 151,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "사회기여자 및 배려대상자 · 인문, 자연",
+        "method": "교과100",
+        "count": 10,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "열린인재",
+        "method": "면접40+학생부60",
+        "count": 196,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "대안학교출신자",
+        "method": "면접40+학생부60",
+        "count": 15,
+        "minReq": "—"
+      }
+    ],
+    "jeongsiNote": "성공회대 수능전형 75명 (인문 42명, 자연 14명, 공통 19명)."
+  }
+}

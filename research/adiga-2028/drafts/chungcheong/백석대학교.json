@@ -1,0 +1,55 @@
+{
+  "key": "백석대학교",
+  "detail": {
+    "fullName": "백석대학교",
+    "location": "충남 천안",
+    "badges": [
+      "chungcheong"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "53, 132, 207",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "susi": [
+      {
+        "type": "교과",
+        "name": "백석대(천안) · 백석인재 · 인문, 자연",
+        "method": "교과60+면접40",
+        "count": 255,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "백석대(천안) · 일반 · 인문, 자연",
+        "method": "교과90+출결10",
+        "count": 1150,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "백석대(천안) · 지역인재 (일반) · 인문, 자연",
+        "method": "교과90+출결10",
+        "count": 200,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "백석대(천안) · 창의인재",
+        "method": "학생부100(항공서비스 면접40+학생 부60)",
+        "count": 283,
+        "minReq": "—"
+      }
+    ],
+    "changes": [
+      {
+        "title": "백석대(천안) 정시 수능전형 모집인원",
+        "from": "49명",
+        "to": "52명"
+      }
+    ],
+    "jeongsiNote": "백석대(천안) 수능전형 52명 (인문 22명, 자연 21명, 예체능 7명, 공통 2명)."
+  }
+}

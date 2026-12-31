@@ -1,0 +1,60 @@
+{
+  "key": "서경대",
+  "detail": {
+    "fullName": "서경대학교",
+    "location": "서울 성북구",
+    "badges": [
+      "seoul"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "42, 204",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "susi": [
+      {
+        "type": "교과",
+        "name": "미래인재 · 인문, 자연",
+        "method": "교과100",
+        "count": 52,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "교과우수자 · 인문, 자연",
+        "method": "교과100",
+        "count": 205,
+        "minReq": "●"
+      },
+      {
+        "type": "교과",
+        "name": "군사학과 · 군사",
+        "method": "교과60+면접20+기타20",
+        "count": 31,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "사회기여자 · 인문, 자연",
+        "method": "교과100",
+        "count": 10,
+        "minReq": "●"
+      }
+    ],
+    "minScore": [
+      {
+        "name": "교과우수자",
+        "req": "국,수,영,탐(1) 중 2개 합 8",
+        "track": "인문, 자연"
+      },
+      {
+        "name": "사회기여자",
+        "req": "국,수,영,탐(1) 중 2개 합 8",
+        "track": "인문, 자연"
+      }
+    ],
+    "jeongsiNote": "서경대 수능전형 142명 (예체능 6명, 공통 136명)."
+  }
+}

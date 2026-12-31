@@ -1,0 +1,105 @@
+{
+  "key": "인천가톨릭대",
+  "detail": {
+    "fullName": "인천가톨릭대학교",
+    "location": "인천",
+    "badges": [
+      "gyeonggi"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "인천가톨릭대(강화) · 대건안드레아 · 신학",
+        "method": "교과60+면접40",
+        "count": 12,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "인천가톨릭대(송도) · 학교생활 우수자 · 간호",
+        "method": "1단계(4배수): 교과 100 2단계:교과70+면접30",
+        "count": 22,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "인천가톨릭대(송도) · ICCU 미래인재 · 자유전공",
+        "method": "1단계(4배수): 교과 100 2단계:교과70+면접30",
+        "count": 27,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "인천가톨릭대(송도) · 가톨릭 지도자추천 · 간호",
+        "method": "교과60+면접40",
+        "count": 2,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "인천가톨릭대(송도) · 수도자 · 간호",
+        "method": "교과60+면접40",
+        "count": 1,
+        "minReq": "—"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "인문",
+        "국": 30,
+        "수": "25",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      }
+    ],
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "학생부교과",
+          "count": 200,
+          "minReq": "—",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "학생부종합",
+          "count": 150,
+          "minReq": "—",
+          "method": "서류100"
+        }
+      ],
+      "minScore": []
+    },
+    "minScore": [],
+    "adiga": {
+      "susi": true,
+      "pages": "44"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 44쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "card": {
+    "order": 29,
+    "name": "인천가톨릭대",
+    "national": false,
+    "tags": [
+      "수시",
+      "정시"
+    ]
+  },
+  "marker": {
+    "order": 4,
+    "name": "인천가톨릭대",
+    "x": 300,
+    "y": 250,
+    "color": "#374151"
+  }
+}

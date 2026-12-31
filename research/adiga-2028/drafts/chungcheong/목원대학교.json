@@ -1,0 +1,69 @@
+{
+  "key": "목원대학교",
+  "detail": {
+    "fullName": "목원대학교",
+    "location": "대전 서구",
+    "badges": [
+      "chungcheong"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "50, 130, 206",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "susi": [
+      {
+        "type": "교과",
+        "name": "목원대(대전) · 교과면접 · 인문, 자연",
+        "method": "교과60+면접40",
+        "count": 198,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "목원대(대전) · 교과Ⅰ · 인문, 자연",
+        "method": "교과100",
+        "count": 765,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "목원대(대전) · 교과Ⅱ · 자율전공 학부",
+        "method": "교과100",
+        "count": 43,
+        "minReq": "●"
+      },
+      {
+        "type": "교과",
+        "name": "목원대(대전) · 지역인재 · 인문, 자연",
+        "method": "교과100",
+        "count": 123,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "목원대(대전) · MW인재",
+        "method": "학생부100",
+        "count": 64,
+        "minReq": "—"
+      }
+    ],
+    "minScore": [
+      {
+        "name": "교과Ⅱ",
+        "req": "국, 수, 영, 사, 과, 한 중 1개 영역 6등급",
+        "track": "목원대(대전) · 자율전공 학부"
+      }
+    ],
+    "changes": [
+      {
+        "title": "목원대(대전) 정시 수능전형 모집인원",
+        "from": "5명",
+        "to": "0명"
+      }
+    ],
+    "jeongsiNote": "목원대(대전) 수능전형 0명."
+  }
+}

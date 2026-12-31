@@ -1,0 +1,120 @@
+{
+  "key": "협성대학교",
+  "detail": {
+    "fullName": "협성대학교",
+    "location": "경기 화성",
+    "badges": [
+      "gyeonggi"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "협성대(화성) · 교과성적 우수자 · 인문, 자연",
+        "method": "교과100",
+        "count": 179,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "협성대(화성) · 사회배려자 · 인문, 자연",
+        "method": "교과100",
+        "count": 38,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "협성대(화성) · 미래창의인재 · 인문, 자연",
+        "method": "1단계(7배수): 교과100 2단계: 1단계50+면접50",
+        "count": 71,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "협성대(화성) · 웨슬리면접 · 신학",
+        "method": "1단계(7배수): 교과100 2단계: 1단계50+면접50",
+        "count": 25,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "협성대(화성) · 융합인재 Ⅱ 면접",
+        "method": "1단계(4배수): 학생부100 2단계: 1단계50+면접50",
+        "count": 102,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "협성대(화성) · 융합인재Ⅰ서류",
+        "method": "학생부100",
+        "count": 88,
+        "minReq": "—"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "인문",
+        "국": 30,
+        "수": "25",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      },
+      {
+        "track": "자연",
+        "국": 25,
+        "수": "30",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      }
+    ],
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "학생부교과",
+          "count": 320,
+          "minReq": "—",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "협성인재",
+          "count": 200,
+          "minReq": "—",
+          "method": "서류100"
+        }
+      ],
+      "minScore": []
+    },
+    "minScore": [],
+    "adiga": {
+      "susi": true,
+      "pages": "48, 128"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 48, 128쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "card": {
+    "order": 25,
+    "name": "협성대학교",
+    "national": false,
+    "tags": [
+      "수시",
+      "정시"
+    ]
+  },
+  "marker": {
+    "order": 13,
+    "name": "협성대학교",
+    "x": 380,
+    "y": 358,
+    "color": "#374151"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "key": "광운대",
+  "detail": {
+    "fullName": "광운대학교",
+    "location": "서울 노원구",
+    "badges": [
+      "seoul"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "지역균형 · 인문, 자연",
+        "method": "교과90+출결10",
+        "count": 191,
+        "minReq": "●"
+      },
+      {
+        "type": "종합",
+        "name": "광운참빛인재Ⅰ-면접형",
+        "method": "1단계(3.5배수): 학생부100 2단계: 1단계60+면접40",
+        "count": 250,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "광운참빛인재Ⅱ-서류형",
+        "method": "학생부100",
+        "count": 208,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "소프트웨어우수인재",
+        "method": "1단계(3.5배수): 학생부100 2단계: 1단계60+면접40",
+        "count": 72,
+        "minReq": "—"
+      }
+    ],
+    "minScore": [
+      {
+        "name": "지역균형",
+        "req": "국,수,영,탐(1) 중 2개 합 6",
+        "track": "인문, 자연"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "인문",
+        "국": 30,
+        "수": "25",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      },
+      {
+        "track": "자연",
+        "국": 20,
+        "수": "35",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      }
+    ],
+    "jeongsiNote": "수능위주 678명",
+    "adiga": {
+      "susi": true,
+      "pages": "41, 122"
+    },
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "지역균형",
+          "count": 198,
+          "minReq": "—",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "광운참빛인재Ⅰ(면접형)",
+          "count": 250,
+          "minReq": "—",
+          "method": "서류100 (3.5배수) → 1단계60+면접40"
+        },
+        {
+          "type": "종합",
+          "name": "광운참빛인재Ⅱ(서류형)",
+          "count": 221,
+          "minReq": "—",
+          "method": "서류100 (3.5배수)"
+        },
+        {
+          "type": "종합",
+          "name": "소프트웨어우수인재",
+          "count": 72,
+          "minReq": "—",
+          "method": "서류100 (3.5배수) → 1단계60+면접40"
+        },
+        {
+          "type": "논술",
+          "name": "논술우수자",
+          "count": 187,
+          "minReq": "—",
+          "method": "학생부20 + 논술80"
+        }
+      ],
+      "minScore": []
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 41, 122쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "marker": {
+    "order": 5,
+    "name": "광운대",
+    "x": 405,
+    "y": 231,
+    "color": "#374151"
+  },
+  "localMarker": {
+    "order": 6,
+    "x": 57,
+    "y": 27,
+    "side": "l",
+    "color": "#374151"
+  }
+}

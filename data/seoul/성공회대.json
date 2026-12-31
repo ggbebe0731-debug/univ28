@@ -1,0 +1,96 @@
+{
+  "key": "성공회대",
+  "detail": {
+    "fullName": "성공회대학교",
+    "location": "서울 구로구",
+    "badges": [
+      "seoul"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "교과성적 · 인문, 자연",
+        "method": "교과100",
+        "count": 151,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "사회기여자 및 배려대상자 · 인문, 자연",
+        "method": "교과100",
+        "count": 10,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "열린인재",
+        "method": "면접40+학생부60",
+        "count": 196,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "대안학교출신자",
+        "method": "면접40+학생부60",
+        "count": 15,
+        "minReq": "—"
+      }
+    ],
+    "minScore": [],
+    "jeongsi": [
+      {
+        "track": "전모집단위",
+        "국": 33,
+        "수": "33",
+        "영": "33",
+        "탐": 0,
+        "비고": "미래융합/SW융합 수학 10% 가산"
+      }
+    ],
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "교과성적",
+          "count": 185,
+          "minReq": "—",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "열린인재",
+          "count": 198,
+          "minReq": "—",
+          "method": "서류60 + 면접40"
+        }
+      ],
+      "minScore": []
+    },
+    "adiga": {
+      "susi": true,
+      "pages": "42, 123"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 42, 123쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "marker": {
+    "order": 30,
+    "name": "성공회대",
+    "x": 387,
+    "y": 252,
+    "color": "#16a34a"
+  },
+  "localMarker": {
+    "order": 41,
+    "x": 17,
+    "y": 70,
+    "side": "r",
+    "color": "#16a34a"
+  }
+}

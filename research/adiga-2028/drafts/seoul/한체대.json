@@ -1,0 +1,23 @@
+{
+  "key": "한체대",
+  "detail": {
+    "badges": [
+      "seoul"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "204",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "changes": [
+      {
+        "title": "한국체육대 정시 수능전형 모집인원",
+        "from": "166명",
+        "to": "165명"
+      }
+    ],
+    "jeongsiNote": "한국체육대 수능전형 165명 (예체능 165명)."
+  }
+}

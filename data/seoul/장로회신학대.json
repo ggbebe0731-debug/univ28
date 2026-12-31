@@ -1,0 +1,45 @@
+{
+  "key": "장로회신학대",
+  "localMarker": {
+    "order": 23,
+    "x": 76,
+    "y": 47,
+    "side": "l",
+    "color": "#16a34a"
+  },
+  "detail": {
+    "fullName": "장로회신학대학교",
+    "location": "서울",
+    "badges": [
+      "seoul"
+    ],
+    "susi": [
+      {
+        "type": "종합",
+        "name": "드림(PUTS인재)",
+        "method": "학생부60.61+면접39.39",
+        "count": 40,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "사회기여 및 배려자",
+        "method": "학생부60.61+면접39.39",
+        "count": 20,
+        "minReq": "—"
+      }
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 124쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    },
+    "adiga": {
+      "susi": true,
+      "pages": "124"
+    },
+    "minScore": []
+  }
+}

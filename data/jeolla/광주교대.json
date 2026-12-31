@@ -1,0 +1,116 @@
+{
+  "key": "광주교대",
+  "detail": {
+    "fullName": "광주교육대학교",
+    "location": "광주 북구",
+    "badges": [
+      "jeolla",
+      "national"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "광주교대(광주) · 지역인재 · 인문",
+        "method": "교과80+서류20",
+        "count": 50,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "광주교대(광주) · 교직적성우수자",
+        "method": "학생부70+면접30",
+        "count": 50,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "광주교대(광주) · 다문화",
+        "method": "학생부70+면접30",
+        "count": 5,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "광주교대(광주) · 전남교육감추천",
+        "method": "1단계(2.5배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 50,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "광주교대(광주) · 전남교육감다문화",
+        "method": "1단계(2.5배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 10,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "광주교대(광주) · 지역인재",
+        "method": "1단계(2.5배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 60,
+        "minReq": "—"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "전체",
+        "국": 30,
+        "수": "25",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      }
+    ],
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "학생부교과",
+          "count": 80,
+          "minReq": "●",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "학생부종합",
+          "count": 60,
+          "minReq": "—",
+          "method": "❶ 서류100(3배수) ❷ 서류70+면접30"
+        }
+      ],
+      "minScore": []
+    },
+    "minScore": [],
+    "adiga": {
+      "susi": true,
+      "pages": "65, 138"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 65, 138쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "card": {
+    "order": 4,
+    "name": "광주교대",
+    "national": true,
+    "tags": [
+      "수시",
+      "정시"
+    ],
+    "special": [
+      "교육"
+    ]
+  },
+  "marker": {
+    "order": 4,
+    "name": "광주교대",
+    "x": 398,
+    "y": 642,
+    "color": "#1d4ed8"
+  }
+}

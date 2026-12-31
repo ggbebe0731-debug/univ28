@@ -1,0 +1,41 @@
+{
+  "key": "서울교대",
+  "detail": {
+    "fullName": "서울교육대학교",
+    "location": "서울 서초구",
+    "badges": [
+      "seoul"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "42, 123, 204",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "susi": [
+      {
+        "type": "교과",
+        "name": "학교장 추천 · 초등 교육",
+        "method": "1단계(2배수): 교과70+서류30 2단계: 1단계80+면접20",
+        "count": 40,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "교직인성우수자",
+        "method": "1단계(1.5배수): 학생부100 2단계: 1단계50+면접50",
+        "count": 150,
+        "minReq": "●"
+      }
+    ],
+    "changes": [
+      {
+        "title": "서울교대 정시 수능전형 모집인원",
+        "from": "108명",
+        "to": "110명"
+      }
+    ],
+    "jeongsiNote": "서울교대 수능전형 110명 (인문 110명)."
+  }
+}

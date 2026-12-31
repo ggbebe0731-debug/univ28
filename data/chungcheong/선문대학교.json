@@ -1,0 +1,106 @@
+{
+  "key": "선문대학교",
+  "detail": {
+    "fullName": "선문대학교",
+    "location": "충남 아산",
+    "badges": [
+      "chungcheong"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "선문대(아산) · 일반 · 인문, 자연",
+        "method": "교과100",
+        "count": 1077,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "선문대(아산) · 지역인재 · 인문, 자연",
+        "method": "교과100",
+        "count": 269,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "선문대(아산) · 면접 · 인문, 자연",
+        "method": "교과60+면접40",
+        "count": 111,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "선문대(아산) · 서류",
+        "method": "학생부100",
+        "count": 276,
+        "minReq": "—"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "인문",
+        "국": 30,
+        "수": "25",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      },
+      {
+        "track": "자연",
+        "국": 25,
+        "수": "30",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      }
+    ],
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "학생부교과",
+          "count": 480,
+          "minReq": "—",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "선문인재",
+          "count": 300,
+          "minReq": "—",
+          "method": "❶ 서류100(3배수) ❷ 서류60+면접40"
+        }
+      ],
+      "minScore": []
+    },
+    "minScore": [],
+    "adiga": {
+      "susi": true,
+      "pages": "53, 132"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 53, 132쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "card": {
+    "order": 14,
+    "name": "선문대학교",
+    "national": false,
+    "tags": [
+      "수시",
+      "정시"
+    ]
+  },
+  "marker": {
+    "order": 11,
+    "name": "선문대학교",
+    "x": 348,
+    "y": 385,
+    "color": "#374151"
+  }
+}

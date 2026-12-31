@@ -1,0 +1,41 @@
+{
+  "key": "서울대",
+  "detail": {
+    "fullName": "서울대학교",
+    "location": "서울 관악구",
+    "badges": [
+      "seoul"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "123, 204",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "susi": [
+      {
+        "type": "종합",
+        "name": "일반",
+        "method": "1단계(2배수): 학생부100 2단계: 1단계50+면접50 (디자인과, 국악과 별도)",
+        "count": 1514,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "지역균형",
+        "method": "1단계(3배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 728,
+        "minReq": "—"
+      }
+    ],
+    "changes": [
+      {
+        "title": "서울대 정시 수능전형 모집인원",
+        "from": "1374명",
+        "to": "1072명"
+      }
+    ],
+    "jeongsiNote": "서울대 수능전형 1072명 (인문 273명, 자연 606명, 예체능 130명, 공통 63명)."
+  }
+}

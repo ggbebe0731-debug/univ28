@@ -1,0 +1,39 @@
+{
+  "key": "감리교신대",
+  "detail": {
+    "badges": [
+      "seoul"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "41, 203",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "susi": [
+      {
+        "type": "교과",
+        "name": "감리교신학대 · 일반전형 · 신학",
+        "method": "교과72+출결4+봉사4+ 면접20",
+        "count": 80,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "감리교신학대 · 추천자 · 신학",
+        "method": "교과72+출결4+봉사4+ 면접20",
+        "count": 25,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "감리교신학대 · 검정고시 출신자 · 신학",
+        "method": "교과80+면접20",
+        "count": 22,
+        "minReq": "—"
+      }
+    ],
+    "jeongsiNote": "감리교신학대 수능전형 22명 (인문 22명)."
+  }
+}

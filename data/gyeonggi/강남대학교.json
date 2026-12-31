@@ -1,0 +1,105 @@
+{
+  "key": "강남대학교",
+  "detail": {
+    "fullName": "강남대학교",
+    "location": "경기 용인",
+    "badges": [
+      "gyeonggi"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "강남대(용인) · 지역균형 · 인문, 자연",
+        "method": "교과80+출결20",
+        "count": 193,
+        "minReq": "△"
+      },
+      {
+        "type": "종합",
+        "name": "강남대(용인) · 학교생활우수자1",
+        "method": "학생부100",
+        "count": 232,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "강남대(용인) · 학교생활우수자2",
+        "method": "1단계(3배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 69,
+        "minReq": "—"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "인문",
+        "국": 30,
+        "수": "25",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      },
+      {
+        "track": "자연",
+        "국": 25,
+        "수": "30",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      }
+    ],
+    "minScore": [
+      {
+        "name": "지역균형",
+        "req": "주간: 국,수,영,사,과 중 1개 영역 3 야간: 없음",
+        "track": "강남대(용인) · 인문, 자연"
+      }
+    ],
+    "adiga": {
+      "susi": true,
+      "pages": "44, 126"
+    },
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "학생부교과",
+          "count": 350,
+          "minReq": "—",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "강남인재",
+          "count": 200,
+          "minReq": "—",
+          "method": "서류100"
+        }
+      ],
+      "minScore": []
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 44, 126쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "card": {
+    "order": 23,
+    "name": "강남대학교",
+    "national": false,
+    "tags": [
+      "수시",
+      "정시"
+    ]
+  },
+  "marker": {
+    "order": 20,
+    "name": "강남대학교",
+    "x": 450,
+    "y": 342,
+    "color": "#374151"
+  }
+}

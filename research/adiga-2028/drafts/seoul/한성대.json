@@ -1,0 +1,48 @@
+{
+  "key": "한성대",
+  "detail": {
+    "fullName": "한성대학교",
+    "location": "서울 성북구",
+    "badges": [
+      "seoul"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "43, 125, 204",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "susi": [
+      {
+        "type": "교과",
+        "name": "지역균형 · 인문, 자연",
+        "method": "교과100",
+        "count": 164,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "교과우수 · 인문, 자연",
+        "method": "교과100",
+        "count": 143,
+        "minReq": "●"
+      },
+      {
+        "type": "종합",
+        "name": "한성인재",
+        "method": "학생부100",
+        "count": 310,
+        "minReq": "—"
+      }
+    ],
+    "minScore": [
+      {
+        "name": "교과우수",
+        "req": "국,수,영,탐(1) 중 2개 합 7 (야간 8) ※제2외/한문으로 탐(1) 대체 가능",
+        "track": "인문, 자연"
+      }
+    ],
+    "jeongsiNote": "한성대 수능전형 495명 (인문 159명, 자연 222명, 예체능 36명, 공통 78명)."
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "key": "고려대(세종)",
+  "detail": {
+    "fullName": "고려대학교(세종)",
+    "location": "세종특별자치시",
+    "badges": [
+      "chungcheong"
+    ],
+    "changes": [
+      {
+        "title": "학생부교과전형 수능최저 완화",
+        "from": "기존 기준",
+        "to": "수능최저학력기준 일부 완화"
+      }
+    ],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "일반 · 인문, 자연",
+        "method": "교과100",
+        "count": 503,
+        "minReq": "●"
+      },
+      {
+        "type": "종합",
+        "name": "일반-서류형",
+        "method": "학생부100",
+        "count": 421,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "일반-면접형",
+        "method": "1단계(3배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 61,
+        "minReq": "△"
+      },
+      {
+        "type": "종합",
+        "name": "지역인재",
+        "method": "학생부100 (약학 단계형)",
+        "count": 62,
+        "minReq": "△"
+      },
+      {
+        "type": "종합",
+        "name": "지역인재-사회배려대상자",
+        "method": "1단계(3배수): 학생부100 2단계: 1단계70+면접30",
+        "minReq": "●",
+        "count": "1 (약학)"
+      },
+      {
+        "type": "종합",
+        "name": "다문화",
+        "method": "학생부100",
+        "count": 10,
+        "minReq": "—"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "인문",
+        "국": 35,
+        "수": "25",
+        "영": "15",
+        "탐": 25,
+        "비고": ""
+      },
+      {
+        "track": "자연",
+        "국": 25,
+        "수": "35",
+        "영": "15",
+        "탐": 25,
+        "비고": ""
+      }
+    ],
+    "minScore": [
+      {
+        "name": "일반",
+        "req": "국, 수, 영, 탐(1) 중 1개 영역 3",
+        "track": "인문, 자연"
+      },
+      {
+        "name": "일반-면접형",
+        "req": "× (약학 적용)"
+      },
+      {
+        "name": "지역인재",
+        "req": "× (약학 적용)"
+      }
+    ],
+    "adiga": {
+      "susi": true,
+      "pages": "52, 131"
+    },
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "학교추천",
+          "count": 315,
+          "minReq": "●",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "학업우수자",
+          "count": 280,
+          "minReq": "—",
+          "method": "서류100"
+        },
+        {
+          "type": "종합",
+          "name": "고른기회",
+          "count": 65,
+          "minReq": "—",
+          "method": "❶ 서류100(3배수) ❷ 서류70+면접30"
+        }
+      ],
+      "minScore": []
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 52, 131쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "card": {
+    "order": 7,
+    "name": "고려대(세종)",
+    "national": false,
+    "tags": [
+      "수시",
+      "정시"
+    ]
+  },
+  "marker": {
+    "order": 12,
+    "name": "고려대(세종)",
+    "x": 416,
+    "y": 410,
+    "color": "#374151"
+  }
+}

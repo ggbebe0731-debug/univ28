@@ -1,0 +1,62 @@
+{
+  "key": "광운대",
+  "detail": {
+    "fullName": "광운대학교",
+    "location": "서울 노원구",
+    "badges": [
+      "seoul"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "41, 122, 204",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "minScore": [
+      {
+        "name": "지역균형",
+        "req": "국,수,영,탐(1) 중 2개 합 6",
+        "track": "인문, 자연"
+      }
+    ],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "지역균형 · 인문, 자연",
+        "method": "교과90+출결10",
+        "count": 191,
+        "minReq": "●"
+      },
+      {
+        "type": "종합",
+        "name": "광운참빛인재Ⅰ-면접형",
+        "method": "1단계(3.5배수): 학생부100 2단계: 1단계60+면접40",
+        "count": 250,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "광운참빛인재Ⅱ-서류형",
+        "method": "학생부100",
+        "count": 208,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "소프트웨어우수인재",
+        "method": "1단계(3.5배수): 학생부100 2단계: 1단계60+면접40",
+        "count": 72,
+        "minReq": "—"
+      }
+    ],
+    "changes": [
+      {
+        "title": "광운대 정시 수능전형 모집인원",
+        "from": "779명",
+        "to": "764명"
+      }
+    ],
+    "jeongsiNote": "광운대 수능전형 764명 (인문 261명, 자연 482명, 예체능 21명)."
+  }
+}

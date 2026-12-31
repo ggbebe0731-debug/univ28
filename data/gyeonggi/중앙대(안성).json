@@ -1,0 +1,99 @@
+{
+  "key": "중앙대(안성)",
+  "detail": {
+    "fullName": "중앙대학교(안성)",
+    "location": "경기 안성",
+    "badges": [
+      "gyeonggi"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "중앙대(다빈치) · 지역균형 · 자연",
+        "method": "교과90+출결10",
+        "count": 95,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "중앙대(다빈치) · 탐구하는학종(Core)",
+        "method": "1단계(3~4배수): 학생부100 2단계: 1단계60+면접40",
+        "count": 74,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "중앙대(다빈치) · 모두의학종(All)",
+        "method": "1단계(3~4배수): 학생부100 2단계: 1단계60+면접40",
+        "count": 95,
+        "minReq": "—"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "인문",
+        "국": 35,
+        "수": "25",
+        "영": "15",
+        "탐": 25,
+        "비고": ""
+      },
+      {
+        "track": "자연",
+        "국": 25,
+        "수": "35",
+        "영": "15",
+        "탐": 25,
+        "비고": ""
+      }
+    ],
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "학생부교과",
+          "count": 300,
+          "minReq": "●",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "다빈치인재",
+          "count": 350,
+          "minReq": "—",
+          "method": "서류100"
+        }
+      ],
+      "minScore": []
+    },
+    "minScore": [],
+    "adiga": {
+      "susi": true,
+      "pages": "47, 127"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 47, 127쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "card": {
+    "order": 9,
+    "name": "중앙대(안성)",
+    "national": false,
+    "tags": [
+      "수시",
+      "정시"
+    ]
+  },
+  "marker": {
+    "order": 27,
+    "name": "중앙대(안성)",
+    "x": 435,
+    "y": 378,
+    "color": "#374151"
+  }
+}

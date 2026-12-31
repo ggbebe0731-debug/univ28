@@ -1,0 +1,62 @@
+{
+  "key": "총신대",
+  "detail": {
+    "fullName": "총신대학교",
+    "location": "서울 동작구",
+    "badges": [
+      "seoul"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "43, 125, 204",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "susi": [
+      {
+        "type": "교과",
+        "name": "교과우수자 · 인문",
+        "method": "교과80+면접20",
+        "count": 46,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "코람데오인재",
+        "method": "1단계(3배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 119,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "목회자추천자",
+        "method": "학생부70+면접30",
+        "count": 27,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "총신고른기회",
+        "method": "1단계(3배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 27,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "대안학교출신자",
+        "method": "1단계(3배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 10,
+        "minReq": "—"
+      }
+    ],
+    "changes": [
+      {
+        "title": "총신대 정시 수능전형 모집인원",
+        "from": "21명",
+        "to": "17명"
+      }
+    ],
+    "jeongsiNote": "총신대 수능전형 17명 (인문 17명)."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "key": "강원대(삼척)",
+  "detail": {
+    "fullName": "강원대학교(삼척)",
+    "location": "강원 삼척",
+    "badges": [
+      "gangwon",
+      "national"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "일반 · 인문, 자연",
+        "method": "교과100",
+        "count": 409,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "강원인재 · 인문, 자연",
+        "method": "교과100",
+        "count": 76,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "미래인재서류",
+        "method": "학생부100",
+        "count": 88,
+        "minReq": "—"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "인문",
+        "국": 30,
+        "수": "25",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      },
+      {
+        "track": "자연",
+        "국": 25,
+        "수": "30",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      }
+    ],
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "교과 일반",
+          "count": 300,
+          "minReq": "—",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "학생부종합",
+          "count": 200,
+          "minReq": "—",
+          "method": "❶ 서류100(3배수) ❷ 서류70+면접30"
+        }
+      ],
+      "minScore": []
+    },
+    "minScore": [],
+    "adiga": {
+      "susi": true,
+      "pages": "49, 129"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 49, 129쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "marker": {
+    "order": 3,
+    "name": "강원대(삼척)",
+    "x": 645,
+    "y": 310,
+    "color": "#1d4ed8"
+  }
+}

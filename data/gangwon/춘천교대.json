@@ -1,0 +1,106 @@
+{
+  "key": "춘천교대",
+  "detail": {
+    "fullName": "춘천교육대학교",
+    "location": "강원 춘천",
+    "badges": [
+      "gangwon",
+      "national"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "종합",
+        "name": "춘천교대(춘천) · 교직적·인성인재",
+        "method": "학생부100",
+        "count": 96,
+        "minReq": "●"
+      },
+      {
+        "type": "종합",
+        "name": "춘천교대(춘천) · 강원교육인재",
+        "method": "학생부100",
+        "count": 60,
+        "minReq": "●"
+      },
+      {
+        "type": "종합",
+        "name": "춘천교대(춘천) · 다문화가정의자녀",
+        "method": "학생부100",
+        "count": 2,
+        "minReq": "●"
+      }
+    ],
+    "minScore": [],
+    "jeongsi": [
+      {
+        "track": "전체",
+        "국": 25,
+        "수": "25",
+        "영": "25",
+        "탐": 25,
+        "비고": "균등 반영"
+      }
+    ],
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "학생부교과",
+          "count": 80,
+          "minReq": "●",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "학생부종합",
+          "count": 60,
+          "minReq": "—",
+          "method": "❶ 서류100(3배수) ❷ 서류60+면접40"
+        }
+      ],
+      "minScore": [
+        {
+          "name": "학생부교과",
+          "track": "초등교육과",
+          "국": "○",
+          "수": "○",
+          "영": "○",
+          "탐": "1",
+          "req": "3합9",
+          "note": ""
+        }
+      ]
+    },
+    "adiga": {
+      "susi": true,
+      "pages": "130"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 130쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "card": {
+    "order": 5,
+    "name": "춘천교대",
+    "national": true,
+    "tags": [
+      "수시",
+      "정시"
+    ],
+    "special": [
+      "교육"
+    ]
+  },
+  "marker": {
+    "order": 1,
+    "name": "춘천교대",
+    "x": 485,
+    "y": 188,
+    "color": "#a21caf"
+  }
+}

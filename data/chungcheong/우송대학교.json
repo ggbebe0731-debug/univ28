@@ -1,0 +1,127 @@
+{
+  "key": "우송대학교",
+  "detail": {
+    "fullName": "우송대학교",
+    "location": "대전 동구",
+    "badges": [
+      "chungcheong"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "우송대(대전) · 교과면접 · 인문, 자연",
+        "method": "교과80+면접20",
+        "count": 470,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "우송대(대전) · 교과중심 · 인문, 자연",
+        "method": "교과90+출결10",
+        "count": 754,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "우송대(대전) · 자기추천 · 인문, 자연",
+        "method": "교과90+출결10",
+        "count": 94,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "우송대(대전) · 지역인재 · 인문, 자연",
+        "method": "교과90+출결10",
+        "count": 86,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "우송대(대전) · 종합서류형",
+        "method": "학생부100",
+        "count": 166,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "우송대(대전) · 종합면접형",
+        "method": "1단계(5배수): 학생부100 2단계: 1단계60+면접40",
+        "count": 155,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "우송대(대전) · 지역인재Ⅱ",
+        "method": "1단계(5배수): 학생부100 2단계: 1단계60+면접40",
+        "count": 2,
+        "minReq": "—"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "인문",
+        "국": 30,
+        "수": "25",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      },
+      {
+        "track": "자연",
+        "국": 25,
+        "수": "30",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      }
+    ],
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "학생부교과",
+          "count": 450,
+          "minReq": "—",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "우송인재",
+          "count": 300,
+          "minReq": "—",
+          "method": "서류100"
+        }
+      ],
+      "minScore": []
+    },
+    "minScore": [],
+    "adiga": {
+      "susi": true,
+      "pages": "51, 130"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 51, 130쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "card": {
+    "order": 20,
+    "name": "우송대학교",
+    "national": false,
+    "tags": [
+      "수시",
+      "정시"
+    ]
+  },
+  "marker": {
+    "order": 22,
+    "name": "우송대학교",
+    "x": 455,
+    "y": 462,
+    "color": "#374151"
+  }
+}

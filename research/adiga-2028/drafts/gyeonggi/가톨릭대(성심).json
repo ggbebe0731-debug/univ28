@@ -1,0 +1,62 @@
+{
+  "key": "가톨릭대(성심)",
+  "detail": {
+    "fullName": "가톨릭대학교(성심)",
+    "location": "경기 부천",
+    "badges": [
+      "gyeonggi"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "44, 126, 205",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "minScore": [
+      {
+        "name": "지역균형",
+        "req": "국,수,영,탐(1) 중 2개 합 7",
+        "track": "인문, 자연"
+      }
+    ],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "지역균형 · 인문, 자연",
+        "method": "교과90+출결10",
+        "count": 221,
+        "minReq": "●"
+      },
+      {
+        "type": "종합",
+        "name": "잠재능력우수자서류",
+        "method": "학생부100",
+        "count": 256,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "잠재능력우수자면접",
+        "method": "1단계(4배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 253,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "가톨릭지도자추천",
+        "method": "1단계(4배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 34,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "학교장추천",
+        "method": "1단계(4배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 14,
+        "minReq": "●"
+      }
+    ],
+    "jeongsiNote": "가톨릭대(성심) 수능전형 552명 (인문 5명, 자연 83명, 공통 464명)."
+  }
+}

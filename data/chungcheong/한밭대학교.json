@@ -1,0 +1,121 @@
+{
+  "key": "한밭대학교",
+  "detail": {
+    "fullName": "한밭대학교",
+    "location": "대전 유성구",
+    "badges": [
+      "chungcheong",
+      "national"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "국립한밭대(대전) · 지역인재 교과 · 인문, 자연",
+        "method": "교과90+출결10",
+        "count": 170,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "국립한밭대(대전) · 학·석사통합 · 자연",
+        "method": "교과44+출결5+기타21+ 서류30",
+        "count": 84,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "국립한밭대(대전) · 일반",
+        "method": "학생부100",
+        "count": 252,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "국립한밭대(대전) · 지역인재(종합)",
+        "method": "1단계(5배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 144,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "국립한밭대(대전) · 소프트웨어인재",
+        "method": "1단계(5배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 7,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "국립한밭대(대전) · 종합(야간)",
+        "method": "1단계(5배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 42,
+        "minReq": "—"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "인문",
+        "국": 30,
+        "수": "25",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      },
+      {
+        "track": "자연",
+        "국": 25,
+        "수": "30",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      }
+    ],
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "학생부교과",
+          "count": 480,
+          "minReq": "—",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "한밭인재",
+          "count": 290,
+          "minReq": "—",
+          "method": "❶ 서류100(3배수) ❷ 서류60+면접40"
+        }
+      ],
+      "minScore": []
+    },
+    "minScore": [],
+    "adiga": {
+      "susi": true,
+      "pages": "50, 130"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 50, 130쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "card": {
+    "order": 10,
+    "name": "한밭대학교",
+    "national": true,
+    "tags": [
+      "수시",
+      "정시"
+    ]
+  },
+  "marker": {
+    "order": 18,
+    "name": "한밭대학교",
+    "x": 450,
+    "y": 455,
+    "color": "#1d4ed8"
+  }
+}

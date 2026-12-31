@@ -1,0 +1,48 @@
+{
+  "key": "건국대",
+  "detail": {
+    "fullName": "건국대학교",
+    "location": "서울 광진구",
+    "badges": [
+      "seoul"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "41, 121, 203",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "minScore": [
+      {
+        "name": "KU지역 균형",
+        "req": "국,수,영,탐(1),한 중 3개 합 8 수의예: 국,수,영,탐,한 중 3개 합 4",
+        "track": "인문, 자연"
+      }
+    ],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "KU지역 균형 · 인문, 자연",
+        "method": "교과70+서류30",
+        "count": 348,
+        "minReq": "●"
+      },
+      {
+        "type": "종합",
+        "name": "KU자기추천",
+        "method": "1단계(3배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 910,
+        "minReq": "—"
+      }
+    ],
+    "changes": [
+      {
+        "title": "건국대 정시 수능전형 모집인원",
+        "from": "1330명",
+        "to": "1307명"
+      }
+    ],
+    "jeongsiNote": "건국대 수능전형 1307명 (인문 353명, 자연 664명, 예체능 230명, 공통 60명)."
+  }
+}

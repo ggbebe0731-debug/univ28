@@ -1,0 +1,103 @@
+{
+  "key": "총신대",
+  "detail": {
+    "fullName": "총신대학교",
+    "location": "서울 동작구",
+    "badges": [
+      "seoul"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "교과우수자 · 인문",
+        "method": "교과80+면접20",
+        "count": 46,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "코람데오인재",
+        "method": "1단계(3배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 119,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "목회자추천자",
+        "method": "학생부70+면접30",
+        "count": 27,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "총신고른기회",
+        "method": "1단계(3배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 27,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "대안학교출신자",
+        "method": "1단계(3배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 10,
+        "minReq": "—"
+      }
+    ],
+    "minScore": [],
+    "jeongsi": [
+      {
+        "track": "인문사회/사범",
+        "국": 40,
+        "수": "30",
+        "영": "30",
+        "탐": 0,
+        "비고": "우수순"
+      }
+    ],
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "교과우수자",
+          "count": 43,
+          "minReq": "—",
+          "method": "학생부(교과)72 + 출결8 + 면접20"
+        },
+        {
+          "type": "종합",
+          "name": "코람데오인재",
+          "count": 120,
+          "minReq": "—",
+          "method": "서류100 (3배수) → 1단계70+면접30"
+        },
+        {
+          "type": "종합",
+          "name": "목회자추천자",
+          "count": 22,
+          "minReq": "—",
+          "method": "서류70 + 면접30"
+        }
+      ],
+      "minScore": []
+    },
+    "adiga": {
+      "susi": true,
+      "pages": "43, 125"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 43, 125쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "localMarker": {
+    "order": 36,
+    "x": 44,
+    "y": 66,
+    "side": "r",
+    "color": "#16a34a"
+  }
+}

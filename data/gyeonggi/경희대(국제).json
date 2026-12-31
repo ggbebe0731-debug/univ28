@@ -1,0 +1,112 @@
+{
+  "key": "경희대(국제)",
+  "detail": {
+    "fullName": "경희대학교(국제)",
+    "location": "경기 용인",
+    "badges": [
+      "gyeonggi"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "지역균형 · 인문, 자연",
+        "method": "교과70+서류30",
+        "count": 263,
+        "minReq": "●"
+      },
+      {
+        "type": "종합",
+        "name": "네오르네상스(면접형)",
+        "method": "1단계(4배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 388,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "네오르네상스(서류형)",
+        "method": "학생부100",
+        "count": 136,
+        "minReq": "△"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "인문",
+        "국": 35,
+        "수": "25",
+        "영": "15",
+        "탐": 25,
+        "비고": ""
+      },
+      {
+        "track": "자연",
+        "국": 25,
+        "수": "35",
+        "영": "15",
+        "탐": 25,
+        "비고": ""
+      }
+    ],
+    "minScore": [
+      {
+        "name": "지역균형",
+        "req": "국,수,영,탐(1) 중 2개 합 5, 한 5",
+        "track": "인문, 자연"
+      },
+      {
+        "name": "네오르네상스(서류형)",
+        "req": "○ (프랑스어, 일본어 제외)"
+      }
+    ],
+    "adiga": {
+      "susi": true,
+      "pages": "44, 126"
+    },
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "학교추천",
+          "count": 380,
+          "minReq": "●",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "네오르네상스",
+          "count": 520,
+          "minReq": "—",
+          "method": "❶ 서류100(3배수) ❷ 서류70+면접30"
+        }
+      ],
+      "minScore": []
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 44, 126쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "card": {
+    "order": 8,
+    "name": "경희대(국제)",
+    "national": false,
+    "tags": [
+      "수시",
+      "정시"
+    ],
+    "special": [
+      "첨단학과"
+    ]
+  },
+  "marker": {
+    "order": 16,
+    "name": "경희대(국제)",
+    "x": 455,
+    "y": 320,
+    "color": "#374151"
+  }
+}

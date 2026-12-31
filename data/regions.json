@@ -1,0 +1,64 @@
+{
+  "seoul": {
+    "name": "서울",
+    "color": "#1b5e20",
+    "mapImage": null,
+    "mapLabel": null,
+    "description": "서울특별시 소재 주요 대학교",
+    "zoomViewBox": "382 218 45 50"
+  },
+  "gyeonggi": {
+    "name": "경기·인천",
+    "color": "#15803d",
+    "mapImage": "images/metro-map.png",
+    "mapLabel": "수도권 대학 지도",
+    "description": "경기도·인천 소재 주요 대학교",
+    "detailPage": "gyeonggi-detail.html",
+    "zoomViewBox": "270 100 300 310"
+  },
+  "gangwon": {
+    "name": "강원",
+    "color": "#b45309",
+    "mapImage": "images/korea-north.png",
+    "mapLabel": "강원 지역",
+    "description": "강원특별자치도 소재 주요 대학교",
+    "detailPage": "gangwon-detail.html",
+    "zoomViewBox": "400 10 380 400"
+  },
+  "chungcheong": {
+    "name": "충청·대전·세종",
+    "color": "#6d28d9",
+    "mapImage": "images/korea-north.png",
+    "mapLabel": "충청·대전·세종 지역",
+    "description": "충청도·대전·세종 소재 주요 대학교",
+    "detailPage": "chungcheong-detail.html",
+    "zoomViewBox": "280 300 300 220"
+  },
+  "gyeongsang": {
+    "name": "경상·대구·부산",
+    "color": "#b91c1c",
+    "mapImage": "images/korea-mid.png",
+    "mapLabel": "경상·부산·울산 지역",
+    "description": "경상도·대구·부산·울산 소재 주요 대학교",
+    "detailPage": "gyeongsang-detail.html",
+    "zoomViewBox": "460 350 310 350"
+  },
+  "jeolla": {
+    "name": "전라·광주",
+    "color": "#0f766e",
+    "mapImage": "images/korea-south.png",
+    "mapLabel": "전라·광주 지역",
+    "description": "전라도·광주 소재 주요 대학교",
+    "detailPage": "jeolla-detail.html",
+    "zoomViewBox": "250 460 290 330"
+  },
+  "jeju": {
+    "name": "제주",
+    "color": "#0369a1",
+    "mapImage": null,
+    "mapLabel": null,
+    "description": "제주특별자치도 소재 대학교",
+    "detailPage": "jeju-detail.html",
+    "zoomViewBox": "240 860 200 120"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "key": "강원대(삼척)",
+  "detail": {
+    "fullName": "강원대학교(삼척)",
+    "location": "강원 삼척",
+    "badges": [
+      "gangwon"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "49, 129, 206",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "susi": [
+      {
+        "type": "교과",
+        "name": "일반 · 인문, 자연",
+        "method": "교과100",
+        "count": 409,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "강원인재 · 인문, 자연",
+        "method": "교과100",
+        "count": 76,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "미래인재서류",
+        "method": "학생부100",
+        "count": 88,
+        "minReq": "—"
+      }
+    ],
+    "changes": [
+      {
+        "title": "강원대(삼척) 정시 수능전형 모집인원",
+        "from": "62명",
+        "to": "71명"
+      }
+    ],
+    "jeongsiNote": "강원대(삼척) 수능전형 71명 (인문 11명, 자연 60명)."
+  }
+}

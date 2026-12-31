@@ -1,0 +1,112 @@
+{
+  "key": "한국교원대",
+  "detail": {
+    "fullName": "한국교원대학교",
+    "location": "충북 청주",
+    "badges": [
+      "chungcheong",
+      "national"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "종합",
+        "name": "한국교원대(청주) · 학생부종합우수자 일반",
+        "method": "1단계(3배수): 학생부100 2단계: 1단계80+면접20",
+        "count": 320,
+        "minReq": "△"
+      },
+      {
+        "type": "종합",
+        "name": "한국교원대(청주) · 사회통합 특별",
+        "method": "1단계(3배수): 학생부100 2단계: 1단계80+면접20",
+        "count": 17,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "한국교원대(청주) · 지역인재 특별",
+        "method": "1단계(3배수): 학생부100 2단계: 1단계80+면접20",
+        "count": 16,
+        "minReq": "●"
+      }
+    ],
+    "minScore": [
+      {
+        "name": "학생부종합우수자 일반",
+        "req": "○ (초등교육, 불어교육 제외)",
+        "track": "한국교원대(청주)"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "전체",
+        "국": 25,
+        "수": "25",
+        "영": "25",
+        "탐": 25,
+        "비고": "균등 반영"
+      }
+    ],
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "학생부교과",
+          "count": 210,
+          "minReq": "●",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "학생부종합",
+          "count": 270,
+          "minReq": "—",
+          "method": "❶ 서류100(3배수) ❷ 서류60+면접40"
+        }
+      ],
+      "minScore": [
+        {
+          "name": "학생부교과",
+          "track": "전체",
+          "국": "○",
+          "수": "○",
+          "영": "○",
+          "탐": "1",
+          "req": "3합9",
+          "note": ""
+        }
+      ]
+    },
+    "adiga": {
+      "susi": true,
+      "pages": "133"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 133쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "card": {
+    "order": 8,
+    "name": "한국교원대",
+    "national": true,
+    "tags": [
+      "수시",
+      "정시"
+    ],
+    "special": [
+      "교육"
+    ]
+  },
+  "marker": {
+    "order": 2,
+    "name": "한국교원대",
+    "x": 500,
+    "y": 388,
+    "color": "#1d4ed8"
+  }
+}

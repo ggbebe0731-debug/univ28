@@ -13,131 +13,10 @@
 </head>
 <body>
 <div class="info-panel" id="info-panel"></div>
+<script src="review.js"></script>
+<script src="data/generated/gangwon.js"></script>
 <script>
-const UNI_DETAILS = {
 
-  '강원대(춘천·삼척)': {
-    fullName: '강원대학교',
-    location: '강원 춘천/삼척',
-    badges: ['gangwon', 'national', 'med'],
-    changes: [],
-    susi: [
-      { type:'교과', name:'교과 일반',     count:650, minReq:'●', method:'학생부(교과) 100' },
-      { type:'종합', name:'미래인재',       count:500, minReq:'—', method:'❶ 서류100(3배수) ❷ 서류70+면접30' },
-      { type:'종합', name:'지역인재',       count:200, minReq:'—', method:'❶ 서류100(3배수) ❷ 서류70+면접30' },
-    ],
-    minScore: [
-      { name:'교과 일반', track:'의예과',   국:'○', 수:'○(미/기)', 영:'○', 탐:'과2', req:'4합5', note:'' },
-      { name:'교과 일반', track:'수의예과', 국:'○', 수:'○', 영:'○', 탐:'2', req:'3합6', note:'' },
-    ],
-    jeongsi: [
-      { track:'인문', 국:30, 수:'25', 영:'20', 탐:25, 비고:'' },
-      { track:'자연', 국:25, 수:'30', 영:'20', 탐:25, 비고:'' },
-    ],
-  },
-
-  '한림대학교': {
-    fullName: '한림대학교',
-    location: '강원 춘천',
-    badges: ['gangwon', 'med'],
-    changes: [],
-    susi: [
-      { type:'교과', name:'교과 일반',     count:380, minReq:'●', method:'학생부(교과) 100' },
-      { type:'종합', name:'한림인재',       count:420, minReq:'—', method:'❶ 서류100(3배수) ❷ 서류70+면접30' },
-    ],
-    minScore: [
-      { name:'교과 일반', track:'의예과', 국:'○', 수:'○(미/기)', 영:'○', 탐:'과2', req:'4합5', note:'' },
-    ],
-    jeongsi: [
-      { track:'인문', 국:30, 수:'25', 영:'20', 탐:25, 비고:'' },
-      { track:'자연', 국:25, 수:'35', 영:'15', 탐:25, 비고:'' },
-    ],
-  },
-
-  '강원대(삼척)': {
-    fullName: '강원대학교(삼척)',
-    location: '강원 삼척',
-    badges: ['gangwon', 'national'],
-    changes: [],
-    susi: [
-      { type:'교과', name:'교과 일반', count:300, minReq:'—', method:'학생부(교과) 100' },
-      { type:'종합', name:'학생부종합', count:200, minReq:'—', method:'❶ 서류100(3배수) ❷ 서류70+면접30' },
-    ],
-    jeongsi: [
-      { track:'인문', 국:30, 수:'25', 영:'20', 탐:25, 비고:'' },
-      { track:'자연', 국:25, 수:'30', 영:'20', 탐:25, 비고:'' },
-    ],
-  },
-
-  '연세대(미래)': {
-    fullName: '연세대학교(미래)',
-    location: '강원 원주',
-    badges: ['gangwon', 'med'],
-    changes: [],
-    susi: [
-      { type:'교과', name:'학교추천',       count:200, minReq:'●', method:'학생부(교과) 100' },
-      { type:'종합', name:'학생부종합',     count:350, minReq:'—', method:'❶ 서류100(3배수) ❷ 서류70+면접30' },
-    ],
-    minScore: [
-      { name:'학교추천', track:'의예과', 국:'○', 수:'○(미/기)', 영:'○', 탐:'과2', req:'4합5', note:'' },
-    ],
-    jeongsi: [
-      { track:'인문', 국:33.3, 수:'33.3', 영:'16.7', 탐:16.7, 비고:'' },
-      { track:'자연', 국:25, 수:'35', 영:'15', 탐:25, 비고:'' },
-    ],
-  },
-
-  '가톨릭관동대': {
-    fullName: '가톨릭관동대학교',
-    location: '강원 강릉',
-    badges: ['gangwon', 'med'],
-    changes: [],
-    susi: [
-      { type:'교과', name:'교과 일반',     count:250, minReq:'●', method:'학생부(교과) 100' },
-      { type:'종합', name:'CKU인재',       count:300, minReq:'—', method:'❶ 서류100(3배수) ❷ 서류70+면접30' },
-    ],
-    minScore: [
-      { name:'교과 일반', track:'의예과', 국:'○', 수:'○(미/기)', 영:'○', 탐:'과2', req:'4합6', note:'' },
-    ],
-    jeongsi: [
-      { track:'인문', 국:30, 수:'25', 영:'20', 탐:25, 비고:'' },
-      { track:'자연', 국:25, 수:'30', 영:'20', 탐:25, 비고:'' },
-    ],
-  },
-
-  '강릉원주대학교': {
-    fullName: '강릉원주대학교',
-    location: '강원 강릉',
-    badges: ['gangwon', 'national'],
-    changes: [],
-    susi: [
-      { type:'교과', name:'교과 일반',     count:400, minReq:'—', method:'학생부(교과) 100' },
-      { type:'종합', name:'학생부종합',     count:250, minReq:'—', method:'❶ 서류100(3배수) ❷ 서류70+면접30' },
-    ],
-    jeongsi: [
-      { track:'인문', 국:30, 수:'25', 영:'20', 탐:25, 비고:'' },
-      { track:'자연', 국:25, 수:'30', 영:'20', 탐:25, 비고:'' },
-    ],
-  },
-
-  '춘천교대': {
-    fullName: '춘천교육대학교',
-    location: '강원 춘천',
-    badges: ['gangwon', 'national'],
-    changes: [],
-    susi: [
-      { type:'교과', name:'학생부교과', count:80, minReq:'●', method:'학생부(교과) 100' },
-      { type:'종합', name:'학생부종합', count:60, minReq:'—', method:'❶ 서류100(3배수) ❷ 서류60+면접40' },
-    ],
-    minScore: [
-      { name:'학생부교과', track:'초등교육과', 국:'○', 수:'○', 영:'○', 탐:'1', req:'3합9', note:'' },
-    ],
-    jeongsi: [
-      { track:'전체', 국:25, 수:'25', 영:'25', 탐:25, 비고:'균등 반영' },
-    ],
-  },
-
-};
 
 // Back to list — tell parent to restore
 function renderRegionSummary() {
@@ -148,8 +27,7 @@ function renderRegionSummary() {
 }
 
 function showUniversityDetail(key) {
-  let _d = UNI_DETAILS[key]; if(!_d){const _f=Object.keys(UNI_DETAILS).find(k=>key.includes(k)||k.includes(key));if(_f)_d=UNI_DETAILS[_f];}
-  const d = _d;
+  const d = UNI_DETAILS[UNI_KEYS[key]];
   document.getElementById('info-panel').classList.add('wide');
 
   if (!d) {
@@ -164,7 +42,7 @@ function showUniversityDetail(key) {
         <div class="no-data">
           <div style="font-size:32px;margin-bottom:12px">📋</div>
           <div style="color:#64748b;font-size:14px;font-weight:600">상세 정보 준비중</div>
-          <div style="color:#334155;font-size:15px;margin-top:8px">2027 모집요강 발표 후 업데이트 예정입니다</div>
+          <div style="color:#334155;font-size:15px;margin-top:8px">아직 상세 자료가 등록되지 않았습니다</div>
         </div>
       </div>`;
     return;
@@ -240,6 +118,7 @@ function showUniversityDetail(key) {
       <div class="detail-badges">${badgeHtml}</div>
     </div>
     <div class="detail-body">
+      ${reviewPanel(d)}
 
       ${d.changes && d.changes.length ? `
       <div class="detail-section">
@@ -249,7 +128,7 @@ function showUniversityDetail(key) {
 
       ${d.susi && d.susi.length ? `
       <div class="detail-section">
-        <div class="detail-section-title" style="--accent:#3b82f6">2. 수시모집 — 전형방법</div>
+        <div class="detail-section-title" style="--accent:#3b82f6">2. ${d.adiga ? '2028 ' : ''}수시모집 — 전형방법</div>
         <table class="adm-table">
           <thead><tr>
             <th class="th-susi" style="width:52px;white-space:nowrap">구분</th>
@@ -262,7 +141,7 @@ function showUniversityDetail(key) {
         </table>
       </div>` : ''}
 
-      ${d.minScore && d.minScore.length ? `
+      ${d.adiga ? adigaAdmissionsNotes(d) : d.minScore && d.minScore.length ? `
       <div class="detail-section">
         <div class="detail-section-title" style="--accent:#a78bfa">3. 수시모집 — 최저학력기준</div>
         <table class="adm-table min-table">
@@ -347,8 +226,7 @@ function showUniversityDetail(key) {
 
       <div class="detail-note">
         <strong>※ 주의사항</strong><br>
-        본 자료는 2027 대입전형 시행계획 기준으로 작성되었습니다.<br>
-        세부 모집인원 및 일정은 각 대학 모집요강(5월 말 발표 예정)을 반드시 확인하시기 바랍니다.<br>
+        세부 모집인원 및 일정은 각 대학 모집요강을 반드시 확인하시기 바랍니다.<br>
         경쟁률·취업률 등 통계자료 출처: <strong>adiga.kr</strong> (대입정보포털)
       </div>
     </div>

@@ -1,0 +1,48 @@
+{
+  "key": "안양대",
+  "detail": {
+    "fullName": "안양대학교",
+    "location": "경기 안양",
+    "badges": [
+      "gyeonggi"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "46, 127, 205",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "susi": [
+      {
+        "type": "교과",
+        "name": "안양대(안양) · 교과일반 · 인문, 자연",
+        "method": "교과100",
+        "count": 396,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "안양대(안양) · 교과면접 · 인문, 자연",
+        "method": "1단계(6배수): 교과100 2단계: 1단계50+면접50",
+        "count": 186,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "안양대(안양) · 아리종합",
+        "method": "학생부100",
+        "count": 172,
+        "minReq": "—"
+      }
+    ],
+    "changes": [
+      {
+        "title": "안양대(안양) 정시 수능전형 모집인원",
+        "from": "143명",
+        "to": "148명"
+      }
+    ],
+    "jeongsiNote": "안양대(안양) 수능전형 148명 (인문 61명, 자연 51명, 예체능 5명, 공통 31명)."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "key": "평택대학교",
+  "detail": {
+    "fullName": "평택대학교",
+    "location": "경기 평택",
+    "badges": [
+      "gyeonggi"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "47, 128, 206",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "susi": [
+      {
+        "type": "교과",
+        "name": "평택대(평택) · PTU교과 · 인문, 자연",
+        "method": "교과100",
+        "count": 306,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "평택대(평택) · PTU 자율전공 · 인문, 자연",
+        "method": "교과100",
+        "count": 47,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "평택대(평택) · PTU 지역균형 · 인문, 자연",
+        "method": "교과100",
+        "count": 130,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "평택대(평택) · PTU종합",
+        "method": "학생부100",
+        "count": 97,
+        "minReq": "—"
+      }
+    ],
+    "changes": [
+      {
+        "title": "평택대(평택) 정시 수능전형 모집인원",
+        "from": "55명",
+        "to": "42명"
+      }
+    ],
+    "jeongsiNote": "평택대(평택) 수능전형 42명 (인문 22명, 자연 14명, 예체능 2명, 공통 4명)."
+  }
+}

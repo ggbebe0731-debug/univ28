@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>2028 대학진학 · 대학비교표</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body{background:#f5f7fb}
+header a{color:#1d4ed8;font-size:14px;text-decoration:none}
+aside{width:246px;flex:none;background:white;border-right:1px solid #dce3ed;padding:20px 16px;display:flex;flex-direction:column;gap:12px}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:white;border:1px solid #dbe3ee;border-radius:8px;padding:7px 12px;font-size:14px}
+button:hover,button[aria-pressed=true]{color:#1d4ed8;background:#eff6ff;border-color:#93bafc}
+#search{padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:14px;width:100%}
+#choices{overflow:auto;flex:1}
+#choices b{display:block;color:#64748b;font-size:13px;margin:14px 6px 5px}
+label{display:flex;gap:9px;align-items:center;padding:9px 7px;border-radius:7px;cursor:pointer;font-size:15px}
+label small{font-size:11px;color:#52647c;margin-left:auto;white-space:nowrap}
+label:has(:checked){background:#eff6ff;color:#1d4ed8;font-weight:700}
+label:has(:disabled){color:#8994a6;cursor:default}
+input[type=checkbox]{width:17px;height:17px;accent-color:#2563eb}
+article{flex:1;min-width:0;padding:24px;display:flex;flex-direction:column;gap:16px}
+h1{font-size:24px}
+p,small{display:block;color:#526177;font-size:14px;line-height:1.6}
+#compare-tabs{display:flex;gap:6px;flex-wrap:wrap}
+#sheet{overflow:auto;background:white;border:1px solid #dbe3ee;border-radius:12px;flex:1}
+table{width:100%;table-layout:fixed;border-spacing:0;font-size:15px;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere}
+th,td{vertical-align:top;text-align:left;padding:15px;border-right:1px solid #e5eaf1;border-bottom:1px solid #e5eaf1}
+th{background:#f8fafc;position:sticky;left:0;font-size:14px}
+thead th{top:0;left:auto;z-index:2;background:#eef3fb;font-size:17px}
+thead th:first-child{left:0;z-index:3}
+thead button{float:right;padding:0 7px}
+td div+div{border-top:1px dashed #dbe3ee;margin-top:12px;padding-top:12px}
+td strong{color:#1d4ed8}
+.empty{padding:12vh 20px;text-align:center}
+.empty h2{font-size:20px;margin-bottom:10px}
+</style>
+<link rel="stylesheet" href="navigation.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="site-title">2028 대학진학</div>
+  <nav aria-label="주요 메뉴">
+    <a href="index.html">지도로보기</a>
+    <a href="compare.html" aria-current="page">대학비교표</a>
+    <a href="research/majors-2028/index.html">관심학과별 대학비교</a>
+  </nav>
+  <div class="header-sub">서울특별시교육연구정보원<br>진학지원단</div>
+</header>
+<main>
+<aside>
+<strong id="count" aria-live="polite"></strong>
+<input id="search" type="search" aria-label="대학명 또는 지역 검색" placeholder="대학명 또는 지역 검색">
+<div id="choices"></div>
+<button id="clear">선택 초기화</button>
+</aside>
+<article>
+<h1>대학별 전형 비교</h1>
+<p id="intro"></p>
+<nav id="compare-tabs" aria-label="비교 항목"></nav>
+<div id="sheet"></div>
+</article>
+</main>
+<script src="review.js"></script>
+<script src="data/generated/compare.js?v=schools6"></script>
+<script src="compare.js?v=schools5"></script>
+</body>
+</html>

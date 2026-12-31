@@ -1,0 +1,104 @@
+{
+  "key": "한국외대(글로벌)",
+  "detail": {
+    "fullName": "한국외국어대학교(글로벌)",
+    "location": "경기 용인",
+    "badges": [
+      "gyeonggi"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "한국외국어대(글로벌) · 학교장추천 · 인문, 자연",
+        "method": "교과70+서류30",
+        "count": 175,
+        "minReq": "●"
+      },
+      {
+        "type": "종합",
+        "name": "한국외국어대(글로벌) · 학생부종합(면접형)",
+        "method": "1단계(3배수): 학생부100 2단계: 1단계50+면접50",
+        "count": 276,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "한국외국어대(글로벌) · 학생부종합(서류형)",
+        "method": "학생부100",
+        "count": 216,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "한국외국어대(글로벌) · 학생부종합(SW인재)",
+        "method": "학생부100",
+        "count": 34,
+        "minReq": "—"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "인문",
+        "국": 35,
+        "수": "25",
+        "영": "15",
+        "탐": 25,
+        "비고": ""
+      }
+    ],
+    "minScore": [
+      {
+        "name": "학교장추천",
+        "req": "국,수,영,탐(1) 중 2개 6",
+        "track": "한국외국어대(글로벌) · 인문, 자연"
+      }
+    ],
+    "adiga": {
+      "susi": true,
+      "pages": "47, 128"
+    },
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "학생부교과",
+          "count": 280,
+          "minReq": "●",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "학생부종합",
+          "count": 350,
+          "minReq": "—",
+          "method": "서류100"
+        }
+      ],
+      "minScore": []
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 47, 128쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "card": {
+    "order": 10,
+    "name": "한국외대(글로벌)",
+    "national": false,
+    "tags": [
+      "수시",
+      "정시"
+    ]
+  },
+  "marker": {
+    "order": 17,
+    "name": "한국외대(글로벌)",
+    "x": 465,
+    "y": 328,
+    "color": "#374151"
+  }
+}

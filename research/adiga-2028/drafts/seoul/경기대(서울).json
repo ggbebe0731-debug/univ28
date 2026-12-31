@@ -1,0 +1,55 @@
+{
+  "key": "경기대(서울)",
+  "detail": {
+    "fullName": "경기대학교 (서울캠퍼스)",
+    "location": "서울 서대문구",
+    "badges": [
+      "seoul"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "41, 121, 203",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "susi": [
+      {
+        "type": "교과",
+        "name": "경기대 · 학교장 추천 · 인문",
+        "method": "교과90+출결10",
+        "count": 24,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "경기대 · 교과성적 우수자 · 인문",
+        "method": "교과90+출결10",
+        "count": 12,
+        "minReq": "●"
+      },
+      {
+        "type": "종합",
+        "name": "경기대 · KGU학생부종합",
+        "method": "1단계(3배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 56,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "경기대 · 사회배려대상자",
+        "method": "학생부100",
+        "count": 4,
+        "minReq": "—"
+      }
+    ],
+    "minScore": [
+      {
+        "name": "교과성적 우수자",
+        "req": "국,수,영,탐(1)/직 중 2개 합 7, 한 6 ※영1,2등급은 모두 1등급으로 반영",
+        "track": "경기대 · 인문"
+      }
+    ],
+    "jeongsiNote": "경기대 수능전형 78명 (인문 56명, 예체능 11명, 공통 11명)."
+  }
+}

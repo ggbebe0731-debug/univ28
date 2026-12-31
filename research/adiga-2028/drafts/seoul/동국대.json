@@ -1,0 +1,48 @@
+{
+  "key": "동국대",
+  "detail": {
+    "fullName": "동국대학교",
+    "location": "서울 중구",
+    "badges": [
+      "seoul"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "41, 122, 204",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "susi": [
+      {
+        "type": "교과",
+        "name": "학교장 추천인재 · 인문, 자연",
+        "method": "교과70+서류30",
+        "count": 425,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "Do Dream",
+        "method": "1단계(2.5~3.5배수): 학생부100 2단계: 1단계60+면접40",
+        "count": 820,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "불교추천인재",
+        "method": "1단계(2~3배수): 학생부100 2단계: 1단계60+면접40",
+        "count": 104,
+        "minReq": "—"
+      }
+    ],
+    "changes": [
+      {
+        "title": "동국대 정시 수능전형 모집인원",
+        "from": "1083명",
+        "to": "793명"
+      }
+    ],
+    "jeongsiNote": "동국대 수능전형 793명 (인문 387명, 자연 371명, 예체능 35명)."
+  }
+}

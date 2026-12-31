@@ -1,0 +1,66 @@
+{
+  "key": "중부대(금산)",
+  "card": {
+    "name": "중부대(금산)",
+    "national": false,
+    "tags": [
+      "수시"
+    ]
+  },
+  "detail": {
+    "fullName": "중부대학교(금산)",
+    "location": "충남 금산",
+    "badges": [
+      "chungcheong"
+    ],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "학교생활 우수자Ⅰ · 인문, 자연",
+        "count": 44,
+        "method": "교과70+면접30",
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "학교생활 우수자Ⅱ · 인문, 자연",
+        "count": 75,
+        "method": "교과50.9+면접49.1",
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "학생부우수자 · 인문, 자연",
+        "count": 218,
+        "method": "교과100",
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "지역인재Ⅰ · 인문",
+        "count": 57,
+        "method": "교과100",
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "지역인재Ⅱ 간호학과 · 간호",
+        "count": 3,
+        "method": "교과100",
+        "minReq": "—"
+      }
+    ],
+    "minScore": [],
+    "adiga": {
+      "susi": true,
+      "pages": "54"
+    },
+    "review": {
+      "status": "pending",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "type": "2028학년도 대입정보 119",
+      "pages": "PDF 54쪽",
+      "note": "일부 전형만 수록 · 모집단위별 예외 확인"
+    }
+  }
+}

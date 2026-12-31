@@ -1,0 +1,127 @@
+{
+  "key": "대진대학교",
+  "detail": {
+    "fullName": "대진대학교",
+    "location": "경기 포천",
+    "badges": [
+      "gyeonggi"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "대진대(포천) · 학교장추천 · 인문, 자연",
+        "method": "교과90+출결10",
+        "count": 186,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "대진대(포천) · 밝은사회 · 인문, 자연",
+        "method": "교과90+출결10",
+        "count": 25,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "대진대(포천) · 취업자 · 인문",
+        "method": "교과90+출결10",
+        "count": 8,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "대진대(포천) · 학생부 우수자 · 인문, 자연",
+        "method": "교과63+출결7+면접30",
+        "count": 226,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "대진대(포천) · 종단추천자 · 대순종",
+        "method": "교과70+면접30",
+        "count": 14,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "대진대(포천) · 윈윈대진 - 면접형",
+        "method": "1단계(3배수): 학생부100 2단계: 1단계60+면접40",
+        "count": 300,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "대진대(포천) · 윈윈대진 - 서류형",
+        "method": "학생부100",
+        "count": 91,
+        "minReq": "—"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "인문",
+        "국": 30,
+        "수": "25",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      },
+      {
+        "track": "자연",
+        "국": 25,
+        "수": "30",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      }
+    ],
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "학생부교과",
+          "count": 380,
+          "minReq": "—",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "대진인재",
+          "count": 220,
+          "minReq": "—",
+          "method": "서류100"
+        }
+      ],
+      "minScore": []
+    },
+    "minScore": [],
+    "adiga": {
+      "susi": true,
+      "pages": "45, 126"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 45, 126쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "card": {
+    "order": 22,
+    "name": "대진대학교",
+    "national": false,
+    "tags": [
+      "수시",
+      "정시"
+    ]
+  },
+  "marker": {
+    "order": 0,
+    "name": "대진대학교",
+    "x": 460,
+    "y": 130,
+    "color": "#374151"
+  }
+}

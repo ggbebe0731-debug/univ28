@@ -1,0 +1,44 @@
+{
+  "key": "KAIST",
+  "detail": {
+    "fullName": "KAIST (한국과학기술원)",
+    "location": "대전 유성구",
+    "badges": [
+      "chungcheong"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "465–466",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "susi": [
+      {
+        "type": "이공계 특성화",
+        "name": "창의도전",
+        "method": "학생부100 (모집 300명 내외)"
+      },
+      {
+        "type": "이공계 특성화",
+        "name": "학교장추천",
+        "method": "학생부100 (모집 100명 내외)"
+      },
+      {
+        "type": "이공계 특성화",
+        "name": "일반",
+        "method": "학생부40+면접60 (모집 380명 내외)"
+      },
+      {
+        "type": "이공계 특성화",
+        "name": "반도체시스템인재",
+        "method": "학생부40+면접60 (모집 40명 내외)"
+      },
+      {
+        "type": "이공계 특성화",
+        "name": "고른기회",
+        "method": "학생부40+면접60 (모집 60명 내외)"
+      }
+    ]
+  }
+}

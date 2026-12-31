@@ -1,0 +1,41 @@
+{
+  "key": "춘천교대",
+  "detail": {
+    "fullName": "춘천교육대학교",
+    "location": "강원 춘천",
+    "badges": [
+      "gangwon"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "130, 206",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "susi": [
+      {
+        "type": "종합",
+        "name": "춘천교대(춘천) · 교직적·인성인재",
+        "method": "학생부100",
+        "count": 96,
+        "minReq": "●"
+      },
+      {
+        "type": "종합",
+        "name": "춘천교대(춘천) · 강원교육인재",
+        "method": "학생부100",
+        "count": 60,
+        "minReq": "●"
+      },
+      {
+        "type": "종합",
+        "name": "춘천교대(춘천) · 다문화가정의자녀",
+        "method": "학생부100",
+        "count": 2,
+        "minReq": "●"
+      }
+    ],
+    "jeongsiNote": "춘천교대(춘천) 수능전형 120명 (인문 120명)."
+  }
+}

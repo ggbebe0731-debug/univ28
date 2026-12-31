@@ -1,0 +1,62 @@
+{
+  "key": "가톨릭대(성의)",
+  "localMarker": {
+    "order": 38,
+    "x": 55,
+    "y": 68,
+    "side": "r",
+    "color": "#a21caf"
+  },
+  "detail": {
+    "fullName": "가톨릭대학교(성의교정)",
+    "location": "서울",
+    "badges": [
+      "seoul"
+    ],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "지역균형 · 간호",
+        "method": "교과90+출결10",
+        "count": 10,
+        "minReq": "●"
+      },
+      {
+        "type": "종합",
+        "name": "학교장추천",
+        "method": "1단계(3~4배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 55,
+        "minReq": "△"
+      },
+      {
+        "type": "종합",
+        "name": "가톨릭지도자추천",
+        "method": "1단계(4배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 2,
+        "minReq": "—"
+      }
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 41, 121쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    },
+    "minScore": [
+      {
+        "name": "지역균형",
+        "req": "국,수,영,탐(1) 중 3개 합 7",
+        "track": "간호"
+      },
+      {
+        "name": "학교장추천",
+        "req": "○ (간호 제외)"
+      }
+    ],
+    "adiga": {
+      "susi": true,
+      "pages": "41, 121"
+    }
+  }
+}

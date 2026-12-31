@@ -1,0 +1,91 @@
+{
+  "key": "한국기술교육대",
+  "detail": {
+    "fullName": "한국기술교육대학교",
+    "location": "충남 천안",
+    "badges": [
+      "chungcheong"
+    ],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "일반",
+        "method": "교과100",
+        "count": 192,
+        "minReq": "●"
+      },
+      {
+        "type": "교과",
+        "name": "지역인재",
+        "method": "교과100",
+        "count": 85,
+        "minReq": "●"
+      },
+      {
+        "type": "종합",
+        "name": "창의인재(서류형)",
+        "method": "학생부100",
+        "count": 118,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "창의인재(면접형)",
+        "method": "1단계(5배수): 학생부100 2단계: 1단계60+면접40",
+        "count": 110,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "AI·SW인재",
+        "method": "학생부100",
+        "count": 6,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "사회통합",
+        "method": "학생부100",
+        "count": 25,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "충남형계약학과 · 조기취업형",
+        "method": "1단계(5배수): 학생부100 2단계: 1단계60+면접40",
+        "count": 40,
+        "minReq": "—"
+      }
+    ],
+    "minScore": [
+      {
+        "name": "일반",
+        "track": "인문, 자연",
+        "req": "국, 수, 영, 탐(1) 중 2개 합 8 공학·ICT융합계열(수 포함), 사회융합계열(국 포함) * 디자인공학은 필수영역 없음"
+      },
+      {
+        "name": "지역인재",
+        "track": "인문, 자연",
+        "req": "국, 수, 영, 탐(1) 중 2개 합 8 공학·ICT융합계열(수 포함) * 디자인공학은 필수영역 없음"
+      }
+    ],
+    "adiga": {
+      "susi": true,
+      "pages": "54, 132"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 54, 132쪽",
+      "note": "수시 일부 전형만 반영 · 대학 입학처 원문 대조 전"
+    }
+  },
+  "card": {
+    "name": "한국기술교육대",
+    "national": false,
+    "tags": [
+      "수시"
+    ]
+  }
+}

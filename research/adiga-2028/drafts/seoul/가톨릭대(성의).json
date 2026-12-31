@@ -1,0 +1,57 @@
+{
+  "key": "가톨릭대(성의)",
+  "detail": {
+    "badges": [
+      "seoul"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "41, 121, 203",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "minScore": [
+      {
+        "name": "지역균형",
+        "req": "국,수,영,탐(1) 중 3개 합 7",
+        "track": "간호"
+      },
+      {
+        "name": "학교장추천",
+        "req": "○ (간호 제외)"
+      }
+    ],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "지역균형 · 간호",
+        "method": "교과90+출결10",
+        "count": 10,
+        "minReq": "●"
+      },
+      {
+        "type": "종합",
+        "name": "학교장추천",
+        "method": "1단계(3~4배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 55,
+        "minReq": "△"
+      },
+      {
+        "type": "종합",
+        "name": "가톨릭지도자추천",
+        "method": "1단계(4배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 2,
+        "minReq": "—"
+      }
+    ],
+    "changes": [
+      {
+        "title": "가톨릭대(성의) 정시 수능전형 모집인원",
+        "from": "69명",
+        "to": "67명"
+      }
+    ],
+    "jeongsiNote": "가톨릭대(성의) 수능전형 67명 (자연 67명)."
+  }
+}

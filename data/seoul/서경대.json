@@ -1,0 +1,118 @@
+{
+  "key": "서경대",
+  "detail": {
+    "fullName": "서경대학교",
+    "location": "서울 성북구",
+    "badges": [
+      "seoul"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "미래인재 · 인문, 자연",
+        "method": "교과100",
+        "count": 52,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "교과우수자 · 인문, 자연",
+        "method": "교과100",
+        "count": 205,
+        "minReq": "●"
+      },
+      {
+        "type": "교과",
+        "name": "군사학과 · 군사",
+        "method": "교과60+면접20+기타20",
+        "count": 31,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "사회기여자 · 인문, 자연",
+        "method": "교과100",
+        "count": 10,
+        "minReq": "●"
+      }
+    ],
+    "minScore": [
+      {
+        "name": "교과우수자",
+        "req": "국,수,영,탐(1) 중 2개 합 8",
+        "track": "인문, 자연"
+      },
+      {
+        "name": "사회기여자",
+        "req": "국,수,영,탐(1) 중 2개 합 8",
+        "track": "인문, 자연"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "전모집단위",
+        "국": 40,
+        "수": "40",
+        "영": "20",
+        "탐": 0,
+        "비고": "국수탐 3개 중 상위 2개 40+40, 영20"
+      }
+    ],
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "교과우수자",
+          "count": 112,
+          "minReq": "—",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "교과",
+          "name": "교과균형",
+          "count": 204,
+          "minReq": "●",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "논술",
+          "name": "논술우수자",
+          "count": 214,
+          "minReq": "—",
+          "method": "학생부10 + 논술90"
+        }
+      ],
+      "minScore": [
+        {
+          "name": "교과균형",
+          "track": "전모집단위",
+          "국": "○",
+          "수": "○",
+          "영": "○",
+          "탐": "1",
+          "req": "2합8",
+          "note": ""
+        }
+      ]
+    },
+    "adiga": {
+      "susi": true,
+      "pages": "42"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 42쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "localMarker": {
+    "order": 8,
+    "x": 55,
+    "y": 31,
+    "side": "l",
+    "color": "#374151"
+  }
+}

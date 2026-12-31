@@ -1,0 +1,59 @@
+{
+  "key": "중부대(고양)",
+  "card": {
+    "name": "중부대(고양)",
+    "national": false,
+    "tags": [
+      "수시"
+    ]
+  },
+  "detail": {
+    "fullName": "중부대학교(고양)",
+    "location": "경기 고양",
+    "badges": [
+      "gyeonggi"
+    ],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "학교생활 우수자Ⅰ · 인문, 자연",
+        "count": 155,
+        "method": "교과70+면접30",
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "학교생활 우수자Ⅱ · 항공 서비스 등",
+        "count": 112,
+        "method": "교과50.9+면접49.1",
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "학생부우수자 · 인문, 자연",
+        "count": 560,
+        "method": "교과100",
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "지역인재Ⅰ · 자율설계",
+        "count": 17,
+        "method": "교과100",
+        "minReq": "—"
+      }
+    ],
+    "minScore": [],
+    "adiga": {
+      "susi": true,
+      "pages": "47"
+    },
+    "review": {
+      "status": "pending",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "type": "2028학년도 대입정보 119",
+      "pages": "PDF 47쪽",
+      "note": "일부 전형만 수록 · 모집단위별 예외 확인"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "key": "건국대(글로컬)",
+  "card": {
+    "name": "건국대(글로컬)",
+    "national": false,
+    "tags": [
+      "수시"
+    ]
+  },
+  "detail": {
+    "fullName": "건국대학교(글로컬)",
+    "location": "충북 충주",
+    "badges": [
+      "chungcheong"
+    ],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "교과우수 · 인문, 자연",
+        "count": 417,
+        "method": "교과100",
+        "minReq": "△"
+      },
+      {
+        "type": "교과",
+        "name": "지역인재 · 간호 등",
+        "count": 31,
+        "method": "교과100",
+        "minReq": "△"
+      },
+      {
+        "type": "교과",
+        "name": "사회통합 · 인문, 자연",
+        "count": 24,
+        "method": "교과100",
+        "minReq": "△"
+      },
+      {
+        "type": "종합",
+        "name": "Cogito자기추천(면접형)",
+        "count": 146,
+        "method": "1단계(4배수): 학생부100 2단계: 1단계70+면접30",
+        "minReq": "△"
+      },
+      {
+        "type": "종합",
+        "name": "Cogito자기추천(서류형)",
+        "count": 317,
+        "method": "학생부100",
+        "minReq": "△"
+      },
+      {
+        "type": "종합",
+        "name": "지역인재",
+        "count": 90,
+        "method": "학생부100(의예 단계형)",
+        "minReq": "△"
+      }
+    ],
+    "minScore": [
+      {
+        "name": "교과우수",
+        "track": "인문, 자연",
+        "req": "간호: 국, 수, 영, 사, 과 중 2개 합 6"
+      },
+      {
+        "name": "지역인재",
+        "track": "간호 등",
+        "req": "간호: 국, 수, 영, 사, 과 중 2개 합 7"
+      },
+      {
+        "name": "사회통합",
+        "track": "인문, 자연",
+        "req": "간호: 국, 수, 영, 사, 과 중 2개 합 7"
+      },
+      {
+        "name": "Cogito자기추천(면접형)",
+        "track": "종합",
+        "req": "× (의예 적용)"
+      },
+      {
+        "name": "Cogito자기추천(서류형)",
+        "track": "종합",
+        "req": "× (간호 적용)"
+      },
+      {
+        "name": "지역인재",
+        "track": "종합",
+        "req": "× (의예, 간호 적용)"
+      }
+    ],
+    "adiga": {
+      "susi": true,
+      "pages": "55, 132, 133"
+    },
+    "review": {
+      "status": "pending",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "type": "2028학년도 대입정보 119",
+      "pages": "PDF 55, 132, 133쪽",
+      "note": "일부 전형만 수록 · 모집단위별 예외 확인"
+    }
+  }
+}

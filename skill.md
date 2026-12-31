@@ -241,13 +241,7 @@ const isNew = det && (det.badges||[]).includes('new2028');
 (d.badges||[]).includes('new2028')
 ```
 
-### 데이터 동기화 필수
-- **지도 페이지** (seoul.html, gyeonggi.html 등)의 `UNI_DETAILS`
-- **상세 페이지** (seoul-detail.html, gyeonggi-detail.html 등)의 `UNI_DETAILS`
-- **양쪽 모두** `badges: [..., 'new2028']` 추가해야 3곳 전부 표시됨
-- 한쪽만 추가하면 지도/목록은 되는데 상세는 안 되거나, 그 반대가 발생
-
----
+대학 JSON의 detail.badges에서 new2028을 관리한다. [생성 방법](README.md#대학-정보-고치기)을 따른다.
 
 ## 11. 글씨 크기 — 필수 규칙
 
@@ -314,33 +308,11 @@ ${d.enrollmentImg ? `
 </div>` : ''}
 ```
 
-### 데이터 동기화 필수
-- **지도 페이지** (seoul.html, gyeonggi.html)와 **상세 페이지** (*-detail.html) **양쪽 모두** `enrollmentImg` 필드 추가 필요
-- SVG 줌 방식 지역(충청, 강원 등)은 detail 파일만 수정하면 됨
+대학 JSON의 detail.enrollmentImg에 이미지 경로 또는 경로 배열을 저장한다. 서울 상세 화면에서는 렌더링 후 표시 순서대로 섹션 번호가 붙는다.
 
-### 주의사항
-- seoul-detail.html에서는 `secNum`/`nextSec()` 자동번호와 연동 — `enrollImgHtml` 선언은 반드시 `secNum` 선언 이후에 위치
-- 이미지 순서: 배열 순서대로 표시됨 (예: 인문→자연 순)
+## 13. 지도 데이터 생성
 
----
-
-## 13. index.html의 new2028 마커 플래그
-
-> SVG 줌 방식 지역(충청, 강원, 경상, 전라, 제주)에서 N마크를 표시하려면 index.html의 markers와 universities 배열 **양쪽 모두**에 `new2028:true` 추가 필요
-
-```javascript
-// markers 배열
-{name:'상명대(천안)', x:410, y:348, color:'#374151', new2028:true},
-
-// universities 배열
-{name:'상명대(천안)', location:'충남 천안', national:false, tags:['수시','정시'], new2028:true},
-```
-
-- markers의 `new2028` → 지도 마커 라벨 옆 N 뱃지
-- universities의 `new2028` → 우측 대학 목록 카드 옆 N 뱃지
-- detail 파일의 `badges: ['new2028']` → 상세 페이지 헤더 N 뱃지
-
----
+scripts/build-data.mjs가 JSON을 읽어 data/generated 아래에 전국 지도와 권역별 데이터를 생성한다. REGIONS, UNI_DETAILS, UNI_KEYS 및 지역별 마커 배열을 직접 편집하지 않는다.
 
 ## 14. 수능최저 필터 탭 (index.html 홈 화면)
 
@@ -352,29 +324,15 @@ ${d.enrollmentImg ? `
 3. 탭 클릭 → `renderRecentUpdates('2합6')` 등으로 재호출 → 해당 최저 대학만 표시
 4. 대학 카드 클릭 → `jumpToUni(regionKey, uniName)` → 해당 지역 줌 + 상세 오픈
 
-### 수능최저 데이터 (`MIN_SCORE_MAP`)
-```javascript
-const MIN_SCORE_MAP = {
-  '최저없음': [{ name:'서울여대', detail:'논술·바롬인재', regionKey:'seoul' }, ...],
-  '2합5':    [{ name:'숙명여대', detail:'논술 인문/자연', regionKey:'seoul' }, ...],
-  '2합6':    [...],
-  '2합7':    [...],
-  '2합8':    [...],
-  '3합5':    [...],
-  '3합7':    [...],
-};
-```
+### 수능최저 데이터
 
-### 데이터 규칙
-- **의학계열(의예·치의예·약학) 제외** — 일반학과 기준만 수록
-- 각 항목의 `detail` 필드: 해당 최저가 적용되는 전형명을 간략 표기
-- `regionKey`: 클릭 시 `jumpToUni()`에서 해당 지역으로 줌하는 데 사용
+`scripts/score-filters.mjs`가 2028 업데이트 대학의 상세 데이터를 읽어 MIN_SCORE_MAP을 만든다. 대학 JSON 수정 후 `node scripts/build-data.mjs`를 실행한다.
 
-### 탭 UI
-- 한 줄 가로 스크롤 (`overflow-x:auto`, `scrollbar-width:none`)
-- 활성 탭: `background:#e11d48; color:#fff; border-color:#e11d48`
-- 비활성 탭: `background:#fff; color:#475569; border-color:#e2e8f0`
-- 패딩: 부모 `region-content`의 `padding:24px 20px`에 맞춤 (탭 자체 padding:0)
+- minScore.req의 ‘숫자합숫자’를 분류하고 추가 조건과 note를 표시한다. 의학·약학계열 전용 모집단위는 제외하고 간호는 포함한다.
+- 비고의 사범대와 지역경제배려 별도 등급은 별도 탭에도 표시한다. 다른 예외는 자동 분류하지 않으므로 새 조건은 별도 행으로 작성한다.
+- susi.minReq가 ‘—’인 전형만 최저없음으로 표시한다. 공란은 미확인으로 둔다.
+- 탭은 숫자순으로 줄바꿈하며 캠퍼스당 카드 하나에 일치하는 전형을 모은다.
+- `node --test scripts/score-filters.test.mjs`로 분류 규칙을 점검한다.
 
 ### `jumpToUni(regionKey, uniName)` — 대학 클릭 이동 로직
 | 지역 | 동작 |
@@ -382,18 +340,8 @@ const MIN_SCORE_MAP = {
 | 서울 (`seoul`) | `seoul.html?uni=대학명`으로 페이지 이동 → auto-open |
 | 기타 지역 | `zoomToRegion()` → 500ms 후 `*-detail.html?uni=대학명&embed=1` iframe |
 
-### 이름 매칭 (fuzzy match)
-- `대학교` → `대`, `학교` → `` 로 정규화하여 매칭
-- 예: `단국대학교(죽전)` ↔ `단국대(죽전)` 매칭 성공
-- 적용 위치: `gyeonggi-detail.html` `showUniversityDetail()`, `seoul.html` auto-open
+### 이름 매칭
 
-### 대학 업데이트 후 반영 체크리스트
-1. `*-detail.html` UNI_DETAILS에 데이터 추가 (badges에 `'new2028'` 포함)
-2. 지도 페이지의 UNI_DETAILS에도 동일 데이터 추가 (seoul.html 또는 gyeonggi.html)
-3. index.html `REGIONS[지역].markers[]`에 `new2028:true` 추가
-4. index.html `REGIONS[지역].universities[]`에 `new2028:true` 추가
-5. **index.html `MIN_SCORE_MAP`에 수능최저 정보 추가:**
-   - 최저 없는 전형 → `'최저없음'`에 추가
-   - 해당 등급(2합5, 2합6 등)에 추가
-   - 의학계열 제외
-6. 브라우저에서 각 탭 클릭하여 필터 정상 동작 확인
+UNI_KEYS가 key, card.name, marker.name을 같은 권역의 고유 키로 연결한다. 수능최저 필터도 동일한 key로 연결한다.
+
+대학 추가와 수정은 [README](README.md#대학-정보-고치기)를 따른다.

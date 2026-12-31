@@ -1,0 +1,114 @@
+{
+  "key": "한국성서대",
+  "detail": {
+    "fullName": "한국성서대학교",
+    "location": "서울 노원구",
+    "badges": [
+      "seoul"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "일반학생 · 인문, 자연",
+        "method": "교과70+면접30",
+        "count": 146,
+        "minReq": "△"
+      },
+      {
+        "type": "교과",
+        "name": "목회자추천 · 인문, 자연",
+        "method": "교과60+면접40",
+        "count": 68,
+        "minReq": "—"
+      }
+    ],
+    "minScore": [
+      {
+        "name": "일반학생",
+        "req": "간호: 국,수,영,탐(1) 중 2개 합 7",
+        "track": "인문, 자연"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "성서/사회복지/유아보육",
+        "국": 40,
+        "수": "30",
+        "영": "30",
+        "탐": 0,
+        "비고": "탐구 1과목"
+      },
+      {
+        "track": "간호",
+        "국": 30,
+        "수": "30",
+        "영": "30",
+        "탐": 10,
+        "비고": "탐구 1과목"
+      }
+    ],
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "일반학생",
+          "count": 92,
+          "minReq": "간호●",
+          "method": "학생부(교과)70 + 면접30"
+        },
+        {
+          "type": "교과",
+          "name": "교과성적우수자",
+          "count": 52,
+          "minReq": "—",
+          "method": "학생부(교과)80 + 면접20"
+        },
+        {
+          "type": "교과",
+          "name": "목회자추천",
+          "count": 50,
+          "minReq": "—",
+          "method": "학생부(교과)60 + 면접40"
+        }
+      ],
+      "minScore": [
+        {
+          "name": "일반학생",
+          "track": "간호학과",
+          "국": "○",
+          "수": "○",
+          "영": "○",
+          "탐": "1",
+          "req": "평균 3등급",
+          "note": "2개 영역"
+        }
+      ]
+    },
+    "adiga": {
+      "susi": true,
+      "pages": "43"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 43쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "marker": {
+    "order": 1,
+    "name": "한국성서대",
+    "x": 410,
+    "y": 225,
+    "color": "#16a34a"
+  },
+  "localMarker": {
+    "order": 1,
+    "x": 70,
+    "y": 16,
+    "side": "l",
+    "color": "#16a34a"
+  }
+}

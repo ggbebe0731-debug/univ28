@@ -1,0 +1,48 @@
+{
+  "key": "강남대학교",
+  "detail": {
+    "fullName": "강남대학교",
+    "location": "경기 용인",
+    "badges": [
+      "gyeonggi"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "44, 126, 205",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "minScore": [
+      {
+        "name": "지역균형",
+        "req": "주간: 국,수,영,사,과 중 1개 영역 3 야간: 없음",
+        "track": "강남대(용인) · 인문, 자연"
+      }
+    ],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "강남대(용인) · 지역균형 · 인문, 자연",
+        "method": "교과80+출결20",
+        "count": 193,
+        "minReq": "△"
+      },
+      {
+        "type": "종합",
+        "name": "강남대(용인) · 학교생활우수자1",
+        "method": "학생부100",
+        "count": 232,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "강남대(용인) · 학교생활우수자2",
+        "method": "1단계(3배수): 학생부100 2단계: 1단계70+면접30",
+        "count": 69,
+        "minReq": "—"
+      }
+    ],
+    "jeongsiNote": "강남대(용인) 수능전형 486명 (인문 261명, 자연 177명, 공통 48명)."
+  }
+}

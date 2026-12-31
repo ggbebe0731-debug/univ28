@@ -13,171 +13,10 @@
 </head>
 <body>
 <div class="info-panel" id="info-panel"></div>
+<script src="review.js"></script>
+<script src="data/generated/gyeongsang.js"></script>
 <script>
-const UNI_DETAILS = {
 
-  '경북대학교': {
-    fullName: '경북대학교',
-    location: '대구 북구',
-    badges: ['gyeongsang', 'national', 'med'],
-    changes: [
-      { title: '의예과 지역인재전형 확대', from: '기존 비율', to: '의예·수의예·치의예 지역인재 비율 확대' },
-    ],
-    susi: [
-      { type:'교과', name:'교과(일반)',     count:800, minReq:'●', method:'학생부(교과) 100' },
-      { type:'종합', name:'종합 AAT',       count:600, minReq:'—', method:'❶ 서류100(3배수) ❷ 서류70+면접30' },
-      { type:'종합', name:'지역인재',        count:300, minReq:'—', method:'❶ 서류100(3배수) ❷ 서류70+면접30' },
-    ],
-    minScore: [
-      { name:'교과(일반)', track:'의예과',     국:'○', 수:'○(미/기)', 영:'○', 탐:'과2', req:'4합5', note:'' },
-      { name:'교과(일반)', track:'수의예과',   국:'○', 수:'○', 영:'○', 탐:'2', req:'3합6', note:'' },
-      { name:'교과(일반)', track:'치의예과',   국:'○', 수:'○(미/기)', 영:'○', 탐:'과2', req:'3합5', note:'' },
-    ],
-    jeongsi: [
-      { track:'인문', 국:30, 수:'25', 영:'20', 탐:25, 비고:'' },
-      { track:'자연', 국:25, 수:'30', 영:'20', 탐:25, 비고:'' },
-    ],
-  },
-
-  '부산대학교': {
-    fullName: '부산대학교',
-    location: '부산 금정구',
-    badges: ['gyeongsang', 'national', 'med'],
-    changes: [
-      { title: '학생부종합전형 면접 비율 변경', from: '서류100', to: '1단계 서류100(3배수) → 2단계 서류70+면접30' },
-    ],
-    susi: [
-      { type:'교과', name:'학생부교과',      count:700, minReq:'●', method:'학생부(교과) 100' },
-      { type:'종합', name:'학생부종합',      count:650, minReq:'—', method:'❶ 서류100(3배수) ❷ 서류70+면접30' },
-    ],
-    minScore: [
-      { name:'학생부교과', track:'의예과',     국:'○', 수:'○(미/기)', 영:'○', 탐:'과2', req:'4합5', note:'' },
-      { name:'학생부교과', track:'수의예과',   국:'○', 수:'○', 영:'○', 탐:'2', req:'3합6', note:'' },
-    ],
-    jeongsi: [
-      { track:'인문', 국:30, 수:'25', 영:'20', 탐:25, 비고:'' },
-      { track:'자연', 국:25, 수:'30', 영:'20', 탐:25, 비고:'' },
-    ],
-  },
-
-  '경상국립대': {
-    fullName: '경상국립대학교',
-    location: '경남 진주',
-    badges: ['gyeongsang', 'national', 'med'],
-    changes: [
-      { title: '지역인재전형 확대', from: '기존 비율', to: '의예·수의예 지역인재 비율 확대' },
-    ],
-    susi: [
-      { type:'교과', name:'학생부교과',    count:550, minReq:'●', method:'학생부(교과) 100' },
-      { type:'종합', name:'학생부종합',    count:450, minReq:'—', method:'❶ 서류100(3배수) ❷ 서류70+면접30' },
-    ],
-    minScore: [
-      { name:'학생부교과', track:'의예과',     국:'○', 수:'○(미/기)', 영:'○', 탐:'과2', req:'4합5', note:'' },
-      { name:'학생부교과', track:'수의예과',   국:'○', 수:'○', 영:'○', 탐:'2', req:'3합6', note:'' },
-    ],
-    jeongsi: [
-      { track:'인문', 국:30, 수:'25', 영:'20', 탐:25, 비고:'' },
-      { track:'자연', 국:25, 수:'30', 영:'20', 탐:25, 비고:'' },
-    ],
-  },
-
-  '계명대학교': {
-    fullName: '계명대학교',
-    location: '대구 달서구',
-    badges: ['gyeongsang', 'med'],
-    changes: [
-      { title: '논술전형 운영', from: '기존 논술전형', to: '논술전형 모집인원 유지' },
-    ],
-    susi: [
-      { type:'교과', name:'학생부교과',    count:500, minReq:'●', method:'학생부(교과) 100' },
-      { type:'종합', name:'학생부종합',    count:400, minReq:'—', method:'❶ 서류100(3배수) ❷ 서류70+면접30' },
-      { type:'논술', name:'논술우수자',    count:200, minReq:'●', method:'논술70 + 학생부30' },
-    ],
-    minScore: [
-      { name:'학생부교과', track:'의예과', 국:'○', 수:'○(미/기)', 영:'○', 탐:'과2', req:'4합6', note:'' },
-    ],
-    jeongsi: [
-      { track:'인문', 국:30, 수:'25', 영:'20', 탐:25, 비고:'' },
-      { track:'자연', 국:25, 수:'35', 영:'15', 탐:25, 비고:'' },
-    ],
-  },
-
-  '동아대학교': {
-    fullName: '동아대학교',
-    location: '부산 사하구',
-    badges: ['gyeongsang', 'med'],
-    changes: [
-      { title: '의예과 종합전형 확대', from: '기존 인원', to: '의예과 종합전형 모집인원 확대' },
-    ],
-    susi: [
-      { type:'교과', name:'학생부교과',    count:600, minReq:'●', method:'학생부(교과) 100' },
-      { type:'종합', name:'학생부종합',    count:350, minReq:'—', method:'❶ 서류100(3배수) ❷ 서류70+면접30' },
-    ],
-    minScore: [
-      { name:'학생부교과', track:'의예과', 국:'○', 수:'○(미/기)', 영:'○', 탐:'과2', req:'4합6', note:'' },
-    ],
-    jeongsi: [
-      { track:'인문', 국:30, 수:'25', 영:'20', 탐:25, 비고:'' },
-      { track:'자연', 국:25, 수:'30', 영:'20', 탐:25, 비고:'' },
-    ],
-  },
-
-  '영남대학교': {
-    fullName: '영남대학교',
-    location: '경북 경산',
-    badges: ['gyeongsang', 'med'],
-    changes: [
-      { title: '의예과 교과전형 수능최저 변경', from: '기존 기준', to: '수능최저학력기준 일부 변경' },
-    ],
-    susi: [
-      { type:'교과', name:'학생부교과',    count:550, minReq:'●', method:'학생부(교과) 100' },
-      { type:'종합', name:'학생부종합',    count:400, minReq:'—', method:'❶ 서류100(3배수) ❷ 서류70+면접30' },
-    ],
-    minScore: [
-      { name:'학생부교과', track:'의예과', 국:'○', 수:'○(미/기)', 영:'○', 탐:'과2', req:'4합6', note:'' },
-    ],
-    jeongsi: [
-      { track:'인문', 국:30, 수:'25', 영:'20', 탐:25, 비고:'' },
-      { track:'자연', 국:25, 수:'35', 영:'15', 탐:25, 비고:'' },
-    ],
-  },
-
-  '울산대학교': {
-    fullName: '울산대학교',
-    location: '울산 남구',
-    badges: ['gyeongsang', 'med'],
-    changes: [
-      { title: '의예과 전형 변경', from: '기존 전형', to: '의예과 수시 전형방법 변경' },
-    ],
-    susi: [
-      { type:'교과', name:'학생부교과',    count:450, minReq:'●', method:'학생부(교과) 100' },
-      { type:'종합', name:'학생부종합',    count:380, minReq:'—', method:'❶ 서류100(3배수) ❷ 서류70+면접30' },
-    ],
-    minScore: [
-      { name:'학생부교과', track:'의예과', 국:'○', 수:'○(미/기)', 영:'○', 탐:'과2', req:'4합5', note:'' },
-    ],
-    jeongsi: [
-      { track:'인문', 국:30, 수:'25', 영:'20', 탐:25, 비고:'' },
-      { track:'자연', 국:25, 수:'35', 영:'15', 탐:25, 비고:'' },
-    ],
-  },
-
-  '부경대학교': {
-    fullName: '부경대학교',
-    location: '부산 남구',
-    badges: ['gyeongsang', 'national'],
-    changes: [],
-    susi: [
-      { type:'교과', name:'학생부교과',    count:600, minReq:'—', method:'학생부(교과) 100' },
-      { type:'종합', name:'학생부종합',    count:400, minReq:'—', method:'❶ 서류100(3배수) ❷ 서류60+면접40' },
-    ],
-    jeongsi: [
-      { track:'인문', 국:30, 수:'25', 영:'20', 탐:25, 비고:'' },
-      { track:'자연', 국:25, 수:'30', 영:'20', 탐:25, 비고:'' },
-    ],
-  },
-
-};
 
 // Back to list — tell parent to restore
 function renderRegionSummary() {
@@ -188,8 +27,7 @@ function renderRegionSummary() {
 }
 
 function showUniversityDetail(key) {
-  let _d = UNI_DETAILS[key]; if(!_d){const _f=Object.keys(UNI_DETAILS).find(k=>key.includes(k)||k.includes(key));if(_f)_d=UNI_DETAILS[_f];}
-  const d = _d;
+  const d = UNI_DETAILS[UNI_KEYS[key]];
   document.getElementById('info-panel').classList.add('wide');
 
   if (!d) {
@@ -204,7 +42,7 @@ function showUniversityDetail(key) {
         <div class="no-data">
           <div style="font-size:32px;margin-bottom:12px">📋</div>
           <div style="color:#64748b;font-size:14px;font-weight:600">상세 정보 준비중</div>
-          <div style="color:#334155;font-size:15px;margin-top:8px">2027 모집요강 발표 후 업데이트 예정입니다</div>
+          <div style="color:#334155;font-size:15px;margin-top:8px">아직 상세 자료가 등록되지 않았습니다</div>
         </div>
       </div>`;
     return;
@@ -280,6 +118,7 @@ function showUniversityDetail(key) {
       <div class="detail-badges">${badgeHtml}</div>
     </div>
     <div class="detail-body">
+      ${reviewPanel(d)}
 
       ${d.changes && d.changes.length ? `
       <div class="detail-section">
@@ -289,7 +128,7 @@ function showUniversityDetail(key) {
 
       ${d.susi && d.susi.length ? `
       <div class="detail-section">
-        <div class="detail-section-title" style="--accent:#3b82f6">2. 수시모집 — 전형방법</div>
+        <div class="detail-section-title" style="--accent:#3b82f6">2. ${d.adiga ? '2028 ' : ''}수시모집 — 전형방법</div>
         <table class="adm-table">
           <thead><tr>
             <th class="th-susi" style="width:52px;white-space:nowrap">구분</th>
@@ -302,7 +141,7 @@ function showUniversityDetail(key) {
         </table>
       </div>` : ''}
 
-      ${d.minScore && d.minScore.length ? `
+      ${d.adiga ? adigaAdmissionsNotes(d) : d.minScore && d.minScore.length ? `
       <div class="detail-section">
         <div class="detail-section-title" style="--accent:#a78bfa">3. 수시모집 — 최저학력기준</div>
         <table class="adm-table min-table">
@@ -387,8 +226,7 @@ function showUniversityDetail(key) {
 
       <div class="detail-note">
         <strong>※ 주의사항</strong><br>
-        본 자료는 2027 대입전형 시행계획 기준으로 작성되었습니다.<br>
-        세부 모집인원 및 일정은 각 대학 모집요강(5월 말 발표 예정)을 반드시 확인하시기 바랍니다.<br>
+        세부 모집인원 및 일정은 각 대학 모집요강을 반드시 확인하시기 바랍니다.<br>
         경쟁률·취업률 등 통계자료 출처: <strong>adiga.kr</strong> (대입정보포털)
       </div>
     </div>

@@ -3,18 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>대학 진학 PreView — 2028 대입전형 시행계획</title>
+  <title>2028 대학진학</title>
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <link rel="stylesheet" href="style.css">
   <style>body{background:#fff}</style>
+<link rel="stylesheet" href="navigation.css">
 </head>
 <body>
 
-<header>
-  <div class="logo-wrap">
-    <div class="logo"><span class="sen">대학</span><span class="main">진학 PreView</span></div>
-    <div class="header-title">2028 대입전형 시행계획</div>
-  </div>
+<header class="site-header">
+  <div class="site-title">2028 대학진학</div>
+  <nav aria-label="주요 메뉴">
+    <a href="index.html" aria-current="page">지도로보기</a>
+    <a href="compare.html">대학비교표</a>
+    <a href="research/majors-2028/index.html">관심학과별 대학비교</a>
+  </nav>
   <div class="header-sub">서울특별시교육연구정보원<br>진학지원단</div>
 </header>
 
@@ -128,260 +131,9 @@
   </div>
 </main>
 
+<script src="review.js"></script>
+<script src="data/generated/regions.js"></script>
 <script>
-// ═══════════════════════════════════════════
-// Region data for non-Seoul regions
-// ═══════════════════════════════════════════
-const REGIONS = {
-  seoul: {
-    name:'서울', color:'#1b5e20', mapImage:null, mapLabel:null,
-    description:'서울특별시 소재 주요 대학교',
-    zoomViewBox:'382 218 45 50',
-    markers:[
-      // 상단 (도봉/노원/강북)
-      {name:'덕성여대',x:397,y:224,color:'#e11d48'},
-      {name:'한국성서대',x:410,y:225,color:'#16a34a'},
-      {name:'서울과기대',x:403,y:227,color:'#374151'},
-      {name:'서울여대',x:408,y:229,color:'#374151'},
-      {name:'삼육대',x:412,y:228,color:'#374151'},
-      {name:'광운대',x:405,y:231,color:'#374151'},
-      // 중상단 (성북/종로)
-      {name:'동덕여대',x:407,y:233,color:'#e11d48'},
-      {name:'상명대',x:396,y:232,color:'#374151'},
-      {name:'국민대',x:399,y:234,color:'#374151'},
-      {name:'성균관대',x:401,y:236,color:'#374151'},
-      {name:'한성대',x:404,y:236,color:'#374151'},
-      {name:'성신여대',x:406,y:235,color:'#374151'},
-      {name:'고려대',x:407,y:237,color:'#374151'},
-      {name:'경희대',x:410,y:238,color:'#374151'},
-      {name:'한국외대',x:412,y:238,color:'#374151'},
-      // 중앙 (서대문/마포/용산/성동)
-      {name:'연세대',x:394,y:239,color:'#374151'},
-      {name:'이화여대',x:397,y:241,color:'#e11d48',new2028:true},
-      {name:'홍익대',x:395,y:241,color:'#374151'},
-      {name:'서강대',x:396,y:242,color:'#374151'},
-      {name:'동국대',x:404,y:242,color:'#374151'},
-      {name:'한양대',x:409,y:243,color:'#374151'},
-      {name:'건국대',x:413,y:243,color:'#374151'},
-      {name:'서울시립대',x:411,y:240,color:'#374151'},
-      {name:'세종대',x:410,y:245,color:'#374151'},
-      // 중하단 (용산/관악/동작)
-      {name:'숙명여대',x:399,y:244,color:'#e11d48',new2028:true},
-      {name:'중앙대',x:398,y:249,color:'#374151'},
-      {name:'숭실대',x:400,y:250,color:'#374151',new2028:true},
-      {name:'서울교대',x:403,y:252,color:'#a21caf'},
-      {name:'서울대',x:400,y:259,color:'#374151'},
-      // 기타
-      {name:'강서대',x:387,y:243,color:'#16a34a'},
-      {name:'성공회대',x:387,y:252,color:'#16a34a'},
-    ],
-    universities:[
-      {name:'서울대학교',location:'서울 관악',national:true,tags:['수시','정시','의예'],special:['수의예','치의예']},
-      {name:'연세대학교',location:'서울 서대문',national:false,tags:['수시','정시','의예'],special:['치의예']},
-      {name:'고려대학교',location:'서울 성북',national:false,tags:['수시','정시','의예']},
-      {name:'성균관대학교',location:'서울 종로',national:false,tags:['수시','정시','의예']},
-      {name:'한양대학교',location:'서울 성동',national:false,tags:['수시','정시','의예']},
-      {name:'이화여대',location:'서울 서대문',national:false,tags:['수시','정시','의예'],special:['논술','약학'],new2028:true},
-      {name:'경희대학교',location:'서울 동대문',national:false,tags:['수시','정시','의예'],special:['논술','치의예','한의예']},
-      {name:'중앙대학교',location:'서울 동작',national:false,tags:['수시','정시','의예'],special:['논술']},
-      {name:'서울시립대',location:'서울 동대문',national:true,tags:['수시','정시']},
-      {name:'서강대학교',location:'서울 마포',national:false,tags:['수시','정시']},
-      {name:'건국대학교',location:'서울 광진',national:false,tags:['수시','정시','의예'],special:['논술']},
-      {name:'동국대학교',location:'서울 중구',national:false,tags:['수시','정시'],special:['논술']},
-      {name:'홍익대학교',location:'서울 마포',national:false,tags:['수시','정시'],special:['논술']},
-      {name:'숙명여대',location:'서울 용산',national:false,tags:['수시','정시'],special:['논술'],new2028:true},
-      {name:'국민대학교',location:'서울 성북',national:false,tags:['수시','정시'],special:['논술']},
-      {name:'숭실대학교',location:'서울 동작',national:false,tags:['수시','정시'],special:['논술'],new2028:true},
-      {name:'세종대학교',location:'서울 광진',national:false,tags:['수시','정시'],special:['논술']},
-      {name:'덕성여대',location:'서울 도봉',national:false,tags:['수시','정시']},
-      {name:'서울교대',location:'서울 서초',national:true,tags:['수시','정시'],special:['교육']},
-    ]
-  },
-  gyeonggi: {
-    name:'경기·인천', color:'#15803d', mapImage:'images/metro-map.png', mapLabel:'수도권 대학 지도',
-    description:'경기도·인천 소재 주요 대학교',
-    detailPage:'gyeonggi-detail.html',
-    zoomViewBox:'270 100 300 310',
-    markers:[
-      // 북부 (의정부/포천/고양)
-      {name:'대진대학교',x:460,y:130,color:'#374151'},
-      {name:'신한대',x:430,y:150,color:'#374151'},
-      {name:'한국항공대',x:380,y:155,color:'#374151'},
-      {name:'차의과학대',x:462,y:162,color:'#e11d48'},
-      // 인천/부천/시흥
-      {name:'인천가톨릭대',x:300,y:250,color:'#374151'},
-      {name:'인하대',x:325,y:248,color:'#e11d48'},
-      {name:'가톨릭대(성심)',x:345,y:240,color:'#374151'},
-      {name:'인천대',x:310,y:268,color:'#1d4ed8',new2028:true},
-      {name:'한국산업기술대',x:340,y:260,color:'#1d4ed8'},
-      // 안양/군포
-      {name:'성결대학교',x:375,y:282,color:'#374151'},
-      {name:'안양대',x:390,y:288,color:'#374151'},
-      {name:'한세대학교',x:370,y:298,color:'#374151',new2028:true},
-      // 안산/화성
-      {name:'한양대(ERICA)',x:360,y:312,color:'#374151',new2028:true},
-      {name:'협성대학교',x:380,y:358,color:'#374151'},
-      // 성남/용인
-      {name:'가천대',x:435,y:275,color:'#e11d48',new2028:true},
-      {name:'을지대',x:445,y:282,color:'#e11d48'},
-      {name:'경희대(국제)',x:455,y:320,color:'#374151'},
-      {name:'한국외대(글로벌)',x:465,y:328,color:'#374151'},
-      {name:'단국대(죽전)',x:445,y:310,color:'#e11d48',new2028:true},
-      {name:'명지대(자연)',x:440,y:330,color:'#374151',new2028:true},
-      {name:'강남대학교',x:450,y:342,color:'#374151'},
-      {name:'용인대',x:460,y:348,color:'#374151'},
-      // 수원/오산
-      {name:'성균관대(자연)',x:405,y:325,color:'#374151'},
-      {name:'아주대',x:395,y:335,color:'#e11d48',new2028:true},
-      {name:'경기대(수원)',x:390,y:348,color:'#374151',new2028:true},
-      {name:'한신대학교',x:410,y:350,color:'#374151'},
-      // 화성/평택/안성
-      {name:'수원대',x:380,y:368,color:'#374151'},
-      {name:'중앙대(안성)',x:435,y:378,color:'#374151'},
-      {name:'한경국립대',x:440,y:388,color:'#1d4ed8'},
-      {name:'평택대학교',x:385,y:392,color:'#374151'},
-    ],
-    universities:[
-      {name:'가천대학교',location:'경기 성남',national:false,tags:['수시','정시','의예'],special:['논술'],new2028:true},
-      {name:'아주대학교',location:'경기 수원',national:false,tags:['수시','정시','의예'],special:['논술'],new2028:true},
-      {name:'인하대학교',location:'인천',national:false,tags:['수시','정시','의예'],special:['논술','첨단학과']},
-      {name:'인천대학교',location:'인천 연수',national:true,tags:['수시','정시'],special:['첨단학과'],new2028:true},
-      {name:'단국대학교(죽전)',location:'경기 용인',national:false,tags:['수시','정시','의예'],special:['논술'],new2028:true},
-      {name:'경기대(수원)',location:'경기 수원',national:false,tags:['수시','정시'],special:['논술'],new2028:true},
-      {name:'성균관대(자연)',location:'경기 수원',national:false,tags:['수시','정시'],special:['첨단학과']},
-      {name:'한양대(ERICA)',location:'경기 안산',national:false,tags:['수시','정시'],special:['첨단학과'],new2028:true},
-      {name:'경희대(국제)',location:'경기 용인',national:false,tags:['수시','정시'],special:['첨단학과']},
-      {name:'중앙대(안성)',location:'경기 안성',national:false,tags:['수시','정시']},
-      {name:'한국외대(글로벌)',location:'경기 용인',national:false,tags:['수시','정시']},
-      {name:'가톨릭대(성심)',location:'경기 부천',national:false,tags:['수시','정시','의예']},
-      {name:'한국산업기술대',location:'경기 시흥',national:true,tags:['수시','정시']},
-      {name:'한경국립대',location:'경기 안성',national:true,tags:['수시','정시']},
-      {name:'명지대(자연)',location:'경기 용인',national:false,tags:['수시','정시'],new2028:true},
-      {name:'수원대학교',location:'경기 화성',national:false,tags:['수시','정시']},
-      {name:'안양대학교',location:'경기 안양',national:false,tags:['수시','정시']},
-      {name:'용인대학교',location:'경기 용인',national:false,tags:['수시','정시']},
-      {name:'신한대학교',location:'경기 의정부',national:false,tags:['수시','정시']},
-      {name:'차의과학대학교',location:'경기 포천',national:false,tags:['수시','정시','의예']},
-      {name:'을지대학교',location:'경기 성남',national:false,tags:['수시','정시','의예']},
-      {name:'한국항공대학교',location:'경기 고양',national:false,tags:['수시','정시']},
-      {name:'대진대학교',location:'경기 포천',national:false,tags:['수시','정시']},
-      {name:'강남대학교',location:'경기 용인',national:false,tags:['수시','정시']},
-      {name:'한세대학교',location:'경기 군포',national:false,tags:['수시','정시'],new2028:true},
-      {name:'협성대학교',location:'경기 화성',national:false,tags:['수시','정시']},
-      {name:'성결대학교',location:'경기 안양',national:false,tags:['수시','정시']},
-      {name:'한신대학교',location:'경기 오산',national:false,tags:['수시','정시']},
-      {name:'평택대학교',location:'경기 평택',national:false,tags:['수시','정시']},
-      {name:'인천가톨릭대',location:'인천',national:false,tags:['수시','정시']},
-    ]
-  },
-  gangwon:{name:'강원',color:'#b45309',mapImage:'images/korea-north.png',mapLabel:'강원 지역',description:'강원특별자치도 소재 주요 대학교',
-    detailPage:'gangwon-detail.html',
-    zoomViewBox:'400 10 380 400',
-    markers:[
-      {name:'강원대(춘천)',x:498,y:175,color:'#1d4ed8'},
-      {name:'춘천교대',x:485,y:188,color:'#a21caf'},
-      {name:'한림대학교',x:510,y:195,color:'#e11d48'},
-      {name:'강원대(삼척)',x:645,y:310,color:'#1d4ed8'},
-      {name:'연세대(미래)',x:500,y:270,color:'#374151'},
-      {name:'가톨릭관동대',x:660,y:215,color:'#e11d48'},
-      {name:'강릉원주대학교',x:670,y:190,color:'#1d4ed8'},
-    ],
-    universities:[{name:'강원대(춘천·삼척)',location:'강원 춘천/삼척',national:true,tags:['수시','정시','의예'],special:['수의예']},{name:'연세대(미래)',location:'강원 원주',national:false,tags:['수시','정시','의예']},{name:'한림대학교',location:'강원 춘천',national:false,tags:['수시','정시','의예']},{name:'가톨릭관동대',location:'강원 강릉',national:false,tags:['수시','정시','의예']},{name:'강릉원주대학교',location:'강원 강릉',national:true,tags:['수시','정시']},{name:'춘천교대',location:'강원 춘천',national:true,tags:['수시','정시'],special:['교육']}]},
-  chungcheong:{name:'충청·대전·세종',color:'#6d28d9',mapImage:'images/korea-north.png',mapLabel:'충청·대전·세종 지역',description:'충청도·대전·세종 소재 주요 대학교',
-    detailPage:'chungcheong-detail.html',
-    zoomViewBox:'280 300 300 220',
-    markers:[
-      // 충주
-      {name:'한국교통대',x:500,y:340,color:'#1d4ed8'},
-      // 청주권
-      {name:'충북대학교',x:480,y:375,color:'#1d4ed8',new2028:true},
-      {name:'한국교원대',x:500,y:388,color:'#1d4ed8'},
-      {name:'청주대학교',x:468,y:385,color:'#374151'},
-      {name:'서원대학교',x:492,y:370,color:'#374151'},
-      // 천안권
-      {name:'단국대(천안)',x:395,y:355,color:'#e11d48',new2028:true},
-      {name:'백석대학교',x:380,y:348,color:'#374151'},
-      {name:'상명대(천안)',x:410,y:348,color:'#374151',new2028:true},
-      {name:'남서울대학교',x:395,y:340,color:'#374151'},
-      // 아산권
-      {name:'순천향대학교',x:360,y:372,color:'#e11d48'},
-      {name:'호서대학교',x:375,y:380,color:'#374151'},
-      {name:'선문대학교',x:348,y:385,color:'#374151'},
-      // 세종
-      {name:'고려대(세종)',x:416,y:410,color:'#374151'},
-      // 공주/논산
-      {name:'공주대학교',x:385,y:435,color:'#1d4ed8'},
-      {name:'건양대학교',x:410,y:450,color:'#e11d48'},
-      // 대전권
-      {name:'KAIST',x:428,y:458,color:'#0e7490'},
-      {name:'충남대학교',x:440,y:445,color:'#1d4ed8'},
-      {name:'한남대학교',x:460,y:438,color:'#374151'},
-      {name:'한밭대학교',x:450,y:455,color:'#1d4ed8'},
-      {name:'대전대학교',x:465,y:450,color:'#e11d48'},
-      {name:'배재대학교',x:435,y:435,color:'#374151'},
-      {name:'목원대학교',x:425,y:442,color:'#374151'},
-      {name:'우송대학교',x:455,y:462,color:'#374151'},
-    ],
-    universities:[
-      {name:'KAIST',location:'대전 유성',national:true,tags:['수시'],special:['첨단학과']},
-      {name:'충남대학교',location:'대전 유성',national:true,tags:['수시','정시','의예'],special:['수의예','첨단학과']},
-      {name:'충북대학교',location:'충북 청주',national:true,tags:['수시','정시','의예'],special:['수의예'],new2028:true},
-      {name:'단국대(천안)',location:'충남 천안',national:false,tags:['수시','정시','의예'],new2028:true},
-      {name:'순천향대학교',location:'충남 아산',national:false,tags:['수시','정시','의예']},
-      {name:'건양대학교',location:'충남 논산',national:false,tags:['수시','정시','의예']},
-      {name:'대전대학교',location:'대전 동구',national:false,tags:['수시','정시'],special:['한의예']},
-      {name:'고려대(세종)',location:'세종',national:false,tags:['수시','정시']},
-      {name:'한국교원대',location:'충북 청주',national:true,tags:['수시','정시'],special:['교육']},
-      {name:'한국교통대',location:'충북 충주',national:true,tags:['수시','정시']},
-      {name:'한밭대학교',location:'대전 유성',national:true,tags:['수시','정시']},
-      {name:'공주대학교',location:'충남 공주',national:true,tags:['수시','정시']},
-      {name:'호서대학교',location:'충남 아산',national:false,tags:['수시','정시']},
-      {name:'백석대학교',location:'충남 천안',national:false,tags:['수시','정시']},
-      {name:'선문대학교',location:'충남 아산',national:false,tags:['수시','정시']},
-      {name:'상명대(천안)',location:'충남 천안',national:false,tags:['수시','정시'],new2028:true},
-      {name:'남서울대학교',location:'충남 천안',national:false,tags:['수시','정시']},
-      {name:'한남대학교',location:'대전 대덕',national:false,tags:['수시','정시']},
-      {name:'배재대학교',location:'대전 서구',national:false,tags:['수시','정시']},
-      {name:'목원대학교',location:'대전 서구',national:false,tags:['수시','정시']},
-      {name:'우송대학교',location:'대전 동구',national:false,tags:['수시','정시']},
-      {name:'청주대학교',location:'충북 청주',national:false,tags:['수시','정시']},
-      {name:'서원대학교',location:'충북 청주',national:false,tags:['수시','정시']},
-    ]},
-  gyeongsang:{name:'경상·대구·부산',color:'#b91c1c',mapImage:'images/korea-mid.png',mapLabel:'경상·부산·울산 지역',description:'경상도·대구·부산·울산 소재 주요 대학교',
-    detailPage:'gyeongsang-detail.html',
-    zoomViewBox:'460 350 310 350',
-    markers:[
-      {name:'경북대학교',x:615,y:510,color:'#1d4ed8'},
-      {name:'계명대학교',x:600,y:528,color:'#e11d48'},
-      {name:'영남대학교',x:640,y:518,color:'#e11d48'},
-      {name:'울산대학교',x:695,y:575,color:'#e11d48'},
-      {name:'경상국립대',x:540,y:618,color:'#1d4ed8'},
-      {name:'부산대학교',x:665,y:633,color:'#1d4ed8'},
-      {name:'동아대학교',x:655,y:650,color:'#e11d48'},
-      {name:'부경대학교',x:680,y:648,color:'#1d4ed8'},
-    ],
-    universities:[{name:'경북대학교',location:'대구',national:true,tags:['수시','정시','의예'],special:['수의예','첨단학과']},{name:'부산대학교',location:'부산',national:true,tags:['수시','정시','의예'],special:['수의예']},{name:'경상국립대',location:'경남 진주',national:true,tags:['수시','정시','의예'],special:['수의예']},{name:'계명대학교',location:'대구',national:false,tags:['수시','정시','의예']},{name:'동아대학교',location:'부산',national:false,tags:['수시','정시','의예']},{name:'영남대학교',location:'경북 경산',national:false,tags:['수시','정시','의예']},{name:'울산대학교',location:'울산',national:false,tags:['수시','정시','의예']},{name:'부경대학교',location:'부산',national:true,tags:['수시','정시'],special:['첨단학과']}]},
-  jeolla:{name:'전라·광주',color:'#0f766e',mapImage:'images/korea-south.png',mapLabel:'전라·광주 지역',description:'전라도·광주 소재 주요 대학교',
-    detailPage:'jeolla-detail.html',
-    zoomViewBox:'250 460 290 330',
-    markers:[
-      {name:'원광대학교',x:390,y:520,color:'#e11d48'},
-      {name:'전북대학교',x:420,y:540,color:'#1d4ed8'},
-      {name:'전남대학교',x:385,y:625,color:'#1d4ed8'},
-      {name:'조선대학교',x:370,y:638,color:'#e11d48'},
-      {name:'광주교대',x:398,y:642,color:'#1d4ed8'},
-    ],
-    universities:[{name:'전남대학교',location:'광주',national:true,tags:['수시','정시','의예'],special:['수의예','치의예','첨단학과']},{name:'전북대학교',location:'전북 전주',national:true,tags:['수시','정시','의예'],special:['수의예','치의예']},{name:'조선대학교',location:'광주',national:false,tags:['수시','정시','의예'],special:['치의예']},{name:'원광대학교',location:'전북 익산',national:false,tags:['수시','정시','의예','한의예']},{name:'광주교대',location:'광주',national:true,tags:['수시','정시'],special:['교육']}]},
-  jeju:{name:'제주',color:'#0369a1',mapImage:null,mapLabel:null,description:'제주특별자치도 소재 대학교',
-    detailPage:'jeju-detail.html',
-    zoomViewBox:'240 860 200 120',
-    markers:[
-      {name:'제주대학교',x:335,y:925,color:'#1d4ed8'},
-    ],
-    universities:[{name:'제주대학교',location:'제주 제주시',national:true,tags:['수시','정시','의예'],special:['수의예','첨단학과']}]},
-};
-
-// ═══════════════════════════════════════════
 // State
 // ═══════════════════════════════════════════
 let selectedRegion = null;
@@ -444,7 +196,7 @@ function zoomToRegion(key) {
     const g = document.getElementById('uni-markers-overlay');
     g.style.display = '';
     g.innerHTML = (r.markers || []).map(m => `
-      <g class="svg-uni-marker" style="cursor:pointer" data-uni="${m.name}"${m.new2028?' data-new2028="1"':''}>
+      <g class="svg-uni-marker" style="cursor:pointer" data-uni="${m.key}"${m.new2028?' data-new2028="1"':''}>
         <circle cx="${m.x}" cy="${m.y}" r="1.4" fill="${m.color}" stroke="#fff" stroke-width="0.5"/>
         <rect class="uni-bg" rx="2" ry="2" fill="#fff" stroke="#e2e8f0" stroke-width="0.4" style="filter:drop-shadow(0 1px 2px rgba(0,0,0,.1))"/>
         <text class="uni-txt" x="${m.x + 5}" y="${m.y - 0.5}" font-size="4.2" font-weight="700" fill="#1e293b" font-family="'Pretendard Variable',Pretendard,sans-serif" dominant-baseline="central" alignment-baseline="central">${m.name}</text>
@@ -521,7 +273,7 @@ function highlightMarker(uniName) {
   const g = document.getElementById('uni-markers-overlay');
   g.querySelectorAll('.svg-uni-marker').forEach(mk => {
     mk.classList.remove('selected');
-    if (mk.dataset.uni && (uniName.includes(mk.dataset.uni) || mk.dataset.uni.includes(uniName.replace('학교','')))) {
+    if (mk.dataset.uni === uniName) {
       mk.classList.add('selected');
     }
   });
@@ -598,55 +350,7 @@ function resetMapZoom() {
 // ═══════════════════════════════════════════
 // Recent updates panel (home default)
 // ═══════════════════════════════════════════
-// 수능최저 데이터 (의학계열 제외, new2028 대학만)
-const MIN_SCORE_MAP = {
-  '최저없음': [
-    { name:'서울여대', detail:'논술우수자·바롬인재·AI융합인재', regionKey:'seoul' },
-    { name:'아주대학교', detail:'논술우수자 전모집단위', regionKey:'gyeonggi' },
-    { name:'경기대(수원)', detail:'논술·학교장추천·KGU종합·SW', regionKey:'gyeonggi' },
-    { name:'단국대학교(죽전)', detail:'논술(일반학과)·SW인재·DKU면접형', regionKey:'gyeonggi' },
-    { name:'한양대(ERICA)', detail:'면접형·고른기회', regionKey:'gyeonggi' },
-    { name:'명지대(자연)', detail:'교과면접·명지인재면접·크리스천리더', regionKey:'gyeonggi' },
-    { name:'한세대학교', detail:'전 전형 최저 없음', regionKey:'gyeonggi' },
-    { name:'충북대학교', detail:'학생부종합Ⅰ', regionKey:'chungcheong' },
-    { name:'상명대(천안)', detail:'상명인재·기회균형', regionKey:'chungcheong' },
-  ],
-  '2합5': [
-    { name:'숙명여대', detail:'논술우수자 인문/자연', regionKey:'seoul' },
-    { name:'아주대학교', detail:'고교추천·ACE 자연', regionKey:'gyeonggi' },
-    { name:'가천대학교', detail:'논술·학생부 바이오로직스', regionKey:'gyeonggi' },
-    { name:'단국대(천안)', detail:'교과우수자 간호', regionKey:'chungcheong' },
-  ],
-  '2합6': [
-    { name:'숭실대학교', detail:'교과·논술 전계열', regionKey:'seoul' },
-    { name:'가천대학교', detail:'논술·학생부 인문/자연', regionKey:'gyeonggi' },
-    { name:'아주대학교', detail:'고교추천·ACE 인문', regionKey:'gyeonggi' },
-    { name:'인천대학교', detail:'교과 동북아통상', regionKey:'gyeonggi' },
-    { name:'단국대학교(죽전)', detail:'지역균형선발', regionKey:'gyeonggi' },
-    { name:'한양대(ERICA)', detail:'논술 전모집단위(신설)', regionKey:'gyeonggi' },
-    { name:'명지대(자연)', detail:'학교장추천·인재 인문', regionKey:'gyeonggi' },
-  ],
-  '2합7': [
-    { name:'이화여대', detail:'고교추천·논술 일반', regionKey:'seoul' },
-    { name:'서울여대', detail:'교과우수자 전계열', regionKey:'seoul' },
-    { name:'동덕여대', detail:'교과·논술 전모집단위', regionKey:'seoul' },
-    { name:'경기대(수원)', detail:'교과성적우수자', regionKey:'gyeonggi' },
-    { name:'인천대학교', detail:'교과 전모집단위', regionKey:'gyeonggi' },
-    { name:'명지대(자연)', detail:'학교장추천·인재 자연', regionKey:'gyeonggi' },
-  ],
-  '2합8': [
-    { name:'충북대학교', detail:'교과·종합 인문/자연', regionKey:'chungcheong' },
-    { name:'단국대(천안)', detail:'지역균형·교과 전체', regionKey:'chungcheong' },
-    { name:'상명대(천안)', detail:'교과 간호', regionKey:'chungcheong' },
-  ],
-  '3합5': [
-    { name:'이화여대', detail:'고교추천·미래인재 스크랜튼', regionKey:'seoul' },
-  ],
-  '3합7': [
-    { name:'이화여대', detail:'고교추천·미래인재·논술 일반', regionKey:'seoul' },
-  ],
-};
-
+let reviewFilter = 'all';
 function renderRecentUpdates(activeTab) {
   activeTab = activeTab || 'all';
   const TAG_STYLES = {'수시':'tag-susi','정시':'tag-jeongsi','의예':'tag-med','치의예':'tag-med','한의예':'tag-med','수의예':'tag-med','논술':'tag-eng','교육':'tag-edu','사관학교':'tag-edu','첨단학과':'tag-eng'};
@@ -659,12 +363,22 @@ function renderRecentUpdates(activeTab) {
     });
   });
 
+  const dateOf = u => u.review.updatedAt || u.review.updatedBy;
+  updated.sort((a,b) => dateOf(b).localeCompare(dateOf(a)));
+  const entries = activeTab === 'all' ? updated : MIN_SCORE_MAP[activeTab].map(entry => ({
+    ...entry, review: REGIONS[entry.regionKey].universities.find(u => u.key === entry.key).review
+  }));
+  const visible = entries.filter(u => reviewFilter === 'all' || u.review.state === reviewFilter);
+  const statusOptions = Object.entries({all:'전체 상태', ...reviewLabels}).map(([id,label]) => {
+    const count = entries.filter(u => id === 'all' || u.review.state === id).length;
+    return `<option value="${id}" ${id === reviewFilter ? 'selected' : ''}>${label} (${count})</option>`;
+  }).join('');
   const tabs = ['all', ...Object.keys(MIN_SCORE_MAP)];
   const tabLabels = { all: '전체 보기' };
   const tabHtml = tabs.map(t => {
     const label = tabLabels[t] || t;
     const isActive = t === activeTab;
-    return `<button onclick="renderRecentUpdates('${t}')" style="
+    return `<button aria-pressed="${isActive}" onclick="renderRecentUpdates('${t}')" style="
       padding:6px 12px;border-radius:20px;border:1px solid ${isActive ? '#e11d48' : '#e2e8f0'};
       background:${isActive ? '#e11d48' : '#fff'};color:${isActive ? '#fff' : '#475569'};
       font-size:13px;font-weight:${isActive ? '700' : '500'};cursor:pointer;white-space:nowrap;
@@ -673,37 +387,35 @@ function renderRecentUpdates(activeTab) {
 
   let listHtml = '';
   if (activeTab === 'all') {
-    listHtml = updated.map(u => {
+    listHtml = visible.map(u => {
       const allTags = [...u.tags, ...(u.special || [])];
-      return `<div class="uni-item" style="cursor:pointer" onclick="jumpToUni('${u.regionKey}','${u.name}')">
+      return `<div class="uni-item" style="cursor:pointer" onclick="jumpToUni('${u.regionKey}','${u.key}')">
         <div class="uni-item-top">
           <div class="uni-name">${u.name}<span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:#e11d48;color:#fff;font-size:9px;font-weight:800;margin-left:4px;vertical-align:middle;line-height:1">N</span></div>
           ${u.national ? '<span class="uni-national">국립</span>' : ''}
         </div>
         <div class="uni-location">📍 ${u.location}</div>
+        <div class="review-line">${reviewBadge(u.review)} ${updateDate(u.review)}</div>
         <div class="uni-tags">${allTags.map(t => `<span class="tag ${TAG_STYLES[t] || 'tag-susi'}">${t}</span>`).join('')}</div>
       </div>`;
     }).join('');
   } else {
-    const entries = MIN_SCORE_MAP[activeTab] || [];
-    listHtml = entries.map(e => {
-      const u = updated.find(u => u.name === e.name || u.name.includes(e.name) || e.name.includes(u.name.replace('학교','')));
-      const loc = u ? u.location : '';
-      const rk = e.regionKey;
-      const clickName = e.name;
+    listHtml = visible.map(e => {
+      const {location: loc, regionKey: rk, key: clickName} = e;
       return `<div class="uni-item" style="cursor:pointer" onclick="jumpToUni('${rk}','${clickName}')">
         <div class="uni-item-top">
           <div class="uni-name">${e.name}<span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:#e11d48;color:#fff;font-size:9px;font-weight:800;margin-left:4px;vertical-align:middle;line-height:1">N</span></div>
         </div>
+        <div class="review-line">${reviewBadge(e.review)} ${updateDate(e.review)}</div>
         ${loc ? `<div class="uni-location">📍 ${loc}</div>` : ''}
-        <div style="font-size:13px;color:#475569;margin-top:2px;padding:0 12px 0 0">${e.detail}</div>
+        <div style="font-size:13px;color:#475569;margin-top:2px;padding:0 12px 0 0">${e.labels.join(activeTab === '최저없음' ? ' · ' : '<br>')}</div>
       </div>`;
     }).join('');
   }
 
   const countText = activeTab === 'all'
-    ? `<strong>${updated.length}개교</strong> 2028 시행계획 반영 완료`
-    : `수능최저 <strong>${activeTab}</strong> — ${(MIN_SCORE_MAP[activeTab]||[]).length}개교 (의학계열 제외)`;
+    ? `<strong>${visible.length}개교</strong> · N은 2028 자료 입력 표시`
+    : `수능최저 <strong>${activeTab}</strong> — ${visible.length}개교 (의학계열 제외)`;
 
   document.getElementById('info-panel').innerHTML = `
     <div class="region-content">
@@ -714,9 +426,13 @@ function renderRecentUpdates(activeTab) {
           <span class="region-stat">${countText}</span>
         </div>
       </div>
-      <div style="display:flex;gap:6px;padding:0;margin-bottom:4px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none">${tabHtml}</div>
+      <div style="display:flex;gap:6px;padding:0;margin-bottom:4px;flex-wrap:wrap">${tabHtml}</div>
+      <label class="review-filter">검증 상태
+        <select onchange="reviewFilter=this.value;renderRecentUpdates('${activeTab}')">${statusOptions}</select>
+      </label>
       <div class="section-title">${activeTab === 'all' ? '최근 업데이트 대학' : activeTab === '최저없음' ? '수능최저 없는 전형' : '수능최저 ' + activeTab + ' 대학'}</div>
-      <div class="uni-list">${listHtml}</div>
+      ${activeTab === '최저없음' ? '<p style="font-size:13px;color:#475569">최저가 ‘—’로 명시된 전형만 표시합니다. 빈칸과 일부 모집단위에만 적용되는 전형은 제외합니다.</p>' : ''}
+      <div class="uni-list">${listHtml || '<p>선택한 조건에 해당하는 대학이 없습니다.</p>'}</div>
       <div style="padding:16px 20px;color:#9ca3af;font-size:12px;text-align:center">지도에서 지역을 클릭하면 해당 지역 전체 대학을 볼 수 있습니다</div>
     </div>`;
 }
@@ -776,9 +492,10 @@ function renderRegionInfo(key) {
   const uniList = r.universities.map(u => {
     const allTags = [...u.tags,...(u.special||[])];
     const nBadge = u.new2028 ? '<span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:#e11d48;color:#fff;font-size:9px;font-weight:800;margin-left:4px;vertical-align:middle;line-height:1">N</span>' : '';
-    return `<div class="uni-item" onmouseenter="highlightMarker('${u.name}')" onmouseleave="clearMarkerHighlight()" onclick="openUniDetail('${u.name}')" style="cursor:pointer">
+    return `<div class="uni-item" onmouseenter="highlightMarker('${u.key}')" onmouseleave="clearMarkerHighlight()" onclick="openUniDetail('${u.key}')" style="cursor:pointer">
       <div class="uni-item-top"><div class="uni-name">${u.name}${nBadge}</div>${u.national?'<span class="uni-national">국립</span>':''}</div>
       <div class="uni-location">📍 ${u.location}</div>
+        <div class="review-line">${reviewBadge(u.review)} ${updateDate(u.review)}</div>
       <div class="uni-tags">${allTags.map(t=>`<span class="tag ${TAG_STYLES[t]||'tag-susi'}">${t}</span>`).join('')}</div>
     </div>`;
   }).join('');

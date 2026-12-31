@@ -1,0 +1,69 @@
+{
+  "key": "배재대학교",
+  "detail": {
+    "fullName": "배재대학교",
+    "location": "대전 서구",
+    "badges": [
+      "chungcheong"
+    ],
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "50, 130, 207",
+      "note": "일부 전형만 수록. 대학별 시행계획 대조 전"
+    },
+    "susi": [
+      {
+        "type": "교과",
+        "name": "배재대(대전) · 교과 · 인문, 자연",
+        "method": "교과100",
+        "count": 982,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "배재대(대전) · 일반고 교과 · 인문, 자연",
+        "method": "교과100",
+        "count": 332,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "배재대(대전) · 지역인재Ⅰ · 인문, 자연",
+        "method": "교과100",
+        "count": 85,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "배재대(대전) · 지역인재Ⅱ · 간호학과",
+        "method": "교과100",
+        "count": 3,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "배재대(대전) · 항공인재 · 항공 서비스",
+        "method": "교과60+면접40",
+        "count": 10,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "배재대(대전) · 서류100",
+        "method": "학생부100",
+        "count": 78,
+        "minReq": "—"
+      }
+    ],
+    "changes": [
+      {
+        "title": "배재대(대전) 정시 수능전형 모집인원",
+        "from": "21명",
+        "to": "26명"
+      }
+    ],
+    "jeongsiNote": "배재대(대전) 수능전형 26명 (인문 6명, 자연 20명)."
+  }
+}

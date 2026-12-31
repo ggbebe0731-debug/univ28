@@ -1,0 +1,114 @@
+{
+  "key": "강서대",
+  "detail": {
+    "fullName": "강서대학교",
+    "location": "서울 양천구",
+    "badges": [
+      "seoul"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "일반학생 · 인문, 자연",
+        "method": "1단계(10배수): 교과100 2단계: 1단계80+면접20",
+        "count": 66,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "일반학생 · 간호",
+        "method": "1단계(7배수): 교과100 2단계: 1단계80+면접20",
+        "count": 37,
+        "minReq": "●"
+      },
+      {
+        "type": "교과",
+        "name": "교과 우수자 · 인문, 자연",
+        "method": "교과100",
+        "count": 106,
+        "minReq": "—"
+      }
+    ],
+    "minScore": [
+      {
+        "name": "일반학생",
+        "req": "국,수,영,탐(1) 중 2개 합 8",
+        "track": "간호"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "신학/경영/사회복지/상담심리",
+        "국": 40,
+        "수": "30",
+        "영": "30",
+        "탐": 0,
+        "비고": ""
+      },
+      {
+        "track": "식품영양/간호",
+        "국": 30,
+        "수": "40",
+        "영": "30",
+        "탐": 0,
+        "비고": ""
+      }
+    ],
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "일반학생",
+          "count": 107,
+          "minReq": "간호●",
+          "method": "간호: 학생부(교과)80+면접20"
+        },
+        {
+          "type": "교과",
+          "name": "교과우수자",
+          "count": 106,
+          "minReq": "—",
+          "method": "학생부(교과) 100"
+        }
+      ],
+      "minScore": [
+        {
+          "name": "일반학생",
+          "track": "간호학과",
+          "국": "○",
+          "수": "○",
+          "영": "○",
+          "탐": "1",
+          "req": "2합8",
+          "note": ""
+        }
+      ]
+    },
+    "adiga": {
+      "susi": true,
+      "pages": "41"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 41쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "marker": {
+    "order": 29,
+    "name": "강서대",
+    "x": 387,
+    "y": 243,
+    "color": "#16a34a"
+  },
+  "localMarker": {
+    "order": 40,
+    "x": 17,
+    "y": 52,
+    "side": "r",
+    "color": "#16a34a"
+  }
+}

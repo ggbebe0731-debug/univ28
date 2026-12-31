@@ -1,0 +1,106 @@
+{
+  "key": "백석대학교",
+  "detail": {
+    "fullName": "백석대학교",
+    "location": "충남 천안",
+    "badges": [
+      "chungcheong"
+    ],
+    "changes": [],
+    "susi": [
+      {
+        "type": "교과",
+        "name": "백석대(천안) · 백석인재 · 인문, 자연",
+        "method": "교과60+면접40",
+        "count": 255,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "백석대(천안) · 일반 · 인문, 자연",
+        "method": "교과90+출결10",
+        "count": 1150,
+        "minReq": "—"
+      },
+      {
+        "type": "교과",
+        "name": "백석대(천안) · 지역인재 (일반) · 인문, 자연",
+        "method": "교과90+출결10",
+        "count": 200,
+        "minReq": "—"
+      },
+      {
+        "type": "종합",
+        "name": "백석대(천안) · 창의인재",
+        "method": "학생부100(항공서비스 면접40+학생 부60)",
+        "count": 283,
+        "minReq": "—"
+      }
+    ],
+    "jeongsi": [
+      {
+        "track": "인문",
+        "국": 30,
+        "수": "25",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      },
+      {
+        "track": "자연",
+        "국": 25,
+        "수": "30",
+        "영": "20",
+        "탐": 25,
+        "비고": ""
+      }
+    ],
+    "previousAdmissions": {
+      "susi": [
+        {
+          "type": "교과",
+          "name": "학생부교과",
+          "count": 620,
+          "minReq": "—",
+          "method": "학생부(교과) 100"
+        },
+        {
+          "type": "종합",
+          "name": "백석인재",
+          "count": 350,
+          "minReq": "—",
+          "method": "서류100"
+        }
+      ],
+      "minScore": []
+    },
+    "minScore": [],
+    "adiga": {
+      "susi": true,
+      "pages": "53, 132"
+    },
+    "review": {
+      "status": "pending",
+      "type": "2028학년도 대입정보 119",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
+      "pages": "PDF 53, 132쪽",
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+    }
+  },
+  "card": {
+    "order": 13,
+    "name": "백석대학교",
+    "national": false,
+    "tags": [
+      "수시",
+      "정시"
+    ]
+  },
+  "marker": {
+    "order": 6,
+    "name": "백석대학교",
+    "x": 380,
+    "y": 348,
+    "color": "#374151"
+  }
+}
