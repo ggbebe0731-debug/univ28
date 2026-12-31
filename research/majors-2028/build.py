@@ -82,7 +82,7 @@ for row in rows:
  missing='공동 배정' if '정시' in note and '공동' in note.split('정시')[-1] else '인원 미확인'
  if not detail:regular_html=f'<span class="pending">{missing}</span>'
  export.append(row+[criterion,' | '.join(x for _,x in early),' | '.join(x for _,x in detail) or missing,' | '.join(sorted(sources))])
- out.append(f'<tr data-group="{g}" data-alias="{alias}"><td>{u}<br><small>{g.replace(" / ","<br>")}</small></td><td><strong>{n}</strong><br><small>{note}</small><br><small>{refs}</small></td><td>{a or "—"}</td><td>{b or "—"}</td><td>{total or "—"}</td><td>{pathways}</td><td>{criterion}</td><td class="regular">{regular_html}</td></tr>')
+ out.append(f'<tr data-school="{u}" data-group="{g}" data-alias="{alias}"><td>{u}<br><small>{g.replace(" / ","<br>")}</small></td><td><strong>{n}</strong><br><small>{note}</small><br><small>{refs}</small></td><td>{a or "—"}</td><td>{b or "—"}</td><td>{total or "—"}</td><td>{pathways}</td><td>{criterion}</td><td class="regular">{regular_html}</td></tr>')
 p.write_text(re.sub('<tbody>.*?</tbody>','<tbody>\n'+'\n'.join(out)+'\n</tbody>',page,flags=re.S))
 
 with open('comparison.csv','w',encoding='utf-8-sig') as f:
