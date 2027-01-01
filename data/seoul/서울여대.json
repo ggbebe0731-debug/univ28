@@ -231,7 +231,11 @@
       }
     ],
     "jeongsiNote": "정시 가군 276명(사회과학대·과기융합대·미래산업융합대·산업디자인·공예컬렉터블), 나군 196명(자유전공학부·스포츠운동과학·현대미술·시각디자인), 다군 257명(인문대·사회과학대일부·과기융합대일부·첨단미디어디자인). 수능: 국·수·탐 백분위 반영, 영어 등급환산.",
-    "enrollmentImg": "images/enrollment/seoulWoman.png"
+    "enrollmentImg": "images/enrollment/seoulWoman.png",
+    "gradeComparison": {
+      "year": 2028,
+      "scope": "지정 교과 내 전 과목"
+    }
   },
   "marker": {
     "order": 3,

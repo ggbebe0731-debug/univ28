@@ -259,7 +259,11 @@
       }
     ],
     "jeongsiNote": "정시 가군 6명(사진영상미디어), 나군 347명(수능)+130명(실기). 수능활용지표: 국·수·탐 백분위, 영어 등급환산. 영역별 가산점 없음(한국사만 가산).",
-    "enrollmentImg": "images/enrollment/sangmung.png"
+    "enrollmentImg": "images/enrollment/sangmung.png",
+    "gradeComparison": {
+      "year": 2028,
+      "scope": "전 교과 중 석차등급 산출 과목"
+    }
   },
   "card": {
     "order": 15,

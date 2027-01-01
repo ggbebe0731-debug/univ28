@@ -202,7 +202,15 @@
     "jeongsiNote": "다군 일반전형 207명 · 수능 90% + 출결 10%. 디자인 46명은 수능 40% + 실기 60%, 스포츠 10명은 수능 60% + 실기 40%.",
     "enrollmentImg": [
       "images/enrollment/hk28table.png"
-    ]
+    ],
+    "gradeComparison": {
+      "year": 2028,
+      "scope": "전 교과 전 과목",
+      "target": "학생부 교과성적 반영 전형",
+      "text": "전 모집단위 전 교과",
+      "period": "졸업예정자 3학년 1학기까지, 졸업자 3학년 2학기까지",
+      "method": "교과별 전 과목 등급 반영. 학년별 비율 구분 없음"
+    }
   },
   "card": {
     "order": 13,

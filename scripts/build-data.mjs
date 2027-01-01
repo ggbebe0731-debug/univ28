@@ -58,6 +58,17 @@ outputs.compare = { COLLEGES: Object.entries(regions).flatMap(([region, data]) =
     }
     const {fullName, location, review, total, susi, minScore, jeongsi, jeongsiNote} = detail;
     const school = {id: region + '/' + key, key, region: data.name, fullName, location, review, susi, minScore};
+    // 수시 일부 대학은 다른 학년도의 교과 환산표를 가져오지 않는다.
+    const g = review.current ? detail.gradeConversion : null;
+    const summary = detail.gradeComparison?.year === 2028 ? detail.gradeComparison : null;
+    if (g || summary) {
+      const {target, subjects, method, period, note, tables} = g || {};
+      const text = !subjects?.length ? tables?.[0]?.subtitle : undefined;
+      const e = review.current ? detail.comprehensiveEval : null;
+      const evaluation = [e?.method, e?.criteria?.find(c => c.평가항목 === '학업성취도')?.내용,
+        e?.items?.[0]?.평가내용].filter(Boolean).join(' · ');
+      school.grades = {evaluation, target, subjects, method, period, note, text, ...summary};
+    }
     // 지도에는 통합 표기되어 있지만 비교용 수시 자료는 춘천 캠퍼스 범위다.
     if (key === '강원대(춘천·삼척)' && !review.current) {
       school.key = '강원대(춘천)';

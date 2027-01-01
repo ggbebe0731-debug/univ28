@@ -18,10 +18,10 @@ export function reviewFor(key, detail) {
   const early = total?.수시 ?? total?.susi;
   const regular = total?.정시 ?? total?.jeongsi;
   const count = total?.총계 ?? total?.total;
-  const warning = total && early + regular !== count
+  const warning = total && early + regular + (total.자율모집 ?? 0) !== count
     ? `모집인원 확인 필요 · 수시 ${early}명 + 정시 ${regular}명과 총계 ${count}명이 다릅니다.` : '';
   const stale = status === 'verified' && updatedAt > checkedAt;
   const state = warning || stale ? 'attention' : status;
-  return {state, current, type, source, pages, checkedAt, updatedAt, updatedBy, note,
+  return {state, ...(detail.review?.checkMinimum && !current ? {checkMinimum:true} : {}), current, type, source, pages, checkedAt, updatedAt, updatedBy, note,
     warning: warning || (stale ? '원문 확인 이후 수정된 자료입니다.' : '')};
 }

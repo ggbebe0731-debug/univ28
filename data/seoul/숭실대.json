@@ -251,7 +251,11 @@
     "enrollmentImg": [
       "images/enrollment/sungsil1.png",
       "images/enrollment/sungsil2.png"
-    ]
+    ],
+    "gradeComparison": {
+      "year": 2028,
+      "scope": "지정 교과 내 전 과목"
+    }
   },
   "card": {
     "order": 15,

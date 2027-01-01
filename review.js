@@ -3,7 +3,7 @@ const reviewLabels = {
 };
 
 function reviewBadge(review) {
-  return `<span class="review-badge ${review.state}">${reviewLabels[review.state]}</span>`;
+  return `<span class="review-badge ${review.state}">${review.checkMinimum ? '원문 추가 확인 필요' : reviewLabels[review.state]}</span>`;
 }
 
 function updateDate(review) {

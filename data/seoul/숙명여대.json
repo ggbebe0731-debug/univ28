@@ -253,7 +253,11 @@
     "enrollmentImg": [
       "images/enrollment/sukmyeng1.png",
       "images/enrollment/sukmyeng2.png"
-    ]
+    ],
+    "gradeComparison": {
+      "year": 2028,
+      "scope": "지정 교과 내 전 과목"
+    }
   },
   "card": {
     "order": 13,

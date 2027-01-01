@@ -53,7 +53,8 @@
       "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
       "type": "2028학년도 대입정보 119",
       "pages": "PDF 47쪽",
-      "note": "일부 전형만 수록 · 모집단위별 예외 확인"
+      "note": "일부 전형만 수록 · 모집단위별 예외 확인",
+      "checkMinimum": true
     }
   }
 }

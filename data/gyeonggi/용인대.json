@@ -292,7 +292,8 @@
       "type": "2028학년도 대입정보 119",
       "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000272226&fileSn=1",
       "pages": "PDF 46쪽",
-      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다."
+      "note": "2028 수시 일부 전형만 반영 · 그 외 항목은 기존 자료입니다.",
+      "checkMinimum": true
     }
   },
   "card": {

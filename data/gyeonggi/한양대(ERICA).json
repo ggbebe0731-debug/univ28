@@ -378,7 +378,11 @@
     "enrollmentImg": [
       "images/enrollment/hanyang-erica-susi.png",
       "images/enrollment/hanyang-erica-jeongsi.png"
-    ]
+    ],
+    "gradeComparison": {
+      "year": 2028,
+      "scope": "지정 교과 내 전 과목"
+    }
   },
   "card": {
     "order": 7,

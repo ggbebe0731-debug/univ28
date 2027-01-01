@@ -20,7 +20,21 @@ with open('path-rates.csv',encoding='utf-8-sig') as f:
  assert len(rates)==len(records)
 assert {(u,n) for u,n,_,_ in rates} <= {(r[1],r[2]) for r in rows}
 def minimum(u,n,t):
- if u=='경희대 국제':
+ if u=='수원대':return '교과우수 2합7 / 고교추천 1개 영역 4등급 이내'
+ if u=='용인대':return '교과성적우수자 2합8 (국·수·영) / 일반학생 없음'
+ if u=='고려대 세종':return '교과 일반·논술 일반 1개 영역 3등급 이내 (국·수·영·탐·한국사 모두 응시)'
+ if u=='인하대':return '지역균형·논술우수자 2합6 (탐구 상위 1과목)'
+ if u=='가톨릭대 성심':return '지역균형 2합7 (탐구 1과목)'
+ if u=='한세대':return '수능최저 없음'
+ if u=='한경국립대':return '교과 일반 안성 2합8 (탐구 상위 1과목·한국사 응시) / 평택 없음'
+ if u=='세종대':
+  tests=[x for x in ('지역균형','논술우수자') if x in t]
+  return '·'.join(tests)+' 2합5 (탐구 1과목)' + (' / 학종 없음' if '세종인재' in t else '') if tests else '학종 최저 없음'
+ if u.startswith('단국대'):
+  if '지역균형' in t:return '지역균형 '+('2합6' if u.endswith('죽전') else '2합8')+' · 탐구 1과목'
+  if '교과' in t:return '교과우수자 2합8 · 탐구 1과목'
+  return '없음'
+ if u in ('경희대 국제','경희대 서울'):
   return '·'.join(x for x in ['지역균형','네오르네상스(서류형)','논술우수자'] if x in t)+' 2합5 · 탐구 상위 1과목 · 한국사 5등급 이내 / 면접형 최저 없음'
  if u=='건국대':
   if not t:return '수시 미선발'
@@ -55,7 +69,7 @@ export=[head+['2028 수능최저 요약','수시 전형별 2028 인원 및 과�
 out=[]
 for row in rows:
  g,u,n,a,b,total,t,note,urls=map(html.escape,row)
- if total:assert int(a)+int(b)==int(total)
+ if total:assert int(a)+int(b or ('0' if '정시 미선발' in note else ''))==int(total)
  links=urls.split(' | ')
  assert all(x.startswith('https://') or Path(x).is_file() for x in links)
  refs=' '.join(f'<a target="_blank" rel="noopener" href="{x}">표 {j+1} ↗</a>' for j,x in enumerate(links))
@@ -68,9 +82,14 @@ for row in rows:
  if u=='건국대':
   alias+=' 건국대학교 건대'
   if n=='경영학과':alias+=' 경영학부'
+ if u=='경희대 서울' and n=='경영회계계열':alias+=' 경영학과 경영학부 회계학과'
  if u=='서울시립대':
   alias+=' 서울시립대학교 UOS'
   refs=refs.replace('표 1 ↗','모집표 ↗').replace('표 2 ↗','입학처 ↗')
+ if '주요 전형 소계' in note:
+  refs=refs.replace('표 1 ↗','시행계획 요약 ↗')
+  a+='<small>주요 전형 소계</small>'
+  if '경영' in n:alias+=' 경영학과 경영학부'
  criterion=minimum(u,n,t)
  sources=set()
  def pathway(label,count,key_label,group=''):
@@ -111,7 +130,7 @@ for row in rows:
    early.append(pathway(prior,'',prior))
  pathways=''.join(x for x,_ in early) or '<span class="pending">수시 미선발</span>'
  regular_html=''.join(x for x,_ in detail)
- missing='공동 배정' if '정시' in note and '공동' in note.split('정시')[-1] else '인원 미확인'
+ missing='미선발' if '정시 미선발' in note else '공동 배정' if '정시' in note and '공동' in note.split('정시')[-1] else '인원 미확인'
  if not detail:regular_html=f'<span class="pending">{missing}</span>'
  export.append(row+[criterion,' | '.join(x for _,x in early),' | '.join(x for _,x in detail) or missing,' | '.join(sorted(sources))])
  out.append(f'<tr data-school="{u}" data-group="{g}" data-alias="{alias}"><td>{u}<br><small>{g.replace(" / ","<br>")}</small></td><td><strong>{n}</strong><br><small>{note}</small><br><small>{refs}</small></td><td>{a or "—"}</td><td>{b or "—"}</td><td>{total or "—"}</td><td>{pathways}</td><td>{criterion}</td><td class="regular">{regular_html}</td></tr>')

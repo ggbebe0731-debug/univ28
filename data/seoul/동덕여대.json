@@ -257,7 +257,12 @@
       }
     ],
     "jeongsiNote": "정시 가군 255명(수능우수자), 나군 222명(수능우수자168+실기우수자54), 다군 92명(실기우수자). 수능활용지표: 국·수·탐 백분위, 영어 등급환산. ARETE교양대학(자율전공94, 인문사회문화125, 자연정보융합43)은 정시 나군 모집.",
-    "enrollmentImg": "images/enrollment/dongduck.png"
+    "enrollmentImg": "images/enrollment/dongduck.png",
+    "gradeComparison": {
+      "year": 2028,
+      "scope": "교과 선택 후 해당 교과 전 과목",
+      "text": "국·영·수 + 사회 또는 과학. 약학은 국·영·수·과학, 예체능은 국·영 + 수·사·과 중 하나."
+    }
   },
   "marker": {
     "order": 6,

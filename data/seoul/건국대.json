@@ -257,7 +257,16 @@
     "enrollmentImg": [
       "images/enrollment/konkuk15.png",
       "images/enrollment/konkuk16.png"
-    ]
+    ],
+    "gradeComparison": {
+      "year": 2028,
+      "scope": "지정 교과 전체에서 상위 20과목",
+      "target": "KU지역균형 교과 정량평가",
+      "period": "졸업예정자 3학년 1학기까지, 졸업자 3학년 2학기까지",
+      "evaluation": "학과·학부는 전공 관련 교과 이수 노력과 성취도 등 학업·진로·공동체역량 평가. KU자유전공학부는 학업·성장·공동체역량 평가",
+      "text": "국어·수학·영어·과학·사회·한국사 중 공통·일반선택·진로선택 (2015 개정은 공통·일반선택)",
+      "method": "석차등급과 이수학점 반영. 학년별·교과별 비율 없음. 성취도 미반영"
+    }
   },
   "card": {
     "order": 10,
