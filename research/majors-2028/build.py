@@ -20,6 +20,7 @@ with open('path-rates.csv',encoding='utf-8-sig') as f:
  assert len(rates)==len(records)
 assert {(u,n) for u,n,_,_ in rates} <= {(r[1],r[2]) for r in rows}
 def minimum(u,n,t):
+ if (u,n)==("가천대","자유전공"):return "지역균형 없음"
  if u=='수원대':return '교과우수 2합7 / 고교추천 1개 영역 4등급 이내'
  if u=='용인대':return '교과성적우수자 2합8 (국·수·영) / 일반학생 없음'
  if u=='고려대 세종':return '교과 일반·논술 일반 1개 영역 3등급 이내 (국·수·영·탐·한국사 모두 응시)'
@@ -73,7 +74,7 @@ for row in rows:
  links=urls.split(' | ')
  assert all(x.startswith('https://') or Path(x).is_file() for x in links)
  refs=' '.join(f'<a target="_blank" rel="noopener" href="{x}">표 {j+1} ↗</a>' for j,x in enumerate(links))
- alias=''
+ alias='자율전공 무전공' if (u,n)==('가천대','자유전공') else ''
  if u in ('덕성여대','동덕여대') or (u=='서울시립대' and n=='경영학부'):alias='경영학과 경영학부 경영학전공 '+u.replace('여대','여자대학교')
  if u=='덕성여대':alias+=' 국제통상학전공 심리학전공 국어국문학전공 일어일문학전공 영어영문학전공 중어중문학전공 스페인어전공'
  if re.search('일어|일본',n):alias='일본어 일본어과 일어 일문'
