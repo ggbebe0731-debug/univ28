@@ -209,3 +209,27 @@ main{flex:1;display:flex;overflow:hidden}
 .review-line,.review-filter{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;color:#475569}
 .review-filter{margin:12px 0}
 .review-filter select{padding:5px 8px;border:1px solid #cbd5e1;border-radius:7px;background:white;color:#334155;font:inherit}
+
+/* Stack only map pages. Comparison screens manage their own layout. */
+@media(max-width:850px){
+  body:has(main > #map-panel),main:has(> #map-panel){display:block;height:auto;overflow:visible}
+  #map-panel{width:100%;padding:8px 12px 14px;border:0;border-bottom:1px solid #dce3ed}
+  #map-panel ~ .resize-handle{display:none}
+  #map-panel ~ #info-panel{width:100% !important;min-width:0;border:0;overflow:visible}
+  #map-panel ~ #info-panel .region-content{padding:18px 16px;animation:none}
+  #map-panel ~ #info-panel iframe{height:85dvh !important}
+  #korea-view{flex:auto}
+  #korea-view #korea-svg{width:100%;height:min(100vw,58dvh);max-height:none}
+  #korea-view .map-label{font-size:21px}
+  #korea-view .map-label[font-size="10"],#korea-view .map-label[font-size="11"],#korea-view .map-label[font-size="12"],#korea-view .map-label[font-size="13"]{font-size:16px}
+  #korea-view .map-hint{position:static;transform:none;text-align:center;margin:4px 0 9px}
+  #korea-view .legend{position:static;order:1;display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:0;border:0;box-shadow:none}
+  #korea-view .legend-title,#korea-view:has(.region.active) .legend{display:none}
+  #korea-view .legend-item{border:1px solid #dce3ed;border-radius:8px;padding:7px 9px;min-height:36px;gap:5px;margin:0;font-size:13px}
+  #map-panel .breadcrumb{position:static;order:-1;align-self:flex-start;margin:4px 0 8px}
+  #map-panel .bc-btn{padding:8px 14px;font-size:14px}
+  #map-panel #seoul-view{height:auto !important;padding:0}
+  #map-panel .uni-map-outer{flex:auto;max-height:56dvh;justify-content:flex-start;padding:0}
+  #map-panel .uni-map-container{min-width:900px}
+  #map-panel:has(#seoul-view) ~ #info-panel .sub-map{display:none}
+}

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>2028 대학진학 · 서울</title>
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=map-mobile1">
 <link rel="stylesheet" href="navigation.css">
 </head>
 <body>
@@ -568,6 +568,23 @@ if (location.protocol === 'file:' || ['localhost','127.0.0.1','[::1]'].includes(
   personal.src = './map-personal.local.js';
   document.body.appendChild(personal);
 }
+
+const compactMap = matchMedia('(max-width:850px)');
+const detailPanel = document.getElementById('info-panel');
+new MutationObserver(() => {
+  if (compactMap.matches && detailPanel.querySelector('iframe')) {
+    detailPanel.scrollIntoView({block:'start'});
+  }
+}).observe(detailPanel, {childList:true});
+
+function centerMobileMap() {
+  if (!compactMap.matches) return;
+  const map = document.querySelector('.uni-map-outer');
+  map.scrollLeft = (map.scrollWidth - map.clientWidth) / 2;
+  map.scrollTop = (map.scrollHeight - map.clientHeight) / 2;
+}
+window.addEventListener('load', centerMobileMap);
+compactMap.addEventListener('change', centerMobileMap);
 </script>
 </body>
 </html>
