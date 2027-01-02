@@ -81,6 +81,11 @@ function sync() {
     input.disabled = !input.checked && selected.size === 5;
   }
 }
+function updateSwipeHint() {
+  const sheet = $('#sheet');
+  $('#swipe').hidden = sheet.scrollWidth <= sheet.clientWidth + 1;
+}
+new ResizeObserver(updateSwipeHint).observe($('#sheet'));
 function render() {
   sync();
   $('#intro').textContent = mode === '학생부 교과 반영방법'
@@ -96,7 +101,8 @@ function render() {
   const sheet = $('#sheet');
   sheet.scrollTo(0,0);
   if (!schools.length) {
-    sheet.innerHTML = '<div class="empty"><h2>왼쪽에서 비교할 대학을 선택하세요</h2><p>선택한 순서대로 대학이 나란히 표시됩니다.</p></div>';
+    $('#swipe').hidden = true;
+    sheet.innerHTML = '<div class="empty"><h2>비교할 대학을 선택하세요</h2><p>선택한 순서대로 대학이 나란히 표시됩니다.</p></div>';
     return;
   }
   const rows = mode === '전체'
@@ -109,8 +115,8 @@ function render() {
       : '—']);
   }
   if (schools.some(d => d.review.warning)) rows.unshift(['확인 사항', d => '<span class="review-warning">' + safe(d.review.warning) + '</span>']);
-  sheet.innerHTML = `<table aria-label="${mode} 비교" style="min-width:${120 + schools.length*200}px">
-    <colgroup><col style="width:120px"><col span="${schools.length}"></colgroup>
+  sheet.innerHTML = `<table aria-label="${mode} 비교" style="--schools:${schools.length}">
+    <colgroup><col><col span="${schools.length}"></colgroup>
     <thead><tr><th scope="col">${mode}</th>${schools.map((d,i) =>
       `<th scope="col"><button data-remove="${i}" aria-label="${safe(d.key)} 제외">×</button>${safe(d.key)}
       <small>${safe(d.location)}${d.partial ? ' · 수시 일부' : ''}</small>${reviewBadge(d.review)}</th>`).join('')}</tr></thead>
@@ -118,6 +124,7 @@ function render() {
       ? `<tr class="section-row"><th colspan="${schools.length + 1}"><span>${safe(name)}</span></th></tr>`
       : `<tr><th scope="row">${safe(name)}</th>${schools.map(d =>
       '<td>' + format(d) + '</td>').join('')}</tr>`).join('')}</tbody></table>`;
+  updateSwipeHint();
 }
 $('#compare-tabs').innerHTML = tabs.map(name => '<button>' + name + '</button>').join('');
 $('#compare-tabs').onclick = e => {

@@ -37,6 +37,37 @@ td strong{color:#1d4ed8}
 .empty h2{font-size:20px;margin-bottom:10px}
 .section-row th{position:static;background:#e8f1ff;color:#174ca3;padding:9px 15px;font-size:15px}
 .section-row span{position:sticky;left:15px}
+#sheet{--label-width:120px;--school-width:200px}
+#sheet table{min-width:calc(var(--label-width) + var(--schools) * var(--school-width))}
+#sheet col:first-child{width:var(--label-width)}
+#swipe{display:none}
+@media(max-width:850px){
+ body,main{display:block;height:auto;overflow:visible}
+ aside{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;width:100%;padding:12px 16px;border-right:0;border-bottom:1px solid #dce3ed}
+ #clear{grid-area:1/2;min-height:36px}
+ #search,#choices{grid-column:1/-1}
+ #search{font-size:16px}
+ #choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr));max-height:180px;align-content:start;gap:2px 5px}
+ #choices b,#choices p{grid-column:1/-1;margin:6px 4px}
+ #choices label{font-size:14px;gap:6px;padding:6px 4px;min-height:40px;overflow-wrap:anywhere}
+ #choices input{flex:none}
+ article{padding:16px 12px;gap:10px}
+ h1{font-size:21px}
+ #intro{font-size:13px;word-break:keep-all}
+ #compare-tabs button{min-height:38px;padding:6px 10px}
+ #sheet{--label-width:80px;--school-width:138px;flex:auto;max-height:70vh;max-height:70dvh;min-width:0}
+ #sheet table{font-size:14px}
+ th,td{padding:11px 9px}
+ tbody th{font-size:13px;z-index:1}
+ thead th{font-size:15px}
+ thead button{width:32px;height:32px;font-size:18px;padding:0;margin:-4px -4px 0 3px}
+ #sheet small,.review-badge{font-size:12px}
+ #sheet .section-row th{padding:8px 9px;font-size:14px}
+ .section-row span{left:9px}
+ #swipe:not([hidden]){display:block;font-size:12px;color:#52647c}
+ .empty{padding:42px 12px}
+ .empty h2{font-size:17px}
+}
 </style>
 <link rel="stylesheet" href="navigation.css">
 </head>
@@ -67,11 +98,12 @@ td strong{color:#1d4ed8}
 <h1>대학별 전형 비교</h1>
 <p id="intro"></p>
 <nav id="compare-tabs" aria-label="비교 항목"></nav>
-<div id="sheet"></div>
+<small id="swipe" hidden>표를 좌우로 밀어 다른 대학을 비교하세요.</small>
+<div id="sheet" tabindex="0" role="region" aria-label="대학별 전형 비교표"></div>
 </article>
 </main>
 <script src="review.js?v=min1"></script>
 <script src="data/generated/compare.js?v=min1"></script>
-<script src="compare.js?v=min1"></script>
+<script src="compare.js?v=mobile1"></script>
 </body>
 </html>
