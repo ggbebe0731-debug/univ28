@@ -52,7 +52,7 @@ function showUniversityDetail(key) {
     if(b==='seoul') return '<span class="detail-badge badge-seoul">서울권</span>';
     if(b==='gyeonggi') return '<span class="detail-badge badge-gyeonggi">경기·인천권</span>';
     if(b==='chungcheong') return '<span class="detail-badge badge-gyeonggi">충청·대전·세종권</span>';
-    if(b==='gangwon') return '<span class="detail-badge badge-gyeonggi">강원권</span>';
+    if(b==='chungcheong') return '<span class="detail-badge badge-gyeonggi">충청·대전·세종권</span>';
     if(b==='gyeongsang') return '<span class="detail-badge badge-gyeonggi">경상·대구·부산권</span>';
     if(b==='jeolla') return '<span class="detail-badge badge-gyeonggi">전라·광주권</span>';
     if(b==='jeju') return '<span class="detail-badge badge-gyeonggi">제주권</span>';
@@ -114,7 +114,7 @@ function showUniversityDetail(key) {
       <div class="detail-nav">
         <button class="detail-back" onclick="renderRegionSummary()">← 목록으로</button>
       </div>
-      <div class="detail-uni-name">${d.fullName}${(d.badges||[]).includes('new2028') ? ' <span style="display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:#e11d48;color:#fff;font-size:15px;font-weight:800;vertical-align:middle;line-height:1">N</span>':''}</div>
+      <div class="detail-uni-name">${d.fullName}</div>
       <div class="detail-badges">${badgeHtml}</div>
     </div>
     <div class="detail-body">
@@ -174,65 +174,6 @@ function showUniversityDetail(key) {
           </tr></thead>
           <tbody>${jeongsiRows}</tbody>
         </table>
-      </div>` : ''}
-
-      ${d.gradeConversion ? `
-      <div class="detail-section">
-        <div class="detail-section-title" style="--accent:#10b981">5. 학생부교과 반영방법</div>
-        ${d.gradeConversion.target ? `<div style="background:#f0fdf4;border:1px solid #bbf7d0;border-radius:8px;padding:10px 14px;margin-bottom:10px;font-size:15px;color:#166534"><strong>대상전형:</strong> ${d.gradeConversion.target}</div>` : ''}
-        ${d.gradeConversion.subjects ? `
-        <table class="adm-table" style="font-size:15px;margin-bottom:10px">
-          <thead><tr><th style="background:#f1f5f9;color:#475569;width:120px">반영교과</th><th style="background:#f1f5f9;color:#475569">반영방법</th></tr></thead>
-          <tbody>${d.gradeConversion.subjects.map(s => `<tr><td style="font-weight:600;text-align:center">${s.교과}</td><td>${s.반영방법}</td></tr>`).join('')}</tbody>
-        </table>` : ''}
-        ${d.gradeConversion.period ? `<div style="font-size:15px;color:#475569;margin-bottom:6px"><strong>반영기간:</strong> ${d.gradeConversion.period}</div>` : ''}
-        ${d.gradeConversion.method ? `<div style="font-size:15px;color:#475569;margin-bottom:20px"><strong>성적반영:</strong> ${d.gradeConversion.method}</div>` : ''}
-        ${d.gradeConversion.tables.map(t => `
-        <div style="margin-top:24px;margin-bottom:18px">
-          <div style="font-size:15px;font-weight:700;color:#0f172a;margin-bottom:6px">● ${t.title}</div>
-          ${t.subtitle ? `<div style="font-size:15px;color:#64748b;margin-bottom:4px">${t.subtitle}</div>` : ''}
-          <table class="adm-table" style="font-size:15px">
-            <thead><tr><th style="background:#f1f5f9;color:#475569">등급</th>${t.grades.map(g => `<th style="background:#f1f5f9;color:#475569;text-align:center">${g}</th>`).join('')}</tr></thead>
-            <tbody><tr><td style="font-weight:700;color:#1e293b">환산점수</td>${t.scores.map(s => `<td style="text-align:center;font-weight:600;color:#2563eb">${s}</td>`).join('')}</tr></tbody>
-          </table>
-        </div>`).join('')}
-        ${d.gradeConversion.note ? `<div style="font-size:15px;color:#64748b;margin-top:6px;line-height:1.6">${d.gradeConversion.note}</div>` : ''}
-      </div>` : ''}
-
-      ${d.comprehensiveEval ? `
-      <div class="detail-section">
-        <div class="detail-section-title" style="--accent:#8b5cf6">6. 학생부종합 평가방법</div>
-        ${d.comprehensiveEval.desc ? `<div style="background:#f5f3ff;border:1px solid #ddd6fe;border-radius:8px;padding:10px 14px;margin-bottom:10px;font-size:15px;color:#5b21b6"><strong>대상전형:</strong> ${d.comprehensiveEval.desc}</div>` : ''}
-        <table class="adm-table" style="font-size:15px;margin-bottom:10px">
-          <thead><tr><th style="background:#f1f5f9;color:#475569">평가요소</th><th style="background:#f1f5f9;color:#475569">평가내용</th></tr></thead>
-          <tbody>${d.comprehensiveEval.items.map(i => `<tr><td style="font-weight:600;text-align:center;white-space:nowrap">${i.평가요소}</td><td>${i.평가내용||''}</td></tr>`).join('')}</tbody>
-        </table>
-        ${(d.comprehensiveEval.notes||[]).map(n => `<div style="font-size:15px;color:#64748b;margin-top:4px;line-height:1.5">※ ${n}</div>`).join('')}
-      </div>` : ''}
-
-      ${d.jeongsiGradeTable && d.jeongsiGradeTable.length ? `
-      <div class="detail-section">
-        <div class="detail-section-title" style="--accent:#06b6d4">7. 정시 영어·한국사 등급별 반영</div>
-        ${d.jeongsiGradeTable.map(r => `
-        <div style="margin-bottom:10px">
-          <div style="font-size:15px;font-weight:700;color:#1e293b;margin-bottom:4px">${r.영역} — ${r.반영방법}</div>
-          <table class="adm-table" style="font-size:15px">
-            <thead><tr><th style="background:#f1f5f9;color:#475569">등급</th>${r.scores.map((_,i) => `<th style="background:#f1f5f9;color:#475569;text-align:center">${i+1}</th>`).join('')}</tr></thead>
-            <tbody><tr><td style="font-weight:700;color:#1e293b">점수</td>${r.scores.map(s => `<td style="text-align:center;font-weight:600;color:#2563eb">${s}</td>`).join('')}</tr></tbody>
-          </table>
-        </div>`).join('')}
-        ${d.jeongsiNote ? `<div style="font-size:15px;color:#475569;margin-top:6px;line-height:1.6">${d.jeongsiNote}</div>` : ''}
-      </div>` : ''}
-
-      ${d.enrollmentImg ? `
-      <div class="detail-section">
-        <div class="detail-section-title" style="--accent:#6366f1">전형별 모집인원</div>
-        <div style="overflow-x:auto;margin:0 -20px;padding:0 20px">
-          ${(Array.isArray(d.enrollmentImg) ? d.enrollmentImg : [d.enrollmentImg]).map(img => `
-            <img src="${img}" alt="전형별 모집인원" style="width:100%;max-width:100%;border:1px solid #e2e8f0;border-radius:8px;margin-bottom:8px;cursor:zoom-in" onclick="this.style.maxWidth=this.style.maxWidth==='100%'?'none':'100%';this.style.cursor=this.style.maxWidth==='100%'?'zoom-in':'zoom-out'">
-          `).join('')}
-        </div>
-        <div style="font-size:15px;color:#64748b;margin-top:4px">※ 이미지를 클릭하면 확대/축소됩니다</div>
       </div>` : ''}
 
       ${d.top10Susi ? `

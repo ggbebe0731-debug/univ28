@@ -15,8 +15,15 @@
   <nav aria-label="주요 메뉴">
     <a href="index.html" aria-current="page">지도로보기</a>
     <a href="compare.html">대학비교표</a>
-    <a href="research/majors-2028/index.html">관심학과별 대학비교</a>
+    <a href="research/majors-2028/index.html">관심학과 모집·경쟁률</a>
   </nav>
+  <script>
+    if (location.protocol === 'file:' || ['localhost','127.0.0.1','[::1]'].includes(location.hostname)) {
+      const localGuide = document.createElement('script');
+      localGuide.src = 'guide.js';
+      document.currentScript.before(localGuide);
+    }
+  </script>
 </header>
 
 <main>
@@ -638,6 +645,13 @@ window.addEventListener('message', e => {
   document.addEventListener('mouseup', stopDrag);
   overlay.addEventListener('mouseup', stopDrag);
 })();
+</script>
+<script>
+if (location.protocol === 'file:' || ['localhost','127.0.0.1','[::1]'].includes(location.hostname)) {
+  const personal = document.createElement('script');
+  personal.src = './map-personal.local.js';
+  document.body.appendChild(personal);
+}
 </script>
 </body>
 </html>
