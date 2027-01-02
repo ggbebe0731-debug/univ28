@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>2028 대학진학</title>
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <link rel="stylesheet" href="style.css?v=map-mobile1">
+  <link rel="stylesheet" href="style.css?v=map-mobile2">
   <style>body{background:#fff}.legend button{font:inherit;background:white;border:0;cursor:pointer}.legend button:hover{color:#1d4ed8}</style>
 <link rel="stylesheet" href="navigation.css">
 </head>
@@ -44,6 +44,7 @@
         <button type="button" class="legend-item" data-map-key="jeju"><span class="legend-dot" style="background:#fff8e1"></span>제주</button>
       </div>
 
+      <div class="map-viewport">
       <svg id="korea-svg" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg" style="display:block;max-width:100%;max-height:calc(100vh - 120px);transition:viewBox .6s ease" stroke-linejoin="round" stroke-linecap="round">
 
         <!-- ── 강원 Gangwon (KR42) ── -->
@@ -118,6 +119,7 @@
         <!-- ════ 대학 마커 그룹 (줌 시 표시) ════ -->
         <g id="uni-markers-overlay" style="display:none"></g>
       </svg>
+      </div>
       <div class="map-hint" id="map-hint">지도나 지역 이름을 누르면 대학 목록을 볼 수 있어요</div>
       <!-- Breadcrumb for zoomed view -->
       <div class="breadcrumb" id="zoom-breadcrumb" style="display:none">
@@ -588,6 +590,10 @@ if (location.protocol === 'file:' || ['localhost','127.0.0.1','[::1]'].includes(
 }
 
 const compactMap = matchMedia('(max-width:850px)');
+const viewport = document.querySelector('.map-viewport');
+new ResizeObserver(() => {
+  if (compactMap.matches) viewport.scrollLeft = (viewport.scrollWidth - viewport.clientWidth) / 2;
+}).observe(viewport);
 const detailPanel = document.getElementById('info-panel');
 new MutationObserver(() => {
   if (compactMap.matches && detailPanel.querySelector('iframe')) {
